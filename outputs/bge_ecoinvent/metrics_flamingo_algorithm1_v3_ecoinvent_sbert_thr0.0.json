@@ -1,0 +1,17 @@
+{
+  "strict_hit@1": 0.2112676056338028,
+  "acceptable_hit@1": 0.4225352112676056,
+  "preferred_hit@1": 0.4225352112676056,
+  "strict_hit@5": 0.5563380281690141,
+  "acceptable_hit@5": 0.5704225352112676,
+  "preferred_hit@5": 0.5704225352112676,
+  "strict_hit@10": 0.5845070422535211,
+  "acceptable_hit@10": 0.5915492957746479,
+  "preferred_hit@10": 0.5915492957746479,
+  "strict_hit@20": 0.6267605633802817,
+  "acceptable_hit@20": 0.6267605633802817,
+  "preferred_hit@20": 0.6267605633802817,
+  "preferred_mrr": 0.48488527317752667,
+  "acceptable_mrr": 0.48488527317752667,
+  "n_samples": 142
+}

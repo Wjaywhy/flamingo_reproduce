@@ -1,0 +1,137 @@
+[
+
+  {
+    "component_name": "Rubber",
+    "reference_product": "Synthetic rubber",
+    "geo": "RoW",
+    "activity_name": "synthetic rubber production",
+    "acceptable_activity_names": [
+      "synthetic rubber production",
+      "market for synthetic rubber"
+    ],
+    "preferred_activity_names": [
+      "synthetic rubber production",
+      "market for synthetic rubber"
+    ],
+    "activity_relevance": {
+      "synthetic rubber production": 3,
+      "market for synthetic rubber": 3
+    }
+  },
+  {
+    "component_name": "Metal-matrix composite",
+    "reference_product": "aluminium alloy, metal matrix composite",
+    "geo": "GLO",
+    "activity_name": "market for aluminium alloy, metal matrix composite",
+    "acceptable_activity_names": [
+      "market for aluminium alloy, metal matrix composite",
+      "aluminium alloy production, Metallic Matrix Composite"
+    ],
+    "preferred_activity_names": [
+      "market for aluminium alloy, metal matrix composite",
+      "aluminium alloy production, Metallic Matrix Composite"
+    ],
+    "activity_relevance": {
+      "market for aluminium alloy, metal matrix composite": 3,
+      "aluminium alloy production, Metallic Matrix Composite": 3
+    }
+  },
+  {
+    "component_name": "Foam",
+    "reference_product": "Polyurethane, flexible foam",
+    "geo": "GLO",
+    "activity_name": "market for polyurethane, flexible foam",
+    "acceptable_activity_names": [
+      "market for polyurethane, flexible foam",
+      "polyurethane production, flexible foam, TDI-based, low density",
+      "polyurethane production, flexible foam, MDI-based",
+      "polyurethane production, flexible foam, TDI-based, high density",
+      "market for polyurethane, flexible foam, flame retardant"
+    ],
+    "preferred_activity_names": [
+      "market for polyurethane, flexible foam"
+    ],
+    "activity_relevance": {
+      "market for polyurethane, flexible foam": 3,
+      "polyurethane production, flexible foam, TDI-based, low density": 2,
+      "polyurethane production, flexible foam, MDI-based": 2,
+      "polyurethane production, flexible foam, TDI-based, high density": 2,
+      "market for polyurethane, flexible foam, flame retardant": 2
+    }
+  },
+  {
+    "component_name": "Steam",
+    "reference_product": "steam, in chemical industry",
+    "geo": "GLO ",
+    "activity_name": "market for steam, in chemical industry",
+    "acceptable_activity_names": [
+      "market for steam, in chemical industry",
+      "steam production, in chemical industry",
+      "steam production, as energy carrier, in chemical industry"
+    ],
+    "preferred_activity_names": [
+      "market for steam, in chemical industry",
+      "steam production, in chemical industry"
+    ],
+    "activity_relevance": {
+      "market for steam, in chemical industry": 3,
+      "steam production, in chemical industry": 3,
+      "steam production, as energy carrier, in chemical industry": 2
+    }
+  },
+  
+  {
+    "component_name": "PF resin",
+    "reference_product": "phenolic resin",
+    "geo": "RER",
+    "activity_name": "phenolic resin production",
+    "acceptable_activity_names": [
+      "phenolic resin production",
+      "market for phenolic resin"
+    ],
+    "preferred_activity_names": [
+      "phenolic resin production",
+      "market for phenolic resin"
+    ],
+    "activity_relevance": {
+      "phenolic resin production": 3,
+      "market for phenolic resin": 3
+    }
+  },
+  {
+    "component_name": "THF",
+    "reference_product": "tetrahydrofuran",
+    "geo": "RER",
+    "activity_name": "market for tetrahydrofuran",
+    "acceptable_activity_names": [
+      "tetrahydrofuran production",
+      "market for tetrahydrofuran"
+    ],
+    "preferred_activity_names": [
+      "tetrahydrofuran production",
+      "market for tetrahydrofuran"
+    ],
+    "activity_relevance": {
+      "tetrahydrofuran production": 3,
+      "market for tetrahydrofuran": 3
+    }
+  },
+  {
+    "component_name": "DMSO",
+    "reference_product": "dimethyl sulfoxide",
+    "geo": "RER",
+    "activity_name": "market for dimethyl sulfoxide",
+    "acceptable_activity_names": [
+      "dimethyl sulfoxide production",
+      "market for dimethyl sulfoxide"
+    ],
+    "preferred_activity_names": [
+      "dimethyl sulfoxide production",
+      "market for dimethyl sulfoxide"
+    ],
+    "activity_relevance": {
+      "dimethyl sulfoxide production": 3,
+      "market for dimethyl sulfoxide": 3
+    }
+  }
+]

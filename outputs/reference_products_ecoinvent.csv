@@ -1,0 +1,4244 @@
+﻿product_id,product_name
+P000001,"1,1-difluoroethane"
+P000002,"1,1-dimethylcyclopentane"
+P000003,"1,3-dichloropropene"
+P000004,"1,4-butanediol"
+P000005,1-methoxy-2-propanol
+P000006,1-methylcyclopropene
+P000007,1-naphthylacetic acid
+P000008,1-pentanol
+P000009,1-propanol
+P000010,"2,3-dimethylbutane"
+P000011,"2,4-di-tert-butylphenol"
+P000012,"2,4-dichlorophenol"
+P000013,"2,4-dichlorotoluene"
+P000014,"2,4-dinitrotoluene"
+P000015,"2,5-dimethylhexane-2,5-dihydroperoxide"
+P000016,"2,6-di-tert-butylphenol"
+P000017,2-butanol
+P000018,2-cyclopentanone
+P000019,2-methyl-1-butanol
+P000020,2-methyl-2-butanol
+P000021,2-nitroaniline
+P000022,2-pyridinol
+P000023,3-methyl-1-butanol
+P000024,3-methyl-1-butyl acetate
+P000025,3-methylpyridine
+P000026,4-methyl-2-pentanone
+P000027,4-tert-butylbenzaldehyde
+P000028,4-tert-butyltoluene
+P000029,6-benzyladenine
+P000030,C3 hydrocarbon mixture
+P000031,"DTPA, diethylenetriaminepentaacetic acid"
+P000032,Distiller's Dried Grains with Solubles
+P000033,"EDTA, ethylenediaminetetraacetic acid"
+P000034,EUR-flat pallet
+P000035,H3PO4 purification residue
+P000036,"LDPE in waste fresh milk carton (chilled), post-industrial"
+P000037,"LDPE/Alu in waste UHT milk carton (ambient), post-industrial"
+P000038,"LDPE/Alu in waste juice carton (ambient), post-industrial"
+P000039,"MOX fuel element, for light water reactor"
+P000040,"N,N-dimethylformamide"
+P000041,N-methyl-2-pyrrolidone
+P000042,"N2O retained, by regenerative thermal oxidation"
+P000043,NCA hydroxide
+P000044,NCA oxide
+P000045,NMC111 hydroxide
+P000046,NMC111 oxide
+P000047,NMC532 hydroxide
+P000048,NMC532 oxide
+P000049,NMC622 hydroxide
+P000050,NMC622 oxide
+P000051,NMC811 hydroxide
+P000052,NMC811 oxide
+P000053,"NOx retained, by selective catalytic reduction"
+P000054,NPK (15-15-15) fertiliser
+P000055,NPK (26-15-15) fertiliser
+P000056,"PS/ABS, flakes, recycled"
+P000057,"PS/ABS, pellets, recycled"
+P000058,"SOx retained, in hard coal flue gas desulfurisation"
+P000059,"SOx retained, in lignite flue gas desulfurisation"
+P000060,[sulfonyl]urea-compound
+P000061,[thio]carbamate-compound
+P000062,"abrasive blasting, alumina, carbon steel substrate"
+P000063,"absorption chiller, 100kW"
+P000064,acetaldehyde
+P000065,"acetamide-anillide-compound, unspecified"
+P000066,acetanilide
+P000067,acetic acid
+P000068,acetic anhydride
+P000069,acetoacetic acid
+P000070,acetone cyanohydrin
+P000071,"acetone, liquid"
+P000072,acetonitrile
+P000073,acetyl chloride
+P000074,acetylene
+P000075,aclonifen
+P000076,acrolein
+P000077,acrylic acid
+P000078,"acrylic binder, with water, in 54% solution state"
+P000079,"acrylic dispersion, with water, in 58% solution state"
+P000080,acrylic filler
+P000081,"acrylic varnish, with water, in 53% solution state"
+P000082,acrylonitrile
+P000083,acrylonitrile-butadiene-styrene copolymer
+P000084,"acrylonitrile-butadiene-styrene, flakes, recycled"
+P000085,"acrylonitrile-butadiene-styrene, pellets, recycled"
+P000086,activated bentonite
+P000087,"activated carbon, granular"
+P000088,activated silica
+P000089,adhesive mortar
+P000090,"adhesive, for metal"
+P000091,adipic acid
+P000092,adiponitrile
+P000093,adobe brick
+P000094,"agricultural machinery, tillage"
+P000095,"agricultural machinery, unspecified"
+P000096,agricultural trailer
+P000097,"air compressor, screw-type compressor, 300kW"
+P000098,"air compressor, screw-type compressor, 4kW"
+P000099,"air distribution terminal panel, steel, 120 m3/h"
+P000100,"air filter, central unit, 600 m3/h"
+P000101,"air filter, decentralized unit, 180-250 m3/h"
+P000102,"air filter, decentralized unit, 250 m3/h"
+P000103,"air filter, in exhaust air valve"
+P000104,"air input/output unit, heat and power co-generation unit, 160kW electrical"
+P000105,air separation facility
+P000106,"aircraft, agricultural"
+P000107,"aircraft, belly freight, long haul"
+P000108,"aircraft, belly freight, medium haul"
+P000109,"aircraft, belly freight, short haul"
+P000110,"aircraft, belly freight, very short haul"
+P000111,"aircraft, dedicated freight, long haul"
+P000112,"aircraft, dedicated freight, medium haul"
+P000113,"aircraft, dedicated freight, short haul"
+P000114,"aircraft, dedicated freight, very short haul"
+P000115,"aircraft, passenger, long haul"
+P000116,"aircraft, passenger, medium haul"
+P000117,"aircraft, passenger, short haul"
+P000118,"aircraft, passenger, very short haul"
+P000119,airport
+P000120,"alfalfa-grass mixture, Swiss integrated production"
+P000121,alfalfa-grass silage
+P000122,"alkyd paint, white, without solvent, in 60% solution state"
+P000123,"alkyd paint, white, without water, in 60% solution state"
+P000124,"alkyd resin, long oil, without solvent, in 70% white spirit solution state"
+P000125,alkyl sulfate (C12-14)
+P000126,"alkylbenzene sulfonate, linear, petrochemical"
+P000127,"alkylbenzene, linear"
+P000128,"alkylketene dimer sizing agent, for paper production"
+P000129,allyl chloride
+P000130,almond
+P000131,alpha-naphthol
+P000132,alpha-picoline
+P000133,alumina saggar
+P000134,"aluminium alloy, AlLi"
+P000135,"aluminium alloy, AlMg3"
+P000136,"aluminium alloy, metal matrix composite"
+P000137,"aluminium around steel bi-metal stranded cable, 3x3.67mm external diameter wire"
+P000138,"aluminium around steel bi-metal wire, 3.67mm external diameter"
+P000139,aluminium casting facility
+P000140,aluminium chloride
+P000141,"aluminium collector foil, for Li-ion battery"
+P000142,aluminium electrolysis facility
+P000143,aluminium fluoride
+P000144,aluminium hydroxide
+P000145,aluminium hydroxide factory
+P000146,aluminium in car shredder residue
+P000147,aluminium melting furnace
+P000148,aluminium oxide factory
+P000149,"aluminium oxide, metallurgical"
+P000150,"aluminium oxide, non-metallurgical"
+P000151,"aluminium removed by drilling, computer numerical controlled"
+P000152,"aluminium removed by drilling, conventional"
+P000153,"aluminium removed by milling, average"
+P000154,"aluminium removed by milling, dressing"
+P000155,"aluminium removed by milling, large parts"
+P000156,"aluminium removed by milling, small parts"
+P000157,"aluminium removed by turning, average, computer numerical controlled"
+P000158,"aluminium removed by turning, average, conventional"
+P000159,"aluminium removed by turning, primarily dressing, computer numerical controlled"
+P000160,"aluminium removed by turning, primarily dressing, conventional"
+P000161,"aluminium removed by turning, primarily roughing, computer numerical controlled"
+P000162,"aluminium removed by turning, primarily roughing, conventional"
+P000163,"aluminium scrap, new"
+P000164,"aluminium scrap, post-consumer"
+P000165,"aluminium scrap, post-consumer, prepared for melting"
+P000166,"aluminium sulfate, powder"
+P000167,"aluminium sulfate, without water, in 4.33% aluminium solution state"
+P000168,"aluminium, cast alloy"
+P000169,"aluminium, in mixed metal scrap"
+P000170,"aluminium, primary, cast alloy slab from continuous casting"
+P000171,"aluminium, primary, ingot"
+P000172,"aluminium, primary, liquid"
+P000173,"aluminium, wrought alloy"
+P000174,amidosulfuron
+P000175,amine oxides
+P000176,aminopyridine
+P000177,"ammonia, anhydrous, liquid"
+P000178,ammonium bicarbonate
+P000179,ammonium carbonate
+P000180,ammonium chloride
+P000181,ammonium nitrate
+P000182,ammonium nitrate phosphate
+P000183,ammonium nitrite
+P000184,ammonium paratungstate
+P000185,ammonium sulfate
+P000186,ammonium thiocyanate
+P000187,"anaerobic digestion plant, agricultural"
+P000188,"anaerobic digestion plant, agriculture, with methane recovery"
+P000189,"anaerobic digestion plant, for biowaste"
+P000190,"anaerobic digestion plant, for sewage sludge"
+P000191,anhydrite
+P000192,anhydrite floor
+P000193,anhydrite rock
+P000194,"anhydrite, burned"
+P000195,aniline
+P000196,anionic resin
+P000197,anode factory
+P000198,anode refinery
+P000199,"anode slime from electrorefining of copper, anode"
+P000200,"anode, for metal electrolysis"
+P000201,"anode, graphite, for Li-ion battery"
+P000202,"anode, paste, for aluminium electrolysis"
+P000203,"anode, prebake, for aluminium electrolysis"
+P000204,"anode, silicon coated graphite, for Li-ion battery"
+P000205,"anodising, aluminium sheet"
+P000206,anthranilic acid
+P000207,anthraquinone
+P000208,"anti-reflex-coating, etching, solar glass"
+P000209,antifouling paint emissions
+P000210,antimony
+P000211,"antimony slag, desulfurised"
+P000212,"antimony slag, water-quenched"
+P000213,apple
+P000214,"apple, organic"
+P000215,"application of plant protection product, by airplane"
+P000216,"application of plant protection product, by field sprayer"
+P000217,"application of plant protection product, fumigation"
+P000218,apricot
+P000219,"argon, crude, liquid"
+P000220,"argon, liquid"
+P000221,arsine
+P000222,"asbestos, chrysotile type"
+P000223,ascorbic acid
+P000224,ash from deinking sludge
+P000225,ash from paper production sludge
+P000226,"ash, from combustion of bagasse from sugarcane"
+P000227,"ash, from combustion of straw"
+P000228,"asparagus seedling, for planting"
+P000229,"assembly of generator and motor, auxilliaries and energy use, for mini CHP plant"
+P000230,"assembly of generator and motor, auxilliaries and energy use, heat and power co-generation unit, 160kW electrical"
+P000231,"assembly of liquid crystal display, auxilliaries and energy use"
+P000232,atrazine
+P000233,aubergine
+P000234,autoclaved aerated concrete block
+P000235,"auxiliary heating unit, electric, 5kW"
+P000236,average incineration residue
+P000237,avocado
+P000238,azodicarbonamide
+P000239,"backlight, for liquid crystal display"
+P000240,"bagasse, from sugarcane"
+P000241,"bagasse, from sweet sorghum"
+P000242,baked block scrap
+P000243,bale loading
+P000244,baling
+P000245,bamboo culm
+P000246,bamboo pole
+P000247,banana
+P000248,barge
+P000249,barge tanker
+P000250,barite
+P000251,barium carbonate
+P000252,barium hydroxide
+P000253,barium oxide
+P000254,barium sulfide
+P000255,bark
+P000256,"bark chips, wet, measured as dry mass"
+P000257,barley grain
+P000258,"barley grain, Swiss integrated production"
+P000259,"barley grain, feed"
+P000260,"barley grain, feed, Swiss integrated production"
+P000261,"barley grain, feed, organic"
+P000262,"barley grain, organic"
+P000263,"barley seed, Swiss integrated production, for sowing"
+P000264,"barley seed, for sowing"
+P000265,"barley seed, organic, for sowing"
+P000266,basalt
+P000267,base oil
+P000268,base plaster
+P000269,basic oxygen furnace dust
+P000270,basic oxygen furnace secondary metallurgy slag
+P000271,basic oxygen furnace slag
+P000272,basic oxygen furnace sludge
+P000273,basic oxygen furnace waste
+P000274,"batch dyeing, fibre, cotton"
+P000275,"battery cell, Li-ion, LFP"
+P000276,"battery cell, Li-ion, LiMn2O4"
+P000277,"battery cell, Li-ion, NCA"
+P000278,"battery cell, Li-ion, NMC111"
+P000279,"battery cell, Li-ion, NMC532"
+P000280,"battery cell, Li-ion, NMC622"
+P000281,"battery cell, Li-ion, NMC811"
+P000282,"battery management system, for Li-ion battery"
+P000283,"battery module packaging, Li-ion"
+P000284,battery separator
+P000285,"battery, Li-ion, LFP, rechargeable"
+P000286,"battery, Li-ion, LiMn2O4, rechargeable"
+P000287,"battery, Li-ion, NCA, rechargeable"
+P000288,"battery, Li-ion, NMC111, rechargeable"
+P000289,"battery, Li-ion, NMC532, rechargeable"
+P000290,"battery, Li-ion, NMC622, rechargeable"
+P000291,"battery, Li-ion, NMC811, rechargeable"
+P000292,"battery, Na-NiCl, rechargeable"
+P000293,"battery, NiMH, rechargeable"
+P000294,"battery, lead acid, rechargeable, stationary"
+P000295,bauxite
+P000296,bean
+P000297,"bean, organic"
+P000298,"beet seed, Swiss integrated production, for sowing"
+P000299,bell pepper
+P000300,bentonite
+P000301,bentonite quarry infrastructure
+P000302,benzal chloride
+P000303,benzaldehyde
+P000304,benzaldehyde-2-sulfonic acid
+P000305,benzene
+P000306,benzimidazole-compound
+P000307,benzo[thia]diazole-compound
+P000308,benzoic acid
+P000309,benzoic-compound
+P000310,benzyl alcohol
+P000311,benzyl chloride
+P000312,beryllium
+P000313,beryllium hydroxide
+P000314,beverage carton converting
+P000315,"beverage carton, 1 L, for UHT milk (ambient)"
+P000316,"beverage carton, 1 L, for fresh milk (chilled)"
+P000317,"beverage carton, 1 L, for juice (ambient)"
+P000318,bicycle
+P000319,bilge oil
+P000320,biogas
+P000321,"biogas, from grass"
+P000322,"biomethane, high pressure"
+P000323,"biomethane, high pressure, vehicle grade"
+P000324,"biomethane, low pressure"
+P000325,"biomethane, low pressure, vehicle grade"
+P000326,"biomethane, medium pressure, vehicle grade"
+P000327,biowaste
+P000328,"biowaste, garden waste"
+P000329,"biowaste, kitchen and garden waste"
+P000330,bipyridylium-compound
+P000331,bisphenol A epoxy based vinyl ester resin
+P000332,"bisphenol A, powder"
+P000333,"bitumen adhesive compound, cold"
+P000334,"bitumen adhesive compound, hot"
+P000335,bitumen seal
+P000336,"bitumen seal, Alu80"
+P000337,"bitumen seal, V60"
+P000338,"bitumen seal, VA4"
+P000339,"bitumen seal, polymer EP4 flame retardant"
+P000340,blast furnace
+P000341,blast furnace dust
+P000342,blast furnace slag
+P000343,blast furnace sludge
+P000344,blast oxygen furnace converter
+P000345,blasting
+P000346,bleach
+P000347,"bleaching and dyeing, yarn"
+P000348,"bleaching, textile"
+P000349,blow moulding
+P000350,"blower and heat exchange unit, Avent E 97"
+P000351,"blower and heat exchange unit, GE 250 RH"
+P000352,"blower and heat exchange unit, KWL 250"
+P000353,"blower and heat exchange unit, KWLC 1200"
+P000354,"blower and heat exchange unit, Storkair G 90"
+P000355,"blower and heat exchange unit, Twl-700"
+P000356,"blower and heat exchange unit, central, 600-1200 m3/h"
+P000357,"blower and heat exchange unit, decentralized, 180-250 m3/h"
+P000358,"borax, anhydrous, powder"
+P000359,"borehole heat exchanger, 150m"
+P000360,"boric acid, anhydrous, powder"
+P000361,boric oxide
+P000362,boron carbide
+P000363,boron trifluoride
+P000364,"bottom ash, MSWI, LDPE in waste fresh milk carton (chilled), post-industrial"
+P000365,"bottom ash, MSWI, LDPE/Alu in waste UHT milk carton (ambient), post-industrial"
+P000366,"bottom ash, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial"
+P000367,"bottom ash, MSWI, aluminium in car shredder residue"
+P000368,"bottom ash, MSWI, biowaste"
+P000369,"bottom ash, MSWI, cake from recycling of waste plastic, WEEE"
+P000370,"bottom ash, MSWI, cake from sorting of waste plastic"
+P000371,"bottom ash, MSWI, coating from waste CRT display"
+P000372,"bottom ash, MSWI, copper in car shredder residue"
+P000373,"bottom ash, MSWI, digester sludge"
+P000374,"bottom ash, MSWI, hard coal ash"
+P000375,"bottom ash, MSWI, lead in car shredder residue"
+P000376,"bottom ash, MSWI, lignite ash"
+P000377,"bottom ash, MSWI, municipal solid waste"
+P000378,"bottom ash, MSWI, raw sewage sludge"
+P000379,"bottom ash, MSWI, residue from mechanical treatment, CRT display"
+P000380,"bottom ash, MSWI, residue from mechanical treatment, IT accessory"
+P000381,"bottom ash, MSWI, residue from mechanical treatment, LCD"
+P000382,"bottom ash, MSWI, residue from mechanical treatment, desktop computer"
+P000383,"bottom ash, MSWI, residue from mechanical treatment, industrial device"
+P000384,"bottom ash, MSWI, residue from mechanical treatment, laptop computer"
+P000385,"bottom ash, MSWI, residue from mechanical treatment, laser printer"
+P000386,"bottom ash, MSWI, residue from shredder fraction from manual dismantling"
+P000387,"bottom ash, MSWI, residues from sorting of waste plastic"
+P000388,"bottom ash, MSWI, sieving machine sludge from recycling of HDPE"
+P000389,"bottom ash, MSWI, spent anion exchange resin from potable water production"
+P000390,"bottom ash, MSWI, spent cation exchange resin from potable water production"
+P000391,"bottom ash, MSWI, steel in car shredder residue"
+P000392,"bottom ash, MSWI, used LCD module"
+P000393,"bottom ash, MSWI, waste aluminium"
+P000394,"bottom ash, MSWI, waste bitumen sheet"
+P000395,"bottom ash, MSWI, waste building wood, chrome preserved"
+P000396,"bottom ash, MSWI, waste cement-fibre slab, dismantled"
+P000397,"bottom ash, MSWI, waste copper"
+P000398,"bottom ash, MSWI, waste emulsion paint"
+P000399,"bottom ash, MSWI, waste expanded polystyrene"
+P000400,"bottom ash, MSWI, waste glass"
+P000401,"bottom ash, MSWI, waste graphical paper"
+P000402,"bottom ash, MSWI, waste newspaper"
+P000403,"bottom ash, MSWI, waste packaging paper"
+P000404,"bottom ash, MSWI, waste paint"
+P000405,"bottom ash, MSWI, waste paperboard"
+P000406,"bottom ash, MSWI, waste plastic, WEEE, dust"
+P000407,"bottom ash, MSWI, waste plastic, consumer electronics"
+P000408,"bottom ash, MSWI, waste plastic, industrial electronics"
+P000409,"bottom ash, MSWI, waste plastic, mixture"
+P000410,"bottom ash, MSWI, waste polyethylene"
+P000411,"bottom ash, MSWI, waste polyethylene terephthalate"
+P000412,"bottom ash, MSWI, waste polyethylene terephthalate, dust"
+P000413,"bottom ash, MSWI, waste polypropylene"
+P000414,"bottom ash, MSWI, waste polystyrene"
+P000415,"bottom ash, MSWI, waste polyurethane"
+P000416,"bottom ash, MSWI, waste polyvinylchloride"
+P000417,"bottom ash, MSWI, waste polyvinylfluoride"
+P000418,"bottom ash, MSWI, waste rubber, unspecified"
+P000419,"bottom ash, MSWI, waste sealing sheet, polyethylene"
+P000420,"bottom ash, MSWI, waste sealing sheet, polyvinylchloride"
+P000421,"bottom ash, MSWI, waste sink from recycling of HDPE"
+P000422,"bottom ash, MSWI, waste steel"
+P000423,"bottom ash, MSWI, waste textile, soiled"
+P000424,"bottom ash, MSWI, waste tin sheet"
+P000425,"bottom ash, MSWI, waste vapour barrier, flame-retarded"
+P000426,"bottom ash, MSWI, waste wire plastic"
+P000427,"bottom ash, MSWI, waste wood pole, chrome preserved"
+P000428,"bottom ash, MSWI, waste wood, untreated"
+P000429,"bottom ash, MSWI, wood ash mixture, pure"
+P000430,"bottom ash, MSWI, zinc in car shredder residue"
+P000431,"bottom ash, MSWI-WWT, WW from CRT production"
+P000432,"bottom ash, MSWI-WWT, WW from GGBFS production"
+P000433,"bottom ash, MSWI-WWT, WW from LCD backlight production"
+P000434,"bottom ash, MSWI-WWT, WW from LCD production"
+P000435,"bottom ash, MSWI-WWT, WW from PET pelletising"
+P000436,"bottom ash, MSWI-WWT, WW from PV cell production"
+P000437,"bottom ash, MSWI-WWT, WW from ammonium paratungstate production"
+P000438,"bottom ash, MSWI-WWT, WW from black chrome coating"
+P000439,"bottom ash, MSWI-WWT, WW from ceramic production"
+P000440,"bottom ash, MSWI-WWT, WW from concrete production"
+P000441,"bottom ash, MSWI-WWT, WW from glass production"
+P000442,"bottom ash, MSWI-WWT, WW from grass refinery"
+P000443,"bottom ash, MSWI-WWT, WW from hard fibreboard production"
+P000444,"bottom ash, MSWI-WWT, WW from liquid crystal production"
+P000445,"bottom ash, MSWI-WWT, WW from maize starch production"
+P000446,"bottom ash, MSWI-WWT, WW from medium density board production"
+P000447,"bottom ash, MSWI-WWT, WW from particle board production"
+P000448,"bottom ash, MSWI-WWT, WW from pig iron production"
+P000449,"bottom ash, MSWI-WWT, WW from plywood production"
+P000450,"bottom ash, MSWI-WWT, WW from polyester recycling"
+P000451,"bottom ash, MSWI-WWT, WW from potato starch production"
+P000452,"bottom ash, MSWI-WWT, WW from recycling of waste PET"
+P000453,"bottom ash, MSWI-WWT, WW from recycling of waste PP"
+P000454,"bottom ash, MSWI-WWT, WW from soft fibreboard production"
+P000455,"bottom ash, MSWI-WWT, WW from textile production"
+P000456,"bottom ash, MSWI-WWT, WW from tube collector production"
+P000457,"bottom ash, MSWI-WWT, WW from vegetable oil refinery"
+P000458,"bottom ash, MSWI-WWT, WW from wafer fabrication"
+P000459,"bottom ash, MSWI-WWT, WW, average"
+P000460,"bottom ash, MSWI-WWT, condensate from light oil boiler"
+P000461,"bottom ash, MSWI-WWT, heat carrier liquid, 40% C3H8O2"
+P000462,"bottom ash, MSWI-WWT, rainwater mineral oil storage"
+P000463,"bottom ash, MSWI-WWT-SLF, cake from recycling of waste plastic, WEEE"
+P000464,"bottom ash, MSWI-WWT-SLF, cake from sorting of waste plastic"
+P000465,"bottom ash, MSWI-WWT-SLF, hard coal ash"
+P000466,"bottom ash, MSWI-WWT-SLF, inert waste"
+P000467,"bottom ash, MSWI-WWT-SLF, lignite ash"
+P000468,"bottom ash, MSWI-WWT-SLF, municipal solid waste"
+P000469,"bottom ash, MSWI-WWT-SLF, refinery sludge"
+P000470,"bottom ash, MSWI-WWT-SLF, residue from cooling tower"
+P000471,"bottom ash, MSWI-WWT-SLF, sludge from pulp and paper production"
+P000472,"bottom ash, MSWI-WWT-SLF, waste aluminium"
+P000473,"bottom ash, MSWI-WWT-SLF, waste asphalt"
+P000474,"bottom ash, MSWI-WWT-SLF, waste bitumen"
+P000475,"bottom ash, MSWI-WWT-SLF, waste emulsion paint"
+P000476,"bottom ash, MSWI-WWT-SLF, waste glass"
+P000477,"bottom ash, MSWI-WWT-SLF, waste graphical paper"
+P000478,"bottom ash, MSWI-WWT-SLF, waste gypsum"
+P000479,"bottom ash, MSWI-WWT-SLF, waste packaging paper"
+P000480,"bottom ash, MSWI-WWT-SLF, waste paint"
+P000481,"bottom ash, MSWI-WWT-SLF, waste paperboard"
+P000482,"bottom ash, MSWI-WWT-SLF, waste plastic plaster"
+P000483,"bottom ash, MSWI-WWT-SLF, waste plastic, mixture"
+P000484,"bottom ash, MSWI-WWT-SLF, waste polyethylene"
+P000485,"bottom ash, MSWI-WWT-SLF, waste polyethylene terephthalate"
+P000486,"bottom ash, MSWI-WWT-SLF, waste polypropylene"
+P000487,"bottom ash, MSWI-WWT-SLF, waste polystyrene"
+P000488,"bottom ash, MSWI-WWT-SLF, waste polyurethane"
+P000489,"bottom ash, MSWI-WWT-SLF, waste polyvinylchloride"
+P000490,"bottom ash, MSWI-WWT-SLF, waste tin sheet"
+P000491,"bottom ash, MSWI-WWT-SLF, waste wood, untreated"
+P000492,"bottom ash, MSWI-WWT-SLF, wood ash mixture, pure"
+P000493,"bottom ash, MSWI-WWT-SLF[W], waste plastic, consumer electronics"
+P000494,"bottom ash, MSWI-WWT[R], WW from anaerobic digestion of whey"
+P000495,"bottom ash, MSWI-WWT[U], WW from lorry production"
+P000496,"bottom ash, MSWI[F], aluminium in car shredder residue"
+P000497,"bottom ash, MSWI[F], biowaste"
+P000498,"bottom ash, MSWI[F], coating from waste CRT display"
+P000499,"bottom ash, MSWI[F], copper in car shredder residue"
+P000500,"bottom ash, MSWI[F], digester sludge"
+P000501,"bottom ash, MSWI[F], hard coal ash"
+P000502,"bottom ash, MSWI[F], lead in car shredder residue"
+P000503,"bottom ash, MSWI[F], lignite ash"
+P000504,"bottom ash, MSWI[F], municipal solid waste"
+P000505,"bottom ash, MSWI[F], raw sewage sludge"
+P000506,"bottom ash, MSWI[F], residue from mechanical treatment, CRT display"
+P000507,"bottom ash, MSWI[F], residue from mechanical treatment, IT accessory"
+P000508,"bottom ash, MSWI[F], residue from mechanical treatment, LCD"
+P000509,"bottom ash, MSWI[F], residue from mechanical treatment, desktop computer"
+P000510,"bottom ash, MSWI[F], residue from mechanical treatment, industrial device"
+P000511,"bottom ash, MSWI[F], residue from mechanical treatment, laptop computer"
+P000512,"bottom ash, MSWI[F], residue from mechanical treatment, laser printer"
+P000513,"bottom ash, MSWI[F], residue from shredder fraction from manual dismantling"
+P000514,"bottom ash, MSWI[F], spent anion exchange resin from potable water production"
+P000515,"bottom ash, MSWI[F], spent cation exchange resin from potable water production"
+P000516,"bottom ash, MSWI[F], steel in car shredder residue"
+P000517,"bottom ash, MSWI[F], used LCD module"
+P000518,"bottom ash, MSWI[F], waste aluminium"
+P000519,"bottom ash, MSWI[F], waste bitumen sheet"
+P000520,"bottom ash, MSWI[F], waste building wood, chrome preserved"
+P000521,"bottom ash, MSWI[F], waste cement-fibre slab, dismantled"
+P000522,"bottom ash, MSWI[F], waste copper"
+P000523,"bottom ash, MSWI[F], waste emulsion paint"
+P000524,"bottom ash, MSWI[F], waste expanded polystyrene"
+P000525,"bottom ash, MSWI[F], waste glass"
+P000526,"bottom ash, MSWI[F], waste graphical paper"
+P000527,"bottom ash, MSWI[F], waste newspaper"
+P000528,"bottom ash, MSWI[F], waste packaging paper"
+P000529,"bottom ash, MSWI[F], waste paint"
+P000530,"bottom ash, MSWI[F], waste paperboard"
+P000531,"bottom ash, MSWI[F], waste plastic, consumer electronics"
+P000532,"bottom ash, MSWI[F], waste plastic, industrial electronics"
+P000533,"bottom ash, MSWI[F], waste plastic, mixture"
+P000534,"bottom ash, MSWI[F], waste polyethylene"
+P000535,"bottom ash, MSWI[F], waste polyethylene terephthalate"
+P000536,"bottom ash, MSWI[F], waste polypropylene"
+P000537,"bottom ash, MSWI[F], waste polystyrene"
+P000538,"bottom ash, MSWI[F], waste polyurethane"
+P000539,"bottom ash, MSWI[F], waste polyvinylchloride"
+P000540,"bottom ash, MSWI[F], waste polyvinylfluoride"
+P000541,"bottom ash, MSWI[F], waste rubber, unspecified"
+P000542,"bottom ash, MSWI[F], waste sealing sheet, polyethylene"
+P000543,"bottom ash, MSWI[F], waste sealing sheet, polyvinylchloride"
+P000544,"bottom ash, MSWI[F], waste steel"
+P000545,"bottom ash, MSWI[F], waste textile, soiled"
+P000546,"bottom ash, MSWI[F], waste tin sheet"
+P000547,"bottom ash, MSWI[F], waste vapour barrier, flame-retarded"
+P000548,"bottom ash, MSWI[F], waste wire plastic"
+P000549,"bottom ash, MSWI[F], waste wood pole, chrome preserved"
+P000550,"bottom ash, MSWI[F], waste wood, untreated"
+P000551,"bottom ash, MSWI[F], wood ash mixture, pure"
+P000552,"bottom ash, MSWI[F], zinc in car shredder residue"
+P000553,"bottom ash, MSWI[F]-WWT, WW from CRT production"
+P000554,"bottom ash, MSWI[F]-WWT, WW from LCD backlight production"
+P000555,"bottom ash, MSWI[F]-WWT, WW from LCD production"
+P000556,"bottom ash, MSWI[F]-WWT, WW from PV cell production"
+P000557,"bottom ash, MSWI[F]-WWT, WW from black chrome coating"
+P000558,"bottom ash, MSWI[F]-WWT, WW from ceramic production"
+P000559,"bottom ash, MSWI[F]-WWT, WW from concrete production"
+P000560,"bottom ash, MSWI[F]-WWT, WW from glass production"
+P000561,"bottom ash, MSWI[F]-WWT, WW from grass refinery"
+P000562,"bottom ash, MSWI[F]-WWT, WW from liquid crystal production"
+P000563,"bottom ash, MSWI[F]-WWT, WW from maize starch production"
+P000564,"bottom ash, MSWI[F]-WWT, WW from pig iron production"
+P000565,"bottom ash, MSWI[F]-WWT, WW from plywood production"
+P000566,"bottom ash, MSWI[F]-WWT, WW from potato starch production"
+P000567,"bottom ash, MSWI[F]-WWT, WW from soft fibreboard production"
+P000568,"bottom ash, MSWI[F]-WWT, WW from tube collector production"
+P000569,"bottom ash, MSWI[F]-WWT, WW from wafer fabrication"
+P000570,"bottom ash, MSWI[F]-WWT, WW, average"
+P000571,"bottom ash, MSWI[F]-WWT, condensate from light oil boiler"
+P000572,"bottom ash, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2"
+P000573,"bottom ash, MSWI[F]-WWT, rainwater mineral oil storage"
+P000574,"bottom ash, MSWI[F]-WWT-SLF, refinery sludge"
+P000575,"bottom ash, MSWI[F]-WWT-SLF, residue from cooling tower"
+P000576,"bottom ash, MSWI[F]-WWT-SLF, sludge from pulp and paper production"
+P000577,"bottom ash, MSWI[F]-WWT-SLF, waste aluminium"
+P000578,"bottom ash, MSWI[F]-WWT-SLF, waste asphalt"
+P000579,"bottom ash, MSWI[F]-WWT-SLF, waste bitumen"
+P000580,"bottom ash, MSWI[F]-WWT-SLF, waste emulsion paint"
+P000581,"bottom ash, MSWI[F]-WWT-SLF, waste graphical paper"
+P000582,"bottom ash, MSWI[F]-WWT-SLF, waste gypsum"
+P000583,"bottom ash, MSWI[F]-WWT-SLF, waste newspaper"
+P000584,"bottom ash, MSWI[F]-WWT-SLF, waste paint"
+P000585,"bottom ash, MSWI[F]-WWT-SLF, waste paperboard"
+P000586,"bottom ash, MSWI[F]-WWT-SLF, waste plastic plaster"
+P000587,"bottom ash, MSWI[F]-WWT-SLF, waste plastic, mixture"
+P000588,"bottom ash, MSWI[F]-WWT-SLF, waste polyethylene"
+P000589,"bottom ash, MSWI[F]-WWT-SLF, waste polyethylene terephthalate"
+P000590,"bottom ash, MSWI[F]-WWT-SLF, waste polypropylene"
+P000591,"bottom ash, MSWI[F]-WWT-SLF, waste polystyrene"
+P000592,"bottom ash, MSWI[F]-WWT-SLF, waste polyurethane"
+P000593,"bottom ash, MSWI[F]-WWT-SLF, waste polyvinylchloride"
+P000594,"bottom ash, MSWI[F]-WWT-SLF, waste wood, untreated"
+P000595,"bottom ash, MSWI[F]-WWT-SLF, wood ash mixture, pure"
+P000596,"bottom ash, MSWI[F]-WWT[R], WW from anaerobic digestion of whey"
+P000597,"bottom ash, MSWI[F]-WWT[U], WW from lorry production"
+P000598,"brake wear emissions, lorry"
+P000599,"brake wear emissions, passenger car"
+P000600,brass
+P000601,"brass removed by drilling, computer numerical controlled"
+P000602,"brass removed by drilling, conventional"
+P000603,"brass removed by turning, average, computer numerical controlled"
+P000604,"brass removed by turning, average, conventional"
+P000605,"brass removed by turning, primarily dressing, computer numerical controlled"
+P000606,"brass removed by turning, primarily dressing, conventional"
+P000607,"brass removed by turning, primarily roughing, computer numerical controlled"
+P000608,"brass removed by turning, primarily roughing, conventional"
+P000609,"brazing solder, cadmium free"
+P000610,breadcrumbs
+P000611,brick production facility
+P000612,broccoli
+P000613,"broccoli, organic"
+P000614,bromine
+P000615,bromopropane
+P000616,bromoxynil
+P000617,bronze
+P000618,"bronze scrap, post-consumer"
+P000619,building machine
+P000620,"building operation, budget hotel"
+P000621,"building operation, hostel"
+P000622,"building operation, luxury hotel"
+P000623,"building operation, upmarket hotel"
+P000624,"building, budget hotel"
+P000625,"building, hall"
+P000626,"building, hall, steel construction"
+P000627,"building, hall, wood construction"
+P000628,"building, hostel"
+P000629,"building, luxury hotel"
+P000630,"building, multi-storey"
+P000631,"building, upmarket hotel"
+P000632,"bulk carrier, for dry goods"
+P000633,bulk lead-zinc concentrate
+P000634,"bundle, energy wood, measured as dry mass"
+P000635,burnt shale
+P000636,bus
+P000637,butadiene
+P000638,"butadiene, crude"
+P000639,butane
+P000640,"butene, mixed"
+P000641,"butter, from cow milk"
+P000642,"buttermilk, from cow milk"
+P000643,butyl acrylate
+P000644,butyldiglycol acetate
+P000645,butyric acid
+P000646,butyrolactone
+P000647,cable yarder with sled winch
+P000648,cable yarding
+P000649,"cable, connector for computer, without plugs"
+P000650,"cable, data cable in infrastructure"
+P000651,"cable, network cable, category 5, without plugs"
+P000652,"cable, printer cable, without plugs"
+P000653,"cable, ribbon cable, 20-pin, with plugs"
+P000654,"cable, three-conductor cable"
+P000655,"cable, unspecified"
+P000656,cadmium
+P000657,"cadmium chloride, semiconductor-grade"
+P000658,cadmium sludge from zinc electrolysis
+P000659,cadmium sludge from zinc electrolysis stockpiling
+P000660,"cadmium sulfide, semiconductor-grade"
+P000661,"cadmium telluride, semiconductor-grade"
+P000662,"cadmium, semiconductor-grade"
+P000663,"cake from recycling of waste plastic, WEEE"
+P000664,cake from sorting of waste plastic
+P000665,calcareous marl
+P000666,calcined clay
+P000667,calcined coke fines
+P000668,calcined petroleum coke
+P000669,calcium ammonium nitrate
+P000670,calcium borates
+P000671,"calcium carbide, technical grade"
+P000672,"calcium carbonate, precipitated"
+P000673,calcium chloride
+P000674,calcium nitrate
+P000675,"calendering, rigid sheets"
+P000676,canal
+P000677,"capacitor, auxilliaries and energy use"
+P000678,"capacitor, electrolyte type, < 2cm height"
+P000679,"capacitor, electrolyte type, > 2cm height"
+P000680,"capacitor, film type, for through-hole mounting"
+P000681,"capacitor, for surface-mounting"
+P000682,"capacitor, tantalum-, for through-hole mounting"
+P000683,captan
+P000684,carbon black
+P000685,"carbon dioxide, liquid"
+P000686,carbon disulfide
+P000687,"carbon fibre reinforced plastic, injection moulded"
+P000688,carbon monoxide
+P000689,carbon tetrachloride
+P000690,"carboxymethyl cellulose, powder"
+P000691,carrot
+P000692,"carrot seed, Swiss integrated production, at farm"
+P000693,"carrot seed, for sowing"
+P000694,"carrot, organic"
+P000695,"carton board box production, with gravure printing"
+P000696,"carton board box production, with offset printing"
+P000697,cashew
+P000698,cast iron
+P000699,"cast iron removed by drilling, computer numerical controlled"
+P000700,"cast iron removed by drilling, conventional"
+P000701,"cast iron removed by milling, average"
+P000702,"cast iron removed by milling, dressing"
+P000703,"cast iron removed by milling, large parts"
+P000704,"cast iron removed by milling, small parts"
+P000705,"cast iron removed by turning, average, computer numerical controlled"
+P000706,"cast iron removed by turning, average, conventional"
+P000707,"cast iron removed by turning, primarily dressing, computer numerical controlled"
+P000708,"cast iron removed by turning, primarily dressing, conventional"
+P000709,"cast iron removed by turning, primarily roughing, computer numerical controlled"
+P000710,"cast iron removed by turning, primarily roughing, conventional"
+P000711,"casting, aluminium, lost-wax"
+P000712,"casting, brass"
+P000713,"casting, bronze"
+P000714,"casting, steel, lost-wax"
+P000715,castor bean
+P000716,"catalytic converter, oxidation, 20 litre"
+P000717,"catalytic converter, selective catalytic reduction, 200 litre"
+P000718,"catalytic converter, three-way, 19.1l"
+P000719,"catalytic converter, three-way, mini CHP plant"
+P000720,"cathode, LFP, for Li-ion battery"
+P000721,"cathode, LiMn2O4, for Li-ion battery"
+P000722,"cathode, NCA, for Li-ion battery"
+P000723,"cathode, NMC111, for Li-ion battery"
+P000724,"cathode, NMC532, for Li-ion battery"
+P000725,"cathode, NMC622, for Li-ion battery"
+P000726,"cathode, NMC811, for Li-ion battery"
+P000727,"cathode, for aluminium electrolysis"
+P000728,"cathode-ray tube, cathode ray tube display"
+P000729,cationic resin
+P000730,"cattle for slaughtering, live weight"
+P000731,cauliflower
+P000732,"cauliflower, organic"
+P000733,celery
+P000734,cellulose fibre
+P000735,cement cast plaster floor
+P000736,cement factory
+P000737,cement mortar
+P000738,cement plaster
+P000739,cement tile
+P000740,"cement, ART"
+P000741,"cement, CEM II/A"
+P000742,"cement, CEM II/A-L"
+P000743,"cement, CEM II/A-S"
+P000744,"cement, CEM II/A-V"
+P000745,"cement, CEM II/B"
+P000746,"cement, CEM II/B-L"
+P000747,"cement, CEM II/B-S"
+P000748,"cement, CEM II/B-V"
+P000749,"cement, CEM III/A"
+P000750,"cement, CEM III/B"
+P000751,"cement, CEM III/C"
+P000752,"cement, CEM IV/A"
+P000753,"cement, CEM IV/B"
+P000754,"cement, CEM V/A"
+P000755,"cement, CEM V/B"
+P000756,"cement, CP II-E"
+P000757,"cement, CP II-F"
+P000758,"cement, CP II-Z"
+P000759,"cement, CP III"
+P000760,"cement, CP IV"
+P000761,"cement, CP V RS"
+P000762,"cement, Portland"
+P000763,"cement, Portland SR3"
+P000764,"cement, Portland Slag"
+P000765,"cement, Pozzolana Portland"
+P000766,"cement, ZN/D, new alternative constituents 36-50%, in conformity with SIA 2049"
+P000767,"cement, general use (GU)"
+P000768,"cement, general use limestone (GUL)"
+P000769,"cement, type I (SM)"
+P000770,"cement, type I-PM"
+P000771,"cement, type ICo"
+P000772,"cement, type IP"
+P000773,"cement, type IP/P"
+P000774,"cement, type IS"
+P000775,"cement, type S"
+P000776,"cement, type general use"
+P000777,"cement, unspecified"
+P000778,ceramic factory
+P000779,ceramic tile
+P000780,cerium oxide
+P000781,charcoal
+P000782,"charger, electric passenger car"
+P000783,"charger, for electric scooter"
+P000784,"chassis, internet access equipment"
+P000785,"cheese, from cow milk, fresh, unripened"
+P000786,chemi-thermomechanical pulp
+P000787,chemical factory
+P000788,"chemical factory, organics"
+P000789,"chemical, inorganic"
+P000790,"chemical, organic"
+P000791,"chicken for slaughtering, live weight"
+P000792,chickpea
+P000793,chilli
+P000794,chimney
+P000795,"chipper, mobile, diesel"
+P000796,"chipper, stationary, electric"
+P000797,chloridazon
+P000798,chlorine dioxide
+P000799,"chlorine, for reuse in titanium tetrachloride production"
+P000800,"chlorine, for reuse in zirconium and hafnium tetrachloride production"
+P000801,"chlorine, gaseous"
+P000802,"chlorine, liquid"
+P000803,chlormequat chloride
+P000804,chloroacetic acid
+P000805,chloroacetyl chloride
+P000806,chlorodifluoromethane
+P000807,chloroform
+P000808,chloromethyl methyl ether
+P000809,chloronitrobenzene
+P000810,chloroprene
+P000811,chloropropionic acid
+P000812,chlorosulfonic acid
+P000813,chlorothalonil
+P000814,chlorotoluron
+P000815,chlorpropham
+P000816,"chopping, maize"
+P000817,chromite ore concentrate
+P000818,chromium
+P000819,chromium steel pipe
+P000820,"chromium steel removed by drilling, computer numerical controlled"
+P000821,"chromium steel removed by drilling, conventional"
+P000822,"chromium steel removed by milling, average"
+P000823,"chromium steel removed by milling, dressing"
+P000824,"chromium steel removed by milling, large parts"
+P000825,"chromium steel removed by milling, small parts"
+P000826,"chromium steel removed by turning, average, computer numerical controlled"
+P000827,"chromium steel removed by turning, average, conventional"
+P000828,"chromium steel removed by turning, primarily dressing, computer numerical controlled"
+P000829,"chromium steel removed by turning, primarily dressing, conventional"
+P000830,"chromium steel removed by turning, primarily roughing, computer numerical controlled"
+P000831,"chromium steel removed by turning, primarily roughing, conventional"
+P000832,"chromium trioxide, flakes"
+P000833,citric acid
+P000834,"cladding, crossbar-pole, aluminium"
+P000835,clay
+P000836,clay brick
+P000837,clay pit infrastructure
+P000838,clay plaster
+P000839,clay roof tile
+P000840,"cleaning consumables, without water, in 13.6% solution state"
+P000841,"cleft timber, measured as dry mass"
+P000842,clefting of energy wood
+P000843,clinker
+P000844,"clover seed, Swiss integrated production, at farm"
+P000845,"clover seed, Swiss integrated production, for sowing"
+P000846,coal gas
+P000847,coal slurry
+P000848,"coal stove, 5-15kW"
+P000849,coal tar
+P000850,coating from waste cathode ray tube display
+P000851,coating powder
+P000852,"coating, with melamine impregnated paper"
+P000853,cobalt
+P000854,cobalt acetate
+P000855,cobalt carbonate
+P000856,cobalt hydroxide
+P000857,cobalt oxide
+P000858,cobalt sulfate
+P000859,cobwork
+P000860,cocamide diethanolamine
+P000861,cocoa bean
+P000862,coconut husk
+P000863,"coconut oil, crude"
+P000864,"coconut, dehusked"
+P000865,cocoons
+P000866,coffee maker
+P000867,"coffee, green bean"
+P000868,coke
+P000869,"collector field area, solar thermal parabolic trough, 50 MW"
+P000870,"collector field area, solar tower power plant, 20 MW"
+P000871,combine harvesting
+P000872,"combine harvesting, maize"
+P000873,"combine harvesting, soybean"
+P000874,"combine harvesting, sweet corn"
+P000875,compact fluorescent lamp
+P000876,compost
+P000877,"composting facility, open"
+P000878,"compressed air energy storage plant, 200 MW electrical"
+P000879,"compressed air energy storage plant, adiabatic, 150 MW electrical"
+P000880,"compressed air, 1000 kPa gauge"
+P000881,"compressed air, 1200 kPa gauge"
+P000882,"compressed air, 600 kPa gauge"
+P000883,"compressed air, 700 kPa gauge"
+P000884,"compressed air, 800 kPa gauge"
+P000885,compression of sheet moulding compound
+P000886,"computer, desktop, without screen"
+P000887,"computer, laptop"
+P000888,"concentrated solar power plant, solar thermal parabolic trough, 50 MW"
+P000889,"concentrated solar power plant, solar tower, 20 MW"
+P000890,concrete block
+P000891,concrete mixing factory
+P000892,concrete roof tile
+P000893,concrete slab
+P000894,"concrete, 20MPa"
+P000895,"concrete, 25-30MPa"
+P000896,"concrete, 25MPa"
+P000897,"concrete, 30-32MPa"
+P000898,"concrete, 30MPa"
+P000899,"concrete, 35MPa"
+P000900,"concrete, 37MPa"
+P000901,"concrete, 40MPa"
+P000902,"concrete, 45MPa"
+P000903,"concrete, 50MPa"
+P000904,"concrete, medium strength"
+P000905,"concrete, normal strength"
+P000906,condensate from light oil boiler
+P000907,conditioned spent nuclear fuel
+P000908,"construction work, heat and power co-generation unit, 160kW electrical"
+P000909,"consumer electronics, mobile device, smartphone"
+P000910,"consumer electronics, mobile device, tablet"
+P000911,container ship
+P000912,"container, for collection of post-consumer waste plastic for recycling"
+P000913,"containerboard, fluting medium"
+P000914,"containerboard, linerboard"
+P000915,"containerboard, unspecified"
+P000916,"continuous dyeing, fibre, cotton"
+P000917,"contouring, brass"
+P000918,"contouring, bronze"
+P000919,"control cabinet, heat and power co-generation unit, 160kW electrical"
+P000920,"controller, for electric scooter"
+P000921,"converter, for electric passenger car"
+P000922,conveyor belt
+P000923,cookstove
+P000924,cooling energy
+P000925,"cooling energy, at -100 °C"
+P000926,"cooling energy, at -15 °C"
+P000927,"cooling energy, at -160 °C"
+P000928,"cooling energy, at -25 °C"
+P000929,"cooling energy, at -45 °C"
+P000930,"cooling energy, at -55 °C"
+P000931,copper cake
+P000932,copper carbonate
+P000933,"copper collector foil, for Li-ion battery"
+P000934,"copper concentrate, sulfide ore"
+P000935,copper in car shredder residue
+P000936,copper oxide
+P000937,"copper scrap, sorted, pressed"
+P000938,copper slag
+P000939,copper smelting facility
+P000940,copper sulfate
+P000941,copper telluride cement
+P000942,"copper, anode"
+P000943,"copper, cathode"
+P000944,copper-rich materials
+P000945,core board
+P000946,coriander
+P000947,cork slab
+P000948,"cork, raw"
+P000949,corrugated board box
+P000950,cottonseed
+P000951,cottonseed meal
+P000952,"cottonseed oil, crude"
+P000953,"cottonseed oil, refined"
+P000954,"cottonseed, for sowing"
+P000955,"cottonseed, organic"
+P000956,"cottonseed, organic, for sowing"
+P000957,"cover plaster, mineral"
+P000958,"cover plaster, organic"
+P000959,cow milk
+P000960,"cream, from cow milk"
+P000961,cross-laminated timber
+P000962,crust from Parkes process for lead production
+P000963,cryolite
+P000964,cucumber
+P000965,cumene
+P000966,cyanoacetic acid
+P000967,cyanogen chloride
+P000968,cyanuric chloride
+P000969,cyclic N-compound
+P000970,cyclohexane
+P000971,cyclohexanol
+P000972,cyclohexanone
+P000973,dairy
+P000974,damaged clay material
+P000975,"damaged clay roof tile, glazed"
+P000976,daminozide
+P000977,de-icer
+P000978,decabromodiphenyl ether
+P000979,decarbonising waste
+P000980,"decommissioned airport infrastructure, contaminated gravel"
+P000981,decommissioned chemical production facilities
+P000982,"decommissioned pipeline, natural gas"
+P000983,decommissioned road
+P000984,decommissioned tram track
+P000985,"deep drawing, steel, 10000 kN press, automode"
+P000986,"deep drawing, steel, 10000 kN press, single stroke"
+P000987,"deep drawing, steel, 3500 kN press, automode"
+P000988,"deep drawing, steel, 3500 kN press, single stroke"
+P000989,"deep drawing, steel, 38000 kN press, automode"
+P000990,"deep drawing, steel, 38000 kN press, single stroke"
+P000991,"deep drawing, steel, 650 kN press, automode"
+P000992,"deep drawing, steel, 650 kN press, single stroke"
+P000993,deep well closure
+P000994,"deep well, drilled, for geothermal power"
+P000995,"deep well, for geothermal power, onshore, 6000m"
+P000996,"degreasing, metal part in alkaline bath"
+P000997,"deinked pulp, wet lap"
+P000998,"deinking emulsion, in paper production"
+P000999,"delimbing/sorting, excavator-based processor"
+P001000,"demersal fish, fresh"
+P001001,diammonium phosphate
+P001002,diazine-compound
+P001003,diazole-compound
+P001004,diborane
+P001005,dichlobenil
+P001006,dichloromethane
+P001007,dicyclopentadiene based unsaturated polyester resin
+P001008,diesel
+P001009,"diesel, burned in agricultural machinery"
+P001010,"diesel, burned in building machine"
+P001011,"diesel, burned in diesel-electric generating set, 10MW"
+P001012,"diesel, burned in diesel-electric generating set, 10MW, for oil and gas extraction"
+P001013,"diesel, burned in diesel-electric generating set, 18.5kW"
+P001014,"diesel, burned in fishing vessel"
+P001015,"diesel, low-sulfur"
+P001016,"diesel-electric generating set, 10MW"
+P001017,"diesel-electric generating set, 18.5kW"
+P001018,diethanolamine
+P001019,diethyl carbonate
+P001020,"diethyl ether, without water, in 99.95% solution state"
+P001021,diethylene glycol
+P001022,digester sludge
+P001023,diisopropyl ether
+P001024,dimethenamide
+P001025,dimethyl carbonate
+P001026,dimethyl ether
+P001027,dimethyl hexanediol
+P001028,dimethyl hexynediol
+P001029,dimethyl malonate
+P001030,dimethyl sulfate
+P001031,dimethyl sulfide
+P001032,dimethyl sulfoxide
+P001033,dimethylacetamide
+P001034,dimethylamine
+P001035,dimethylamine borane
+P001036,dimethylaminopropylamine
+P001037,dimethyldichlorosilane
+P001038,dinitroaniline-compound
+P001039,dinitrogen tetroxide
+P001040,dioctyl adipate
+P001041,dioctyl terephthalate
+P001042,"diode, auxilliaries and energy use"
+P001043,"diode, glass-, for surface-mounting"
+P001044,"diode, glass-, for through-hole mounting"
+P001045,dioxane
+P001046,diphenylether-compound
+P001047,dipropyl amine
+P001048,dipropylene glycol monomethyl ether
+P001049,dishwasher
+P001050,"disk drive, CD/DVD, ROM, for desktop computer"
+P001051,"disk drive, CD/DVD, ROM, for laptop computer"
+P001052,disodium disulfite
+P001053,disodium phosphate
+P001054,"display, cathode ray tube, 17 inches"
+P001055,"display, liquid crystal, 17 inches"
+P001056,distillate gas oil
+P001057,"distribution network, electricity, low voltage"
+P001058,dithiocarbamate-compound
+P001059,dodecanol
+P001060,dolomite
+P001061,dolomite quarry infrastructure
+P001062,"door, inner, glass-wood"
+P001063,"door, inner, wood"
+P001064,"door, outer, wood-aluminium"
+P001065,"door, outer, wood-glass"
+P001066,"drawing of pipe, steel"
+P001067,"dried roughage store, air dried, solar"
+P001068,"dried roughage store, cold-air dried, conventional"
+P001069,"dried roughage store, non ventilated"
+P001070,drilling waste
+P001071,dross from Al electrolysis
+P001072,dryer
+P001073,"drying of bread grain, seed and legumes"
+P001074,drying of feed grain
+P001075,drying of grass
+P001076,drying of lentils
+P001077,drying of maize grain
+P001078,drying of maize straw and whole-plant
+P001079,drying of protein pea
+P001080,"drying, natural gas"
+P001081,dung slab
+P001082,"dust collector, electrostatic precipitator, for domestic use"
+P001083,"dust collector, electrostatic precipitator, for industrial use"
+P001084,"dust collector, multicyclone"
+P001085,dysprosium oxide
+P001086,electric arc furnace
+P001087,electric arc furnace dust
+P001088,electric arc furnace secondary metallurgy slag
+P001089,electric arc furnace slag
+P001090,electric bicycle
+P001091,"electric connector, peripheral component interconnect buss"
+P001092,"electric connector, peripheral type buss"
+P001093,"electric connector, wire clamp"
+P001094,electric kettle
+P001095,"electric motor, electric passenger car"
+P001096,"electric motor, for electric scooter"
+P001097,"electric motor, vehicle"
+P001098,"electric parts, heat and power co-generation unit, 160kW electrical"
+P001099,"electric parts, mini CHP plant"
+P001100,"electric scooter, without battery"
+P001101,"electricity, for reuse in municipal waste incineration only"
+P001102,"electricity, high voltage"
+P001103,"electricity, high voltage, aluminium industry"
+P001104,"electricity, high voltage, cobalt industry"
+P001105,"electricity, high voltage, for Swiss Federal Railways"
+P001106,"electricity, high voltage, for internal use in coal mining"
+P001107,"electricity, high voltage, renewable energy products"
+P001108,"electricity, low voltage"
+P001109,"electricity, low voltage, renewable energy products"
+P001110,"electricity, medium voltage"
+P001111,"electricity, medium voltage, aluminium industry"
+P001112,"electricity, medium voltage, cobalt industry"
+P001113,"electricity, medium voltage, renewable energy products"
+P001114,"electrode, negative, LiC6"
+P001115,"electrode, negative, Ni"
+P001116,"electrode, positive, LaNi5"
+P001117,"electrolyte, KOH, LiOH additive"
+P001118,"electrolyte, copper-rich"
+P001119,"electrolyte, for Li-ion battery"
+P001120,"electrolyte, for Na-ion battery"
+P001121,"electrolyte, for solid oxide fuel cell"
+P001122,"electrolyte, nickel-rich"
+P001123,"electron gun, for cathode ray tube display"
+P001124,electronic component factory
+P001125,"electronic component machinery, unspecified"
+P001126,"electronic component, active, unspecified"
+P001127,"electronic component, passive, mobile, earpiece and speaker"
+P001128,"electronic component, passive, unspecified"
+P001129,electronics scrap
+P001130,electronics scrap from control units
+P001131,"electronics, for control units"
+P001132,electrostatic paint
+P001133,"elevator, hydraulic"
+P001134,enamelling
+P001135,"energy and auxilliary inputs, metal working factory"
+P001136,"energy and auxilliary inputs, metal working machine"
+P001137,"energy feed, gross"
+P001138,"energy requirement for assembly of heat and power co-generation unit, 160kW electrical"
+P001139,energy saving
+P001140,"energy use, electric bicycle"
+P001141,"energy use, electric bicycle, electricity from renewable energy products"
+P001142,energy wood harvester
+P001143,"enriched uranium, 4.2%"
+P001144,enzymes
+P001145,epichlorohydrin
+P001146,"epoxy resin insulator, Al2O3"
+P001147,"epoxy resin insulator, SiO2"
+P001148,"epoxy resin, liquid"
+P001149,erbium oxide
+P001150,establishing orchard
+P001151,esterquat
+P001152,esters of versatic acid
+P001153,ethane
+P001154,ethanol fermentation plant
+P001155,"ethanol, without water, in 95% solution state, from fermentation"
+P001156,"ethanol, without water, in 99.7% solution state, from ethylene"
+P001157,"ethanol, without water, in 99.7% solution state, from fermentation"
+P001158,"ethanol, without water, in 99.7% solution state, from fermentation, vehicle grade"
+P001159,ethephon
+P001160,ethoxylated alcohol (AE11)
+P001161,ethoxylated alcohol (AE3)
+P001162,ethoxylated alcohol (AE7)
+P001163,ethoxylated alcohol (AE>20)
+P001164,ethyl acetate
+P001165,ethyl acrylate
+P001166,ethyl benzene
+P001167,ethyl tert-butyl ether
+P001168,ethylamine
+P001169,ethylene
+P001170,ethylene bromide
+P001171,ethylene carbonate
+P001172,ethylene diamine
+P001173,ethylene dichloride
+P001174,ethylene glycol
+P001175,ethylene glycol diethyl ether
+P001176,ethylene glycol dimethyl ether
+P001177,ethylene glycol monoethyl ether
+P001178,ethylene oxide
+P001179,ethylene vinyl acetate copolymer
+P001180,"ethylvinylacetate, foil"
+P001181,"eucalyptus seedling, for planting"
+P001182,europium oxide
+P001183,evacuated tube collector
+P001184,evaporation of milk
+P001185,"excavation, hydraulic digger"
+P001186,"excavation, skid-steer loader"
+P001187,"exhaust air outlet, steel/aluminium, 85x365 mm"
+P001188,"exhaust air roof hood, steel, DN 400"
+P001189,"exhaust air valve, in-wall housing, plastic/steel, DN 125"
+P001190,expanded clay
+P001191,expanded perlite
+P001192,expanded vermiculite
+P001193,"expansion vessel, 25l"
+P001194,"expansion vessel, 80l"
+P001195,"explosive, tovex"
+P001196,explosives factory
+P001197,"extrusion of plastic sheets and thermoforming, inline"
+P001198,"extrusion, co-extrusion"
+P001199,"extrusion, plastic film"
+P001200,"extrusion, plastic pipes"
+P001201,"fan, for power supply unit, desktop computer"
+P001202,fatty acid
+P001203,fatty acid methyl ester
+P001204,fatty alcohol
+P001205,fatty alcohol sulfate
+P001206,fava bean
+P001207,"fava bean seed, for sowing"
+P001208,"fava bean seed, organic, for sowing"
+P001209,"fava bean, Swiss integrated production"
+P001210,"fava bean, feed, Swiss integrated production"
+P001211,"fava bean, organic"
+P001212,feldspar
+P001213,fennel
+P001214,fermentation filtrate
+P001215,ferrite
+P001216,"ferrochromium, high-carbon, 55% Cr"
+P001217,"ferrochromium, high-carbon, 68% Cr"
+P001218,"ferromanganese, high-coal, 74.5% Mn"
+P001219,ferronickel
+P001220,"ferroniobium, 66% Nb"
+P001221,ferrosilicon
+P001222,"ferrous metal, in mixed metal scrap"
+P001223,ferry
+P001224,"fertilising, by broadcaster"
+P001225,"fertilising, by injection"
+P001226,"fertilising, by rig fertiliser, sugarcane"
+P001227,"fertilising, by stool splitter, sugarcane"
+P001228,"fibre and fabric waste, polyester"
+P001229,fibre cement corrugated slab
+P001230,fibre cement facing tile
+P001231,"fibre cement facing tile, large format"
+P001232,"fibre cement facing tile, small format"
+P001233,fibre cement roof slate
+P001234,"fibre, cotton"
+P001235,"fibre, cotton, organic"
+P001236,"fibre, flax"
+P001237,"fibre, flax, long, scutched"
+P001238,"fibre, flax, short, scutched"
+P001239,"fibre, jute"
+P001240,"fibre, kenaf"
+P001241,"fibre, polyester"
+P001242,"fibre, silk, short"
+P001243,"fibre, viscose"
+P001244,"fibre-reinforced concrete, steel"
+P001245,"fibreboard, hard"
+P001246,"fibreboard, soft"
+P001247,"fibreboard, soft, latex bonded"
+P001248,"fibreboard, soft, without adhesives"
+P001249,"field bean, feed"
+P001250,"field bean, feed, organic"
+P001251,"field leveling, sugarcane"
+P001252,filament winding
+P001253,"filter cake, from sugarcane juice filtration"
+P001254,filter dust from Al electrolysis
+P001255,"finishing, textile, knit cotton"
+P001256,"finishing, textile, woven cotton"
+P001257,"fish block, hake"
+P001258,fish canning plant
+P001259,"fish canning, large fish"
+P001260,"fish canning, small fish"
+P001261,fish curing plant
+P001262,"fish curing, small fish"
+P001263,fish freezing plant
+P001264,"fish freezing, small fish"
+P001265,"fish oil, from anchovy"
+P001266,fish residues
+P001267,fishmeal plant
+P001268,"fishmeal, 63-65% protein"
+P001269,"fishmeal, 65-67% protein"
+P001270,flat glass factory
+P001271,"flat glass, coated"
+P001272,"flat glass, uncoated"
+P001273,"flat plate solar collector, Cu absorber"
+P001274,flattened bamboo
+P001275,flax husks
+P001276,"flax plant, harvested"
+P001277,"flax straw, dew-retted"
+P001278,"fleece, polyethylene"
+P001279,"flexible duct, aluminium/PET, DN of 125"
+P001280,floating collar cage
+P001281,floating hexagonal metal cage
+P001282,fluazifop-butyl
+P001283,"fluorescent whitening agent, DAS1, triazinylaminostilben type"
+P001284,"fluorescent whitening agent, distyrylbiphenyl type"
+P001285,"fluorine, liquid"
+P001286,"fluorspar, 97% purity"
+P001287,"fluosilicic acid, without water, in 22% solution state"
+P001288,"flux, for wave soldering"
+P001289,fly ash and scrubber sludge
+P001290,fly ash brick
+P001291,foam glass
+P001292,foam glass factory
+P001293,"foam glass, electricity from renewable energy products"
+P001294,foaming agent
+P001295,"fodder beet seed, for sowing"
+P001296,"fodder beet, Swiss integrated production"
+P001297,"fodder loading, by self-loading trailer"
+P001298,fodder yeast
+P001299,folding boxboard carton
+P001300,folpet
+P001301,forestry harvester
+P001302,"forging, steel"
+P001303,formaldehyde
+P001304,formic acid
+P001305,forwarder
+P001306,"forwarding, forwarder"
+P001307,fosetyl-Al
+P001308,fraction 1 from naphtha separation
+P001309,fraction 7 from naphtha separation
+P001310,fraction 8 from naphtha separation
+P001311,"frit, for cathode ray tube display"
+P001312,"frit, for ceramic tile"
+P001313,"frozen fish sticks, hake"
+P001314,"fruit tree seedling, for planting"
+P001315,"fuel cell, polymer electrolyte membrane, 2kW electrical, future"
+P001316,"fuel cell, solid oxide, 125kW electrical, future"
+P001317,"fuel cell, solid oxide, with micro gas turbine, 180kW electrical, future"
+P001318,"fuel cell, stack polymer electrolyte membrane, 2kW electrical, future"
+P001319,"fuel cell, stack solid oxide, 125kW electrical, future"
+P001320,"funnel glass, for cathode ray tube display"
+P001321,"furnace, logs, 30kW"
+P001322,"furnace, logs, 6kW"
+P001323,"furnace, logs, average storage area, 100kW"
+P001324,"furnace, logs, average storage area, 30kW"
+P001325,"furnace, logs, average storage area, 6kW"
+P001326,"furnace, logs, hardwood storage area, 100kW"
+P001327,"furnace, logs, hardwood storage area, 30kW"
+P001328,"furnace, logs, hardwood storage area, 6kW"
+P001329,"furnace, logs, softwood storage area, 100kW"
+P001330,"furnace, logs, softwood storage area, 30kW"
+P001331,"furnace, logs, softwood storage area, 6kW"
+P001332,"furnace, pellet, 15kW"
+P001333,"furnace, pellet, 50kW"
+P001334,"furnace, pellets, 25kW"
+P001335,"furnace, pellets, 9kW"
+P001336,"furnace, pellets, with silo, 300kW"
+P001337,"furnace, wood chips, average storage area, 1000kW"
+P001338,"furnace, wood chips, average storage area, 300kW"
+P001339,"furnace, wood chips, average storage area, 50kW"
+P001340,"furnace, wood chips, hardwood storage area, 1000kW"
+P001341,"furnace, wood chips, hardwood storage area, 300kW"
+P001342,"furnace, wood chips, hardwood storage area, 50kW"
+P001343,"furnace, wood chips, softwood storage area, 1000kW"
+P001344,"furnace, wood chips, softwood storage area, 300kW"
+P001345,"furnace, wood chips, softwood storage area, 50kW"
+P001346,"furnace, wood chips, with silo, 1000kW"
+P001347,"furnace, wood chips, with silo, 300kW"
+P001348,"furnace, wood chips, with silo, 5000kW"
+P001349,"furnace, wood chips, with silo, 50kW"
+P001350,"furniture, wooden"
+P001351,"furrow covering, sugarcane"
+P001352,"furrowing, sugarcane"
+P001353,gadolinium oxide
+P001354,"gallium, high-grade"
+P001355,"gallium, in Bayer liquor from aluminium production"
+P001356,"gallium, low-grade"
+P001357,"garage, wood, non-insulated, fire-protected"
+P001358,gas boiler
+P001359,"gas motor, 206kW"
+P001360,"gas motor, mini CHP plant"
+P001361,"gas power plant, 100MW electrical"
+P001362,"gas power plant, 300MW electrical"
+P001363,"gas power plant, combined cycle, 400MW electrical"
+P001364,"gas turbine, 10MW electrical"
+P001365,"gas turbine, 80MW, for compressed air energy storage"
+P001366,"generator, 200kW electrical"
+P001367,"generator, mini CHP plant"
+P001368,generic C4 hydrocarbons
+P001369,"geothermal power plant, 5.5MWel"
+P001370,"geothermal power plant, Hot-Dry-Rock"
+P001371,"geothermal power plant, undefined type"
+P001372,"glass cullet, for Saint-Gobain ISOVER SA"
+P001373,"glass cullet, from fluorescent lamps treatment"
+P001374,"glass cullet, from used cathode ray tube panels"
+P001375,"glass cullet, lead containing, from used cathode ray tube"
+P001376,"glass cullet, mixed glass from used cathode ray tube"
+P001377,"glass cullet, sorted"
+P001378,glass etching factory
+P001379,glass fibre
+P001380,"glass fibre reinforced plastic, polyamide, injection moulded"
+P001381,"glass fibre reinforced plastic, polyester resin, hand lay-up"
+P001382,glass from used cathode ray tube
+P001383,glass tube factory
+P001384,"glass tube, borosilicate"
+P001385,glass wool mat
+P001386,"glass wool mat, uncoated, Saint-Gobain ISOVER SA"
+P001387,"glass, for liquid crystal display"
+P001388,"glazing, double, U<1.1 W/m2K"
+P001389,"glazing, double, U<1.1 W/m2K, laminated safety glass"
+P001390,"glazing, triple, U<0.5 W/m2K"
+P001391,"glider, for electric scooter"
+P001392,"glider, passenger car"
+P001393,glucose
+P001394,"glued laminated timber, MUF-glue"
+P001395,"glued laminated timber, PUR-glue"
+P001396,"glued laminated timber, average glue mix"
+P001397,glued solid timber
+P001398,gluing mill
+P001399,glycerin distillate bottom
+P001400,glycerine
+P001401,glycidyl methacrylate
+P001402,glycine
+P001403,glyoxal
+P001404,glyphosate
+P001405,gold
+P001406,"gold, unrefined"
+P001407,"gold-silver, ingot"
+P001408,goods wagon
+P001409,"grain oriented electrical steel, 0.23 mm coil"
+P001410,granulated blast furnace slag
+P001411,grape
+P001412,"grape, organic"
+P001413,"graphic paper, 100% recycled"
+P001414,graphite
+P001415,graphite block
+P001416,graphite chips
+P001417,graphite fines
+P001418,graphitised block scrap
+P001419,grass fibre
+P001420,"grass seed, Swiss integrated production, at farm"
+P001421,"grass seed, Swiss integrated production, for sowing"
+P001422,"grass seed, organic, for sowing"
+P001423,"grass silage, Swiss integrated production"
+P001424,"grass silage, organic"
+P001425,"grass, Swiss integrated production"
+P001426,"grass, organic"
+P001427,"gravel, crushed"
+P001428,"gravel, round"
+P001429,gravel/sand quarry infrastructure
+P001430,green asparagus
+P001431,green liquor dregs
+P001432,"green manure, Swiss integrated production, until April"
+P001433,"green manure, Swiss integrated production, until February"
+P001434,"green manure, Swiss integrated production, until January"
+P001435,"green manure, Swiss integrated production, until March"
+P001436,"green manure, organic, until April"
+P001437,"green manure, organic, until February"
+P001438,"green manure, organic, until January"
+P001439,"green manure, organic, until March"
+P001440,"greenhouse, glass walls and roof"
+P001441,"greenhouse, plastic walls and roof"
+P001442,ground granulated blast furnace slag
+P001443,gypsum fibreboard
+P001444,gypsum plasterboard
+P001445,"gypsum, mineral"
+P001446,hafnium sponge
+P001447,hafnium tetrachloride
+P001448,hair dryer
+P001449,hand lay-up
+P001450,"hard chromium coat, electroplating, steel substrate, 0.14 mm thickness"
+P001451,hard coal
+P001452,hard coal ash
+P001453,hard coal briquettes
+P001454,hard coal briquettes factory
+P001455,hard coal coke factory
+P001456,hard coal power plant
+P001457,hard coal preparation plant
+P001458,"hard coal, run-of-mine"
+P001459,"hard disk drive, for desktop computer"
+P001460,"hard disk drive, for laptop computer"
+P001461,harvester
+P001462,"harvesting, by complete harvester, beets"
+P001463,"harvesting, by complete harvester, ground crops"
+P001464,"harvesting, by potato harvester"
+P001465,"harvesting, by sweet corn picker"
+P001466,"harvesting, forestry harvester"
+P001467,"harvesting, sugarcane"
+P001468,"harvesting, use of harvesting cart"
+P001469,"harvesting/bundling, energy wood harvester"
+P001470,hay
+P001471,"hay, Swiss integrated production, extensive"
+P001472,"hay, Swiss integrated production, intensive"
+P001473,"hay, organic, intensive"
+P001474,"haying, by rotary tedder"
+P001475,hazardous waste incineration facility
+P001476,"hazardous waste, for incineration"
+P001477,"hazardous waste, for underground deposit"
+P001478,"heat and power co-generation unit, 160kW electrical, common components for heat+electricity"
+P001479,"heat and power co-generation unit, 160kW electrical, components for electricity only"
+P001480,"heat and power co-generation unit, 160kW electrical, components for heat only"
+P001481,"heat and power co-generation unit, 1MW electrical, common components for heat+electricity"
+P001482,"heat and power co-generation unit, 1MW electrical, components for electricity only"
+P001483,"heat and power co-generation unit, 1MW electrical, components for heat only"
+P001484,"heat and power co-generation unit, 1MWel, 6.4MWth"
+P001485,"heat and power co-generation unit, 200kW electrical, common components for heat+electricity"
+P001486,"heat and power co-generation unit, 200kW electrical, components for electricity only"
+P001487,"heat and power co-generation unit, 200kW electrical, components for heat only"
+P001488,"heat and power co-generation unit, 200kW electrical, diesel SCR, common components for heat+electricity"
+P001489,"heat and power co-generation unit, 200kW electrical, diesel SCR, components for electricity only"
+P001490,"heat and power co-generation unit, 200kW electrical, diesel SCR, components for heat only"
+P001491,"heat and power co-generation unit, 500kW electrical, common components for heat+electricity"
+P001492,"heat and power co-generation unit, 500kW electrical, components for electricity only"
+P001493,"heat and power co-generation unit, 500kW electrical, components for heat only"
+P001494,"heat and power co-generation unit, 50kW electrical, common components for heat+electricity"
+P001495,"heat and power co-generation unit, 50kW electrical, components for electricity only"
+P001496,"heat and power co-generation unit, 50kW electrical, components for heat only"
+P001497,"heat and power co-generation unit, 6400kW thermal, building"
+P001498,"heat and power co-generation unit, 6400kW thermal, common components for heat+electricity"
+P001499,"heat and power co-generation unit, 6400kW thermal, components for electricity only"
+P001500,"heat and power co-generation unit, organic Rankine cycle, 1000kW electrical"
+P001501,"heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, building"
+P001502,"heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, common components, heat+electricity"
+P001503,"heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, components for electricity only"
+P001504,"heat and power co-generation unit, organic Rankine cycle, 1MWe, 6.4 MWth"
+P001505,"heat and power co-generation unit, organic Rankine cycle, 200kW electrical"
+P001506,"heat and power co-generation unit, organic Rankine cycle, 3MW electrical"
+P001507,"heat carrier liquid, 40% C3H8O2"
+P001508,"heat distribution equipment, hydronic radiant floor heating, 150m2"
+P001509,"heat pump, 30kW"
+P001510,"heat pump, brine-water, 10kW"
+P001511,"heat pump, diffusion absorption, 4kW, future"
+P001512,"heat pump, for mini CHP plant"
+P001513,"heat pump, heat and power co-generation unit, 160kW electrical"
+P001514,"heat storage, 2000l"
+P001515,"heat transport fluid system, solar thermal parabolic trough, 50 MW"
+P001516,"heat, air-water heat pump 10kW"
+P001517,"heat, brine-water heat pump 10kW"
+P001518,"heat, central or small-scale, Jakobsberg"
+P001519,"heat, central or small-scale, biomethane"
+P001520,"heat, central or small-scale, natural gas"
+P001521,"heat, central or small-scale, natural gas and heat pump, Jakobsberg"
+P001522,"heat, central or small-scale, natural gas, Jakobsberg"
+P001523,"heat, central or small-scale, other than natural gas"
+P001524,"heat, diffusion absorption heat pump"
+P001525,"heat, district or industrial, natural gas"
+P001526,"heat, district or industrial, other than natural gas"
+P001527,"heat, for reuse in municipal waste incineration only"
+P001528,"heat, from steam, in chemical industry"
+P001529,"heat, future"
+P001530,"heat, solar+electric, multiple-dwelling, for hot water"
+P001531,"heat, solar+gas, multiple-dwelling, for hot water"
+P001532,"heat, solar+gas, one-family house, for combined system"
+P001533,"heat, solar+gas, one-family house, for hot water"
+P001534,"heat, solar+wood, one-family house, for combined system"
+P001535,"heating and sanitary equipment, heat and power co-generation unit, 160kW electrical"
+P001536,"heating and sanitary equipment, mini CHP plant"
+P001537,heavy fuel oil
+P001538,"heavy fuel oil, burned in refinery furnace"
+P001539,heavy gas oil
+P001540,heavy water
+P001541,heavy wax residue
+P001542,helicopter
+P001543,helium
+P001544,"helium, crude"
+P001545,"helium, crude stockpiling"
+P001546,heptane
+P001547,hexafluoroethane
+P001548,hexamethyldisilazane
+P001549,"hexamethylene-1,6-diisoncyanate"
+P001550,hexamethylenediamine
+P001551,hexane
+P001552,high level radioactive waste for final repository
+P001553,"high voltage system, for Li-ion battery"
+P001554,hoeing
+P001555,holmium oxide
+P001556,horn meal
+P001557,horticultural fleece
+P001558,"hot rolling, steel"
+P001559,hot water tank factory
+P001560,"hot water tank, 600l"
+P001561,"housing system, cattle, loose, per animal unit"
+P001562,"housing system, cattle, tied, per animal unit"
+P001563,"housing system, pig, fully-slatted floor, per pig place"
+P001564,"housing system, pig, per pig place, electricity from renewable energy products"
+P001565,"hydrated lime, loose"
+P001566,"hydrated lime, packed"
+P001567,hydraulic digger
+P001568,hydraulic fracturing fluid
+P001569,hydraulic lime
+P001570,hydrazine
+P001571,hydrazine sulfate
+P001572,"hydrocarbons, aromatic, cyclic (C9+)"
+P001573,"hydrochloric acid, without water, in 30% solution state"
+P001574,hydrogen cyanide
+P001575,hydrogen fluoride
+P001576,"hydrogen peroxide, without water, in 50% solution state"
+P001577,hydrogen sulfide
+P001578,"hydrogen, gaseous, low pressure"
+P001579,"hydrogen, gaseous, medium pressure, merchant"
+P001580,"hydropower plant, reservoir"
+P001581,"hydropower plant, reservoir, alpine region"
+P001582,"hydropower plant, reservoir, non-alpine regions"
+P001583,"hydropower plant, run-of-river"
+P001584,hydroquinone
+P001585,hydrothermal treatment facility
+P001586,hydroxylamine
+P001587,iceberg lettuce
+P001588,"ilmenite, 54% titanium dioxide"
+P001589,imidazole
+P001590,"impact extrusion of aluminium, 1 stroke"
+P001591,"impact extrusion of aluminium, 2 strokes"
+P001592,"impact extrusion of aluminium, 3 strokes"
+P001593,"impact extrusion of aluminium, 4 strokes"
+P001594,"impact extrusion of aluminium, 5 strokes"
+P001595,"impact extrusion of aluminium, cold, initial surface treatment"
+P001596,"impact extrusion of aluminium, cold, tempering"
+P001597,"impact extrusion of aluminium, deformation stroke"
+P001598,"impact extrusion of steel, cold, 1 strokes"
+P001599,"impact extrusion of steel, cold, 2 strokes"
+P001600,"impact extrusion of steel, cold, 3 strokes"
+P001601,"impact extrusion of steel, cold, 4 strokes"
+P001602,"impact extrusion of steel, cold, 5 strokes"
+P001603,"impact extrusion of steel, cold, deformation stroke"
+P001604,"impact extrusion of steel, cold, initial surface treatment"
+P001605,"impact extrusion of steel, cold, tempering"
+P001606,"impact extrusion of steel, hot, 1 strokes"
+P001607,"impact extrusion of steel, hot, 2 strokes"
+P001608,"impact extrusion of steel, hot, 3 strokes"
+P001609,"impact extrusion of steel, hot, 4 strokes"
+P001610,"impact extrusion of steel, hot, 5 strokes"
+P001611,"impact extrusion of steel, hot, deformation stroke"
+P001612,"impact extrusion of steel, hot, initial warming"
+P001613,"impact extrusion of steel, hot, tempering"
+P001614,"impact extrusion of steel, warm, 1 strokes"
+P001615,"impact extrusion of steel, warm, 2 strokes"
+P001616,"impact extrusion of steel, warm, 3 strokes"
+P001617,"impact extrusion of steel, warm, 4 strokes"
+P001618,"impact extrusion of steel, warm, 5 strokes"
+P001619,"impact extrusion of steel, warm, deformation stroke"
+P001620,"impact extrusion of steel, warm, initial warming"
+P001621,indium
+P001622,"indium rich leaching residues, from zinc production"
+P001623,"indium rich leaching residues, from zinc production stockpiling"
+P001624,"indium tin oxide powder, nanoscale, for sputtering target"
+P001625,indolylbutyric acid
+P001626,"inductor, auxilliaries and energy use"
+P001627,"inductor, low value multilayer chip"
+P001628,"inductor, miniature radio frequency chip"
+P001629,"inductor, ring core choke type"
+P001630,"industrial furnace, 1MW, oil"
+P001631,"industrial furnace, coal, 1-10MW"
+P001632,"industrial furnace, natural gas"
+P001633,"industrial machine, heavy, unspecified"
+P001634,inert filler
+P001635,inert gas for discharge lamps
+P001636,inert material landfill
+P001637,inert waste
+P001638,"inert waste, for final disposal"
+P001639,"infrastructure, for regional distribution of oil product"
+P001640,injection moulding
+P001641,"inorganic nitrogen fertiliser, as N"
+P001642,"inorganic phosphorus fertiliser, as P2O5"
+P001643,"inorganic potassium fertiliser, as K2O"
+P001644,"insulated gate bipolar transistor, electric vehicle application"
+P001645,"insulation spiral-seam duct, rockwool, DN 400, 30 mm"
+P001646,"integrated battery interface system, for Li-ion battery"
+P001647,integrated cement plant
+P001648,"integrated circuit, logic type"
+P001649,"integrated circuit, memory type"
+P001650,"intermodal shipping container, 20-foot"
+P001651,"intermodal shipping container, 40-foot"
+P001652,"intermodal shipping container, 40-foot, high-cube"
+P001653,"intermodal shipping container, 45-foot, high-cube"
+P001654,"internal combustion engine, passenger car"
+P001655,internet access equipment
+P001656,"internet access, videoconference, 0.7 Mbit/s"
+P001657,"internet access, work, 0.2 Mbit/s"
+P001658,intral
+P001659,"inverter, 0.5kW"
+P001660,"inverter, 2.5kW"
+P001661,"inverter, 500kW"
+P001662,"inverter, for electric passenger car"
+P001663,iodine
+P001664,ion-exchanger for water treatment
+P001665,ioxynil
+P001666,iron ore concentrate
+P001667,"iron ore, crude ore, 46% Fe"
+P001668,"iron ore, crude ore, 63% Fe"
+P001669,iron pellet
+P001670,"iron scrap, sorted, pressed"
+P001671,"iron scrap, unsorted"
+P001672,iron sinter
+P001673,iron sulfate
+P001674,iron(II) chloride
+P001675,"iron(III) chloride, without water, in 14% iron solution state"
+P001676,"iron(III) chloride, without water, in 40% solution state"
+P001677,"iron(III) chloride, without water, in a 12% iron solution state"
+P001678,"iron(III) sulfate, without water, in 12.5% iron solution state"
+P001679,iron-nickel-chromium alloy
+P001680,irrigation
+P001681,isobutane
+P001682,isobutanol
+P001683,isobutyl acetate
+P001684,isohexane
+P001685,isophorondiisocyante
+P001686,isophthalic acid based unsaturated polyester resin
+P001687,isopropanol
+P001688,isopropyl acetate
+P001689,isopropylamine
+P001690,isoproturon
+P001691,jatropha seed
+P001692,"joist, engineered wood"
+P001693,"jute plant, harvested"
+P001694,kaolin
+P001695,"kenaf plant, harvested"
+P001696,kerosene
+P001697,keyboard
+P001698,kiwi
+P001699,kraft paper
+P001700,"krypton, gaseous"
+P001701,lactic acid
+P001702,"laminated timber element, transversally prestressed, for outdoor use"
+P001703,"laminating service, foil, with acrylic binder"
+P001704,"land tenure, arable land, measured as carbon net primary productivity, annual crop"
+P001705,"land tenure, arable land, measured as carbon net primary productivity, forest, intensive"
+P001706,"land tenure, arable land, measured as carbon net primary productivity, pasture, man made"
+P001707,"land tenure, arable land, measured as carbon net primary productivity, perennial crop"
+P001708,"land use change, annual crop"
+P001709,"land use change, forest, intensive"
+P001710,"land use change, paddy rice"
+P001711,"land use change, pasture, man made"
+P001712,"land use change, perennial crop"
+P001713,"landed anchovy by-catch, fresh"
+P001714,"landed anchovy, fresh"
+P001715,"landed hake, fresh"
+P001716,"landed tuna, frozen, EPO"
+P001717,lanthanum oxide
+P001718,lanthanum-cerium oxide
+P001719,"laser machining, metal, with CO2-laser, 2000W power"
+P001720,"laser machining, metal, with CO2-laser, 2700W power"
+P001721,"laser machining, metal, with CO2-laser, 3200W power"
+P001722,"laser machining, metal, with CO2-laser, 4000W power"
+P001723,"laser machining, metal, with CO2-laser, 5000W power"
+P001724,"laser machining, metal, with CO2-laser, 6000W power"
+P001725,"laser machining, metal, with YAG-laser, 120W power"
+P001726,"laser machining, metal, with YAG-laser, 200W power"
+P001727,"laser machining, metal, with YAG-laser, 30W power"
+P001728,"laser machining, metal, with YAG-laser, 330W power"
+P001729,"laser machining, metal, with YAG-laser, 40W power"
+P001730,"laser machining, metal, with YAG-laser, 500W power"
+P001731,"laser machining, metal, with YAG-laser, 50W power"
+P001732,"laser machining, metal, with YAG-laser, 60W power"
+P001733,"laterite, mineral"
+P001734,latex
+P001735,lauric diethanolamide
+P001736,"layered sodium silicate, SKS-6, powder"
+P001737,leach residue from copper production
+P001738,"leachate, SLF, cake from recycling of waste plastic, WEEE"
+P001739,"leachate, SLF, cake from sorting of waste plastic"
+P001740,"leachate, SLF, hard coal ash"
+P001741,"leachate, SLF, inert waste"
+P001742,"leachate, SLF, lignite ash"
+P001743,"leachate, SLF, municipal solid waste"
+P001744,"leachate, SLF, refinery sludge"
+P001745,"leachate, SLF, residue from cooling tower"
+P001746,"leachate, SLF, sludge from pulp and paper production"
+P001747,"leachate, SLF, waste aluminium"
+P001748,"leachate, SLF, waste asphalt"
+P001749,"leachate, SLF, waste bitumen"
+P001750,"leachate, SLF, waste emulsion paint"
+P001751,"leachate, SLF, waste glass"
+P001752,"leachate, SLF, waste graphical paper"
+P001753,"leachate, SLF, waste gypsum"
+P001754,"leachate, SLF, waste newspaper"
+P001755,"leachate, SLF, waste packaging paper"
+P001756,"leachate, SLF, waste paint"
+P001757,"leachate, SLF, waste paperboard"
+P001758,"leachate, SLF, waste plastic plaster"
+P001759,"leachate, SLF, waste plastic, mixture"
+P001760,"leachate, SLF, waste polyethylene"
+P001761,"leachate, SLF, waste polyethylene terephthalate"
+P001762,"leachate, SLF, waste polypropylene"
+P001763,"leachate, SLF, waste polystyrene"
+P001764,"leachate, SLF, waste polyurethane"
+P001765,"leachate, SLF, waste polyvinylchloride"
+P001766,"leachate, SLF, waste tin sheet"
+P001767,"leachate, SLF, waste wood, untreated"
+P001768,"leachate, SLF, wood ash mixture, pure"
+P001769,"leachate, SLF[W], waste plastic, consumer electronics"
+P001770,lead
+P001771,lead concentrate
+P001772,lead concentrate stockpiling
+P001773,lead in car shredder residue
+P001774,lead smelter slag
+P001775,lean concrete
+P001776,lemon
+P001777,lentil
+P001778,"lentil seed, for sowing"
+P001779,lettuce
+P001780,light clay brick
+P001781,light commercial vehicle
+P001782,light emitting diode
+P001783,light fuel oil
+P001784,light mortar
+P001785,"lightweight concrete block, expanded clay"
+P001786,"lightweight concrete block, expanded perlite"
+P001787,"lightweight concrete block, expanded vermiculite"
+P001788,"lightweight concrete block, polystyrene"
+P001789,"lightweight concrete block, pumice"
+P001790,lignite
+P001791,lignite ash
+P001792,lignite briquettes
+P001793,lignite briquettes factory
+P001794,lignite dust factory
+P001795,lignite power plant
+P001796,lime mortar
+P001797,"lime, from liquid packaging board production"
+P001798,"limestone and gypsum application, by spreader"
+P001799,limestone quarry infrastructure
+P001800,limestone residue
+P001801,"limestone, crushed, for mill"
+P001802,"limestone, crushed, washed"
+P001803,"limestone, from algae"
+P001804,"limestone, milled, loose"
+P001805,"limestone, milled, packed"
+P001806,"limestone, unprocessed"
+P001807,linseed
+P001808,"linseed seed, at farm"
+P001809,"linseed seed, for sowing"
+P001810,liquefied petroleum gas
+P001811,"liquid crystal display, minor components, auxilliaries and assembly effort"
+P001812,"liquid crystal display, unmounted"
+P001813,"liquid crystal display, unmounted, mobile device"
+P001814,"liquid manure spreading, by vacuum tanker"
+P001815,liquid manure storage and processing facility
+P001816,liquid manure tank trailer
+P001817,liquid packaging board
+P001818,"liquid storage tank, chemicals, organics"
+P001819,lithium
+P001820,lithium aluminium hydride
+P001821,"lithium brine, 6.7 % Li"
+P001822,lithium carbonate
+P001823,lithium chloride
+P001824,lithium fluoride
+P001825,lithium hexafluorophosphate
+P001826,lithium hydride
+P001827,lithium hydroxide
+P001828,lithium iron phosphate
+P001829,lithium manganese oxide
+P001830,lithium sulfate
+P001831,lithium titanate spinel
+P001832,locomotive
+P001833,"long liner maintenance, steel"
+P001834,"long liner, steel"
+P001835,"lorry with refrigeration machine, R134a as refrigerant, 16 metric ton"
+P001836,"lorry with refrigeration machine, carbon dioxide, liquid as refrigerant, 16 metric ton"
+P001837,"lorry, 16 metric ton"
+P001838,"lorry, 28 metric ton"
+P001839,"lorry, 40 metric ton"
+P001840,low level radioactive waste
+P001841,low level radioactive waste for final repository
+P001842,"low voltage system, for Li-ion battery"
+P001843,lubricating oil
+P001844,lutetium oxide
+P001845,m-nitrotoluene
+P001846,m-toluidine
+P001847,"machine operation, diesel, < 18.64 kW, generators"
+P001848,"machine operation, diesel, < 18.64 kW, high load factor"
+P001849,"machine operation, diesel, < 18.64 kW, low load factor"
+P001850,"machine operation, diesel, < 18.64 kW, steady-state"
+P001851,"machine operation, diesel, < 18.64 kW, underground mining"
+P001852,"machine operation, diesel, >= 18.64 kW and < 74.57 kW, generators"
+P001853,"machine operation, diesel, >= 18.64 kW and < 74.57 kW, high load factor"
+P001854,"machine operation, diesel, >= 18.64 kW and < 74.57 kW, low load factor"
+P001855,"machine operation, diesel, >= 18.64 kW and < 74.57 kW, steady-state"
+P001856,"machine operation, diesel, >= 18.64 kW and < 74.57 kW, underground mining"
+P001857,"machine operation, diesel, >= 74.57 kW, generators"
+P001858,"machine operation, diesel, >= 74.57 kW, high load factor"
+P001859,"machine operation, diesel, >= 74.57 kW, low load factor"
+P001860,"machine operation, diesel, >= 74.57 kW, steady-state"
+P001861,"machine operation, diesel, >= 74.57, underground mining"
+P001862,"machine, for treatment of waste electric and electronic equipment"
+P001863,magnesium
+P001864,magnesium factory
+P001865,magnesium oxide
+P001866,magnesium sulfate
+P001867,"magnesium, for reuse in hafnium sponge production"
+P001868,"magnesium, for reuse in titanium sponge production"
+P001869,"magnesium, for reuse in zirconium sponge production"
+P001870,"magnesium-alloy, AZ91"
+P001871,"magnesium-alloy, AZ91, diecast"
+P001872,magnetite
+P001873,"maintenance, aircraft, long haul, airframe"
+P001874,"maintenance, aircraft, long haul, engine"
+P001875,"maintenance, aircraft, medium haul, airframe"
+P001876,"maintenance, aircraft, medium haul, engine"
+P001877,"maintenance, aircraft, short haul, airframe"
+P001878,"maintenance, aircraft, short haul, engine"
+P001879,"maintenance, aircraft, very short haul, airframe"
+P001880,"maintenance, aircraft, very short haul, engine"
+P001881,"maintenance, barge"
+P001882,"maintenance, bicycle"
+P001883,"maintenance, bulk carrier, for dry goods"
+P001884,"maintenance, bus"
+P001885,"maintenance, container ship"
+P001886,"maintenance, electric bicycle"
+P001887,"maintenance, electric scooter, without battery"
+P001888,"maintenance, ferry"
+P001889,"maintenance, goods wagon"
+P001890,"maintenance, heat and power co-generation unit, 160kW electrical"
+P001891,"maintenance, intermodal shipping container, 20-foot"
+P001892,"maintenance, intermodal shipping container, 40-foot"
+P001893,"maintenance, intermodal shipping container, 40-foot, high-cube"
+P001894,"maintenance, intermodal shipping container, 45-foot, high-cube"
+P001895,"maintenance, light commercial vehicle"
+P001896,"maintenance, locomotive"
+P001897,"maintenance, lorry 16 metric ton"
+P001898,"maintenance, lorry 28 metric ton"
+P001899,"maintenance, lorry 40 metric ton"
+P001900,"maintenance, micro gas turbine, 100kW electrical"
+P001901,"maintenance, mini CHP plant"
+P001902,"maintenance, motor scooter"
+P001903,"maintenance, passenger car, electric, without battery"
+P001904,"maintenance, polymer electrolyte membrane fuel cell, 2kW electrical"
+P001905,"maintenance, reefer, intermodal shipping container, 40-foot, high-cube"
+P001906,"maintenance, refrigeration machine"
+P001907,"maintenance, solid oxide fuel cell, 125kW electrical, future"
+P001908,"maintenance, solid oxide fuel cell, with micro gas turbine, 180kW electrical, future"
+P001909,"maintenance, stirling heat and power co-generation unit, 3kW electrical, wood pellet, future"
+P001910,"maintenance, tanker, for liquefied natural gas"
+P001911,"maintenance, tanker, for liquid goods other than petroleum and liquefied natural gas"
+P001912,"maintenance, tanker, for petroleum"
+P001913,"maintenance, train, passenger, high-speed"
+P001914,"maintenance, train, passenger, long distance"
+P001915,"maintenance, train, passenger, regional"
+P001916,"maintenance, tram"
+P001917,"maintenance, transmission network, electricity, high voltage direct current aerial line"
+P001918,"maintenance, transmission network, electricity, high voltage direct current land cable"
+P001919,"maintenance, transmission network, electricity, high voltage direct current subsea cable"
+P001920,maize chop
+P001921,maize flour
+P001922,maize grain
+P001923,"maize grain, Swiss integrated production"
+P001924,"maize grain, feed"
+P001925,"maize grain, feed, Swiss integrated production"
+P001926,"maize grain, feed, organic"
+P001927,"maize grain, organic"
+P001928,"maize seed, Swiss integrated production, at farm"
+P001929,"maize seed, Swiss integrated production, for sowing"
+P001930,"maize seed, at farm"
+P001931,"maize seed, for sowing"
+P001932,"maize seed, organic, at farm"
+P001933,"maize seed, organic, for sowing"
+P001934,maize silage
+P001935,"maize silage, Swiss integrated production"
+P001936,"maize silage, organic"
+P001937,maize starch
+P001938,maleic anhydride
+P001939,maleic hydrazide
+P001940,maleic unsaturated polyester resin
+P001941,malusil
+P001942,mancozeb
+P001943,mandarin
+P001944,"mandarin, fresh grade"
+P001945,"mandarin, processing grade"
+P001946,maneb
+P001947,manganese
+P001948,manganese concentrate
+P001949,manganese dioxide
+P001950,manganese sulfate
+P001951,manganese(III) oxide
+P001952,mango
+P001953,"mango seedling, for planting"
+P001954,"mango, conditioned"
+P001955,manual dismantling of electric scooter
+P001956,manual dismantling of used electric passenger car
+P001957,manual dismantling of used passenger car with internal combustion engine
+P001958,"manual treatment facility, waste electric and electronic equipment"
+P001959,"manure, solid, cattle"
+P001960,marine electric motor
+P001961,marine engine
+P001962,marine fish
+P001963,mastic asphalt
+P001964,mattress
+P001965,meat and bone meal
+P001966,"mechanical treatment facility, waste electric and electronic equipment"
+P001967,mecoprop
+P001968,medium density fibreboard
+P001969,melamine
+P001970,melamine formaldehyde resin
+P001971,melamine urea formaldehyde adhesive
+P001972,melon
+P001973,mepiquat chloride
+P001974,"mercerizing, textile"
+P001975,mercury
+P001976,metal catalyst for catalytic converter
+P001977,metal coating facility
+P001978,"metal part of electronics scrap, in copper, anode"
+P001979,metal working factory
+P001980,"metal working machine, unspecified"
+P001981,"metal working, average for aluminium product manufacturing"
+P001982,"metal working, average for chromium steel product manufacturing"
+P001983,"metal working, average for copper product manufacturing"
+P001984,"metal working, average for metal product manufacturing"
+P001985,"metal working, average for steel product manufacturing"
+P001986,metaldehyde
+P001987,metalliferous hydroxide sludge
+P001988,"metallization paste, back side"
+P001989,"metallization paste, back side, aluminium"
+P001990,"metallization paste, front side"
+P001991,metamitron
+P001992,metazachlor
+P001993,methacrylic acid
+P001994,methallylchloride
+P001995,methanol
+P001996,methanol factory
+P001997,"methanol, from biomass"
+P001998,methyl acetate
+P001999,methyl acrylate
+P002000,methyl chloride
+P002001,methyl ethyl ketone
+P002002,methyl formate
+P002003,methyl iodide
+P002004,methyl methacrylate
+P002005,methyl t-butyl ether
+P002006,methyl-3-methoxypropionate
+P002007,methylamine
+P002008,methylcyclohexane
+P002009,methylcyclopentane
+P002010,methyldiethanolamine
+P002011,methylene diphenyl diisocyanate
+P002012,"methylene diphenyl diisocyanate, ISOPA"
+P002013,methylsulfonic acid
+P002014,metolachlor
+P002015,"micro gas turbine, 100kW electrical"
+P002016,microwave oven
+P002017,milking
+P002018,milking parlour
+P002019,mill scale
+P002020,millet
+P002021,"mine infrastructure, bauxite"
+P002022,"mine infrastructure, gold"
+P002023,"mine infrastructure, gold and silver"
+P002024,"mine infrastructure, gold-silver-zinc-lead-copper"
+P002025,"mine infrastructure, iron"
+P002026,"mine infrastructure, open cast, hard coal"
+P002027,"mine infrastructure, open cast, ilmenite from hard-rock ore"
+P002028,"mine infrastructure, open cast, lignite"
+P002029,"mine infrastructure, open cast, non-ferrous metal"
+P002030,"mine infrastructure, open cast, peat"
+P002031,"mine infrastructure, open cast, uranium"
+P002032,"mine infrastructure, phosphate rock"
+P002033,"mine infrastructure, potash salt"
+P002034,"mine infrastructure, steatite"
+P002035,"mine infrastructure, treatment of sulfidic tailing, off-site, high gold content"
+P002036,"mine infrastructure, underground, hard coal"
+P002037,"mine infrastructure, underground, non-ferrous metal"
+P002038,"mine infrastructure, underground, uranium"
+P002039,"mine infrastructure, vermiculite"
+P002040,"mineral supplement, for beef cattle"
+P002041,"mini CHP plant, common components for heat+electricity"
+P002042,"mini CHP plant, components for electricity only"
+P002043,"mini CHP plant, components for heat only"
+P002044,mint
+P002045,"mint seedling, for planting"
+P002046,"miscanthus rhizome, for planting"
+P002047,"miscanthus, chopped"
+P002048,mischmetal
+P002049,"mixed natural gas and biomethane, high pressure"
+P002050,"mobile cable yarder, trailer-mounted"
+P002051,"mobile cable yarder, truck-mounted, incl. processor"
+P002052,"molasses, from sugar beet"
+P002053,molybdenite
+P002054,molybdenum
+P002055,molybdenum trioxide
+P002056,monoammonium phosphate
+P002057,monochlorobenzene
+P002058,monochloropentafluoroethane
+P002059,monoethanolamine
+P002060,morpholine
+P002061,"motor scooter, 50 cubic cm engine"
+P002062,"mounting, surface mount technology, Pb-containing solder"
+P002063,"mounting, surface mount technology, Pb-free solder"
+P002064,"mounting, through-hole technology, Pb-containing solder"
+P002065,"mounting, through-hole technology, Pb-free solder"
+P002066,"mowing, by motor mower"
+P002067,"mowing, by rotary mower"
+P002068,"mowing, by rotary or sickle mower"
+P002069,mulberry leaves
+P002070,mulching
+P002071,multi-Si wafer
+P002072,"multi-Si wafer, ribbon"
+P002073,municipal solid waste
+P002074,municipal waste collection service by 21 metric ton lorry
+P002075,municipal waste incineration facility
+P002076,mustard
+P002077,n-butanol
+P002078,n-butyl acetate
+P002079,n-olefins
+P002080,naphtha
+P002081,naphthalene sulfonic acid
+P002082,napropamide
+P002083,natural gas liquids
+P002084,natural gas processing plant
+P002085,natural gas service station
+P002086,"natural gas, burned in gas turbine"
+P002087,"natural gas, high pressure"
+P002088,"natural gas, high pressure, vehicle grade"
+P002089,"natural gas, liquefied"
+P002090,"natural gas, low pressure"
+P002091,"natural gas, low pressure, vehicle grade"
+P002092,"natural gas, medium pressure, vehicle grade"
+P002093,"natural gas, vented"
+P002094,"natural graphite, coated"
+P002095,"natural graphite, purified"
+P002096,"natural stone plate, cut"
+P002097,"natural stone plate, grounded"
+P002098,"natural stone plate, polished"
+P002099,navy bean
+P002100,"navy bean seed, for sowing"
+P002101,neodymium oxide
+P002102,"neutralising agent, sodium hydroxide-equivalent"
+P002103,"nickel concentrate, 16% Ni"
+P002104,"nickel concentrate, 7% Ni"
+P002105,nickel smelter slag
+P002106,nickel sulfate
+P002107,"nickel, class 1"
+P002108,nickel-rich materials
+P002109,"nitrate salts, for solar power application"
+P002110,"nitric acid, without water, in 50% solution state"
+P002111,nitric oxide
+P002112,nitrile-compound
+P002113,nitro-compound
+P002114,nitrobenzene
+P002115,"nitrogen, liquid"
+P002116,nitrous dioxide
+P002117,nitrous oxide
+P002118,"non-Fe-Co-metals, from Li-ion battery, hydrometallurgical processing"
+P002119,"non-Fe-Co-metals, from used Li-ion battery, pyrometallurgical processing"
+P002120,non-ferrous metal smelter
+P002121,non-ionic surfactant
+P002122,"non-sulfidic overburden, off-site"
+P002123,"non-sulfidic tailing, off-site"
+P002124,"non-sulfidic tailings, from natural graphite mine operation"
+P002125,"nuclear fuel element, for boiling water reactor, UO2 4.0% & MOX"
+P002126,"nuclear fuel element, for pressure water reactor, UO2 3.8% & MOX"
+P002127,"nuclear fuel element, for pressure water reactor, UO2 3.9% & MOX"
+P002128,"nuclear fuel element, for pressure water reactor, UO2 4.0% & MOX"
+P002129,"nuclear fuel element, for pressure water reactor, UO2 4.2% & MOX"
+P002130,"nuclear fuel element, for pressure water reactor, UO2 4.2% centrifuge & MOX"
+P002131,nuclear fuel factory
+P002132,"nuclear power plant, boiling water reactor 1000MW"
+P002133,"nuclear power plant, pressure water reactor, 1000MW"
+P002134,"nuclear power plant, pressure water reactor, 650MW"
+P002135,nuclear spent fuel conditioning facility
+P002136,nuclear spent fuel reprocessing facility
+P002137,"nuclear waste storage, final repository for high level radioactive waste"
+P002138,"nuclear waste storage, final repository for low level radioactive waste"
+P002139,"nuclear waste storage, interim, for high level radioactive waste before final repository"
+P002140,"nuclear waste storage, interim, for low level radioactive waste before final repository"
+P002141,nylon 6
+P002142,"nylon 6, glass-filled"
+P002143,nylon 6-6
+P002144,"nylon 6-6, glass-filled"
+P002145,o-aminophenol
+P002146,o-chlorobenzaldehyde
+P002147,o-chlorotoluene
+P002148,o-cresol
+P002149,o-dichlorobenzene
+P002150,o-nitrophenol
+P002151,o-nitrotoluene
+P002152,o-phenylene diamine
+P002153,o-toluidine
+P002154,o-xylene
+P002155,oat grain
+P002156,"oat grain, feed"
+P002157,"oat grain, organic"
+P002158,"oat seed, Swiss integrated production, at farm"
+P002159,"oat seed, for sowing"
+P002160,octabenzone
+P002161,"offshore platform, natural gas"
+P002162,"offshore platform, petroleum"
+P002163,"offshore well, oil/gas"
+P002164,"oil boiler, 100kW"
+P002165,"oil boiler, 10kW"
+P002166,oil mill
+P002167,"oil power plant, 500MW"
+P002168,"oil storage, 3000l"
+P002169,olive
+P002170,onion
+P002171,"onion seedling, for planting"
+P002172,"onion, organic"
+P002173,onshore natural gas field infrastructure
+P002174,onshore petroleum field infrastructure
+P002175,"onshore well, oil/gas"
+P002176,"operation, computer, desktop, home use"
+P002177,"operation, computer, desktop, office use"
+P002178,"operation, computer, desktop, with cathode ray tube display, active mode"
+P002179,"operation, computer, desktop, with cathode ray tube display, off mode"
+P002180,"operation, computer, desktop, with cathode ray tube display, standby mode"
+P002181,"operation, computer, desktop, with liquid crystal display, active mode"
+P002182,"operation, computer, desktop, with liquid crystal display, off mode"
+P002183,"operation, computer, desktop, with liquid crystal display, standby mode"
+P002184,"operation, computer, laptop, 23% active work"
+P002185,"operation, computer, laptop, 68% active work"
+P002186,"operation, computer, laptop, 68% active work with internet access 0.2 Mbit/s"
+P002187,"operation, computer, laptop, 68% active work with internet access 0.2 Mbit/s, electricity from renewable energy products"
+P002188,"operation, computer, laptop, 68% active work, electricity from renewable energy products"
+P002189,"operation, computer, laptop, active mode"
+P002190,"operation, computer, laptop, off mode"
+P002191,"operation, computer, laptop, standby/sleep mode"
+P002192,"operation, computer, laptop, video mode"
+P002193,"operation, computer, laptop, video mode, electricity from renewable energy products"
+P002194,"operation, computer, laptop, videoconference"
+P002195,"operation, computer, laptop, videoconference, electricity from renewable energy products"
+P002196,"operation, dried roughage store, air dried, solar"
+P002197,"operation, dried roughage store, cold-air dried, conventional"
+P002198,"operation, dried roughage store, non ventilated"
+P002199,"operation, housing system, cattle, loose, per animal unit"
+P002200,"operation, housing system, cattle, tied, per animal unit"
+P002201,"operation, housing system, pig, fully-slatted floor, per pig place"
+P002202,"operation, housing system, pig, per pig place, electricity from renewable energy products"
+P002203,"operation, intermodal shipping container"
+P002204,"operation, internet access equipment"
+P002205,"operation, internet access equipment, electricity from renewable energy products"
+P002206,"operation, liquid manure storage and processing facility"
+P002207,"operation, reefer, cooling"
+P002208,"operation, reefer, freezing"
+P002209,"optical brighteners, for paper production"
+P002210,"orange, fresh grade"
+P002211,"orange, processing grade"
+P002212,orbencarb
+P002213,"organic nitrogen fertiliser, as N"
+P002214,"organic phosphorus fertiliser, as P2O5"
+P002215,"organic potassium fertiliser, as K2O"
+P002216,"organo-mineral nitrogen fertiliser, as N"
+P002217,"organo-mineral phosphorus fertiliser, as P2O5"
+P002218,"organo-mineral potassium fertiliser, as K2O"
+P002219,"organophosphorus-compound, unspecified"
+P002220,oriented strand board
+P002221,orthophthalic acid based unsaturated polyester resin
+P002222,"outside air intake, stainless steel, DN 370"
+P002223,oxalic acid
+P002224,"oxygen, liquid"
+P002225,"ozone, liquid"
+P002226,p-chlorophenol
+P002227,p-dichlorobenzene
+P002228,p-diisopropylbenzene
+P002229,"p-diisopropylbenzene, crude"
+P002230,p-nitrophenol
+P002231,p-nitrotoluene
+P002232,p-phenylene diamine
+P002233,p-toluidine
+P002234,p-xylene
+P002235,packaging box factory
+P002236,"packaging film, low density polyethylene"
+P002237,packaging glass factory
+P002238,packaging glass sorting facility
+P002239,"packaging glass, brown"
+P002240,"packaging glass, green"
+P002241,"packaging glass, white"
+P002242,"packaging, for fertilisers"
+P002243,"packaging, for fertilisers or pesticides"
+P002244,"packaging, for pesticides"
+P002245,"packing, cement"
+P002246,"packing, clay product"
+P002247,"packing, fibre cement product"
+P002248,"packing, lime product"
+P002249,paclobutrazol
+P002250,palladium
+P002251,palm date
+P002252,"palm date, conditioned and dried"
+P002253,"palm date, conditioned and dried, organic"
+P002254,"palm date, organic"
+P002255,palm fruit bunch
+P002256,palm kernel meal
+P002257,"palm kernel oil, crude"
+P002258,"palm oil, crude"
+P002259,"palm oil, refined"
+P002260,"panel glass, for cathode ray tube display"
+P002261,papaya
+P002262,paper machine
+P002263,"paper mill, integrated"
+P002264,"paper mill, non-integrated"
+P002265,paper sack
+P002266,"paper, melamine impregnated"
+P002267,"paper, newsprint"
+P002268,"paper, woodcontaining, lightweight coated"
+P002269,"paper, woodcontaining, supercalendered"
+P002270,"paper, woodfree, coated"
+P002271,"paper, woodfree, uncoated"
+P002272,paraffin
+P002273,paris market carrot
+P002274,"particleboard, cement bonded"
+P002275,"particleboard, uncoated"
+P002276,passenger car maintenance
+P002277,"passenger car, diesel"
+P002278,"passenger car, electric, without battery"
+P002279,"passenger car, petrol/natural gas"
+P002280,pea
+P002281,"pea seed, for sowing"
+P002282,"pea seed, organic, for sowing"
+P002283,"pea, organic"
+P002284,peach
+P002285,peanut
+P002286,"peanut seed, at farm"
+P002287,"peanut seed, for sowing"
+P002288,pear
+P002289,"pear, organic"
+P002290,peat
+P002291,peat moss
+P002292,pendimethalin
+P002293,pentaerythritol
+P002294,pentane
+P002295,peracetic acid
+P002296,perfluoropentane
+P002297,perlite
+P002298,"permanent magnet, for electric motor"
+P002299,"pesticide, unspecified"
+P002300,"petrol, 15% ETBE additive by volume, with ethanol from biomass"
+P002301,"petrol, 4% ETBE additive by volume, with ethanol from biomass"
+P002302,"petrol, 5% ethanol by volume from biomass"
+P002303,"petrol, 85% ethanol by volume from biomass"
+P002304,"petrol, low-sulfur"
+P002305,"petrol, two-stroke blend"
+P002306,"petrol, unleaded"
+P002307,"petrol, unleaded, burned in machinery"
+P002308,petroleum
+P002309,petroleum coke
+P002310,"petroleum combustion, in drilling tests"
+P002311,petroleum refinery
+P002312,petroleum slack wax
+P002313,phacelia silage
+P002314,phenol
+P002315,phenolic resin
+P002316,phenoxy-compound
+P002317,phenyl acetic acid
+P002318,phenyl isocyanate
+P002319,"phosgene, gaseous"
+P002320,"phosgene, liquid"
+P002321,phosphane
+P002322,"phosphate rock, beneficiated"
+P002323,"phosphoric acid factory, fertiliser grade"
+P002324,"phosphoric acid, fertiliser grade, without water, in 70% solution state"
+P002325,"phosphoric acid, industrial grade, without water, in 85% solution state"
+P002326,phosphorous chloride
+P002327,phosphorus oxychloride
+P002328,phosphorus pentachloride
+P002329,phosphorus trichloride
+P002330,"phosphorus, white, liquid"
+P002331,photovoltaic cell factory
+P002332,"photovoltaic cell, multi-Si wafer"
+P002333,"photovoltaic cell, ribbon-Si"
+P002334,"photovoltaic cell, single-Si wafer"
+P002335,"photovoltaic facade installation, 3kWp, multi-Si, laminated, integrated, at building"
+P002336,"photovoltaic facade installation, 3kWp, multi-Si, panel, mounted, at building"
+P002337,"photovoltaic facade installation, 3kWp, single-Si, laminated, integrated, at building"
+P002338,"photovoltaic facade installation, 3kWp, single-Si, panel, mounted, at building"
+P002339,"photovoltaic flat-roof installation, 3kWp, multi-Si, on roof"
+P002340,"photovoltaic flat-roof installation, 3kWp, single-Si, on roof"
+P002341,"photovoltaic laminate, CIS"
+P002342,"photovoltaic laminate, CdTe"
+P002343,"photovoltaic laminate, a-Si"
+P002344,"photovoltaic laminate, multi-Si wafer"
+P002345,"photovoltaic laminate, ribbon-Si"
+P002346,"photovoltaic laminate, single-Si wafer"
+P002347,"photovoltaic module, building-integrated, for facade installation"
+P002348,"photovoltaic module, building-integrated, for slanted-roof installation"
+P002349,"photovoltaic mounting system, for 570kWp open ground module"
+P002350,"photovoltaic mounting system, for facade installation"
+P002351,"photovoltaic mounting system, for flat-roof installation"
+P002352,"photovoltaic mounting system, for slanted-roof installation"
+P002353,photovoltaic panel factory
+P002354,"photovoltaic panel, CIS"
+P002355,"photovoltaic panel, a-Si"
+P002356,"photovoltaic panel, multi-Si wafer"
+P002357,"photovoltaic panel, ribbon-Si"
+P002358,"photovoltaic panel, single-Si wafer"
+P002359,"photovoltaic plant, 570kWp, multi-Si, on open ground"
+P002360,"photovoltaic slanted-roof installation, 3kWp, CIS, panel, mounted, on roof"
+P002361,"photovoltaic slanted-roof installation, 3kWp, CdTe, laminated, integrated, on roof"
+P002362,"photovoltaic slanted-roof installation, 3kWp, a-Si, laminated, integrated, on roof"
+P002363,"photovoltaic slanted-roof installation, 3kWp, a-Si, panel, mounted, on roof"
+P002364,"photovoltaic slanted-roof installation, 3kWp, multi-Si, laminated, integrated, on roof"
+P002365,"photovoltaic slanted-roof installation, 3kWp, multi-Si, panel, mounted, on roof"
+P002366,"photovoltaic slanted-roof installation, 3kWp, ribbon-Si, laminated, integrated, on roof"
+P002367,"photovoltaic slanted-roof installation, 3kWp, ribbon-Si, panel, mounted, on roof"
+P002368,"photovoltaic slanted-roof installation, 3kWp, single-Si, laminated, integrated, on roof"
+P002369,"photovoltaic slanted-roof installation, 3kWp, single-Si, panel, mounted, on roof"
+P002370,"photovoltaics, electric installation for 3kWp module, at building"
+P002371,"photovoltaics, electric installation for 570kWp module, open ground"
+P002372,phthalic anhydride
+P002373,phthalimide
+P002374,phthalimide-compound
+P002375,pig iron
+P002376,pineapple
+P002377,pinto bean
+P002378,"pinto bean seed, for sowing"
+P002379,"pipeline, liquid manure"
+P002380,"pipeline, natural gas, high pressure distribution network"
+P002381,"pipeline, natural gas, long distance, high capacity, offshore"
+P002382,"pipeline, natural gas, long distance, high capacity, onshore"
+P002383,"pipeline, natural gas, long distance, low capacity, onshore"
+P002384,"pipeline, natural gas, low pressure distribution network"
+P002385,"pipeline, petroleum"
+P002386,"pipeline, petroleum, offshore"
+P002387,piperidine
+P002388,pitch
+P002389,"pitch despergents, in paper production"
+P002390,planing mill
+P002391,"planning, cogen unit mini CHP plant"
+P002392,"planning, heat and power co-generation unit, 160kW electrical"
+P002393,planting
+P002394,planting tree
+P002395,"planting with starter fertiliser or amendment, by drill"
+P002396,"planting with starter fertiliser or amendment, by no till planter"
+P002397,"planting with starter fertiliser or amendment, by row crop planter"
+P002398,"planting with starter fertiliser or amendment, by subsoiler/v-ripper planter"
+P002399,"planting with starter fertiliser, by no till planter"
+P002400,"planting, by drill"
+P002401,"planting, by no till drill"
+P002402,"planting, by no till planter"
+P002403,"planting, by ridge planter"
+P002404,"planting, by row crop planter"
+P002405,"planting, potato"
+P002406,"planting, sugarcane"
+P002407,plaster mixing
+P002408,"plastic flake, consumer electronics, for recycling"
+P002409,"plastic granulate, unspecified, recycled"
+P002410,plastic processing factory
+P002411,plastic profiles
+P002412,plastic tunnel
+P002413,"plastic, mixed, recycled"
+P002414,"plasticiser, for concrete, based on sulfonated melamine formaldehyde"
+P002415,platinum
+P002416,platinum group metal concentrate
+P002417,"plug, inlet and outlet, for computer cable"
+P002418,"plug, inlet and outlet, for network cable"
+P002419,"plug, inlet and outlet, for printer cable"
+P002420,plywood
+P002421,"pointing device, optical mouse, with cable"
+P002422,"polar fleece, energy use only"
+P002423,"polarizer, liquid crystals and colour filters, for liquid crystal display"
+P002424,pollutant from rail ballast
+P002425,polyacrylamide
+P002426,polyaluminium chloride
+P002427,polybutadiene
+P002428,polycarbonate
+P002429,"polycarboxylates, 40% active substance"
+P002430,polychloroprene
+P002431,polydimethylsiloxane
+P002432,"polyester resin, unsaturated"
+P002433,polyester-complexed starch biopolymer
+P002434,"polyether polyols, long chain"
+P002435,"polyether polyols, long chain, ISOPA"
+P002436,"polyether polyols, short chain"
+P002437,"polyether polyols, short chain, ISOPA"
+P002438,"polyethylene pipe, DN 200, SDR 41"
+P002439,"polyethylene pipe, corrugated, DN 75"
+P002440,"polyethylene terephthalate, backflushed from screenchangers"
+P002441,"polyethylene terephthalate, fines"
+P002442,"polyethylene terephthalate, flakes, coloured, recycled"
+P002443,"polyethylene terephthalate, flakes, food grade, recycled"
+P002444,"polyethylene terephthalate, flakes, recycled"
+P002445,"polyethylene terephthalate, granulate, amorphous"
+P002446,"polyethylene terephthalate, granulate, amorphous, recycled"
+P002447,"polyethylene terephthalate, granulate, bottle grade"
+P002448,"polyethylene terephthalate, granulate, bottle grade, recycled"
+P002449,"polyethylene terephthalate, labels"
+P002450,"polyethylene terephthalate, pellets, coloured, recycled"
+P002451,"polyethylene terephthalate, pellets, food grade, recycled"
+P002452,"polyethylene terephthalate, pellets, recycled"
+P002453,"polyethylene terephthalate, pellets, recycled fibre based"
+P002454,"polyethylene, flakes, recycled"
+P002455,"polyethylene, high density, flakes, recycled"
+P002456,"polyethylene, high density, granulate"
+P002457,"polyethylene, high density, granulate, recycled"
+P002458,"polyethylene, high density, pellets, recycled"
+P002459,"polyethylene, linear low density, granulate"
+P002460,"polyethylene, low density, fines"
+P002461,"polyethylene, low density, flakes, coloured, recycled"
+P002462,"polyethylene, low density, flakes, recycled"
+P002463,"polyethylene, low density, granulate"
+P002464,"polyethylene, low density, lumps"
+P002465,"polyethylene, low density, pellets, coloured, recycled"
+P002466,"polyethylene, low density, pellets, recycled"
+P002467,"polyethylene, pellets, recycled"
+P002468,"polyethylene/polypropylene, flakes, recycled"
+P002469,"polyethylene/polypropylene, pellets, recycled"
+P002470,"polylactic acid, granulate"
+P002471,polymer foaming
+P002472,polymethyl methacrylate
+P002473,polyphenylene sulfide
+P002474,"polypropylene, flakes, recycled"
+P002475,"polypropylene, granulate"
+P002476,"polypropylene, pellets, recycled"
+P002477,polystyrene foam slab
+P002478,polystyrene foam slab for perimeter insulation
+P002479,"polystyrene foam slab with graphite, 6% recycled"
+P002480,"polystyrene foam slab, 10% recycled"
+P002481,"polystyrene scrap, post-consumer"
+P002482,"polystyrene, expandable"
+P002483,"polystyrene, extruded"
+P002484,"polystyrene, flakes, recycled"
+P002485,"polystyrene, general purpose"
+P002486,"polystyrene, high impact"
+P002487,"polystyrene, pellets, recycled"
+P002488,"polysulfide, sealing compound"
+P002489,polysulfone
+P002490,polyurethane adhesive
+P002491,"polyurethane, flexible foam"
+P002492,"polyurethane, flexible foam, flame retardant"
+P002493,"polyurethane, rigid foam"
+P002494,"polyvinyl chloride, emulsion polymerised"
+P002495,"polyvinyl chloride, suspension polymerised"
+P002496,"polyvinyl chloride, unspecified polymerisation, weighted average"
+P002497,"polyvinylchloride, flakes, recycled"
+P002498,"polyvinylchloride, flexible, pellets, recycled"
+P002499,"polyvinylchloride, micronised powder, recycled"
+P002500,"polyvinylchloride, rigid, pellets, recycled"
+P002501,polyvinylfluoride
+P002502,"polyvinylfluoride, dispersion"
+P002503,"polyvinylfluoride, film"
+P002504,"polyvinylidenchloride, granulate"
+P002505,pomegranate
+P002506,port facilities
+P002507,portachrom
+P002508,portafer
+P002509,potash salt
+P002510,potassium carbonate
+P002511,potassium chloride
+P002512,potassium chloride sludge
+P002513,"potassium chloride, industrial grade"
+P002514,potassium hydroxide
+P002515,potassium nitrate
+P002516,"potassium nitrate, agricultural grade"
+P002517,"potassium nitrate, industrial grade"
+P002518,"potassium nitrate, technical grade"
+P002519,potassium perchlorate
+P002520,potassium permanganate
+P002521,potassium sulfate
+P002522,potato
+P002523,potato grading
+P002524,potato haulm cutting
+P002525,potato planting
+P002526,potato seed
+P002527,"potato seed, Swiss integrated production, at farm"
+P002528,"potato seed, Swiss integrated production, for setting"
+P002529,"potato seed, at farm"
+P002530,"potato seed, for setting"
+P002531,"potato seed, organic, at farm"
+P002532,"potato seed, organic, for setting"
+P002533,potato starch
+P002534,"potato, Swiss integrated production"
+P002535,"potato, organic"
+P002536,"potentiometer, unspecified"
+P002537,"poultry manure, dried"
+P002538,"poultry manure, fresh"
+P002539,"powder coat, aluminium sheet"
+P002540,"powder coat, steel"
+P002541,"power adapter, for laptop"
+P002542,"power adapter, for smartphone"
+P002543,"power block, solar thermal parabolic trough, 50 MW"
+P002544,"power block, solar tower power plant, 20 MW"
+P002545,"power distribution unit, for electric passenger car"
+P002546,"power saw, with catalytic converter"
+P002547,"power saw, without catalytic converter"
+P002548,"power sawing, with catalytic converter"
+P002549,"power sawing, without catalytic converter"
+P002550,"power supply unit, for desktop computer"
+P002551,"powertrain, for electric passenger car"
+P002552,"powertrain, for electric scooter"
+P002553,praseodymium oxide
+P002554,praseodymium-neodymium oxide
+P002555,"precious metal from electronics scrap, in anode slime"
+P002556,precious metal refinery
+P002557,printed paper
+P002558,"printed paper, offset"
+P002559,printed wiring board mounting facility
+P002560,"printed wiring board mounting facility, surface mounting line"
+P002561,"printed wiring board mounting facility, through-hole mounting line"
+P002562,"printed wiring board, for power supply unit, desktop computer, Pb containing"
+P002563,"printed wiring board, for power supply unit, desktop computer, Pb free"
+P002564,"printed wiring board, for surface mounting, Pb containing surface"
+P002565,"printed wiring board, for surface mounting, Pb free surface"
+P002566,"printed wiring board, for through-hole mounting, Pb containing surface"
+P002567,"printed wiring board, for through-hole mounting, Pb free surface"
+P002568,"printed wiring board, mounted mainboard, desktop computer, Pb containing"
+P002569,"printed wiring board, mounted mainboard, desktop computer, Pb free"
+P002570,"printed wiring board, mounted mainboard, laptop computer, Pb containing"
+P002571,"printed wiring board, mounted mainboard, laptop computer, Pb free"
+P002572,"printed wiring board, mounted mainboard, mobile device, double-sided, Pb free"
+P002573,"printed wiring board, surface mounted, unspecified, Pb containing"
+P002574,"printed wiring board, surface mounted, unspecified, Pb free"
+P002575,"printed wiring board, through-hole mounted, unspecified, Pb containing"
+P002576,"printed wiring board, through-hole mounted, unspecified, Pb free"
+P002577,"printer, laser, black/white"
+P002578,"printer, laser, colour"
+P002579,"printing ink, offset, without solvent, in 47.5% solution state"
+P002580,"printing ink, rotogravure, without solvent, in 55% toluene solution state"
+P002581,"process-specific burdens, hazardous waste incineration plant"
+P002582,"process-specific burdens, import of copper to Switzerland"
+P002583,"process-specific burdens, inert material landfill"
+P002584,"process-specific burdens, municipal waste incineration"
+P002585,"process-specific burdens, residual material landfill"
+P002586,"process-specific burdens, sanitary landfill"
+P002587,"process-specific burdens, slag landfill"
+P002588,prochloraz
+P002589,prohexadione calcium
+P002590,propanal
+P002591,propane
+P002592,"propane, burned in building machine"
+P002593,propionic acid
+P002594,propyl amine
+P002595,propylene
+P002596,"propylene glycol, liquid"
+P002597,"propylene oxide, liquid"
+P002598,prosulfocarb
+P002599,"protein concentrate, 8% in water, from whey"
+P002600,"protein feed, 100% crude"
+P002601,protein pea
+P002602,"protein pea, Swiss integrated production"
+P002603,"protein pea, feed"
+P002604,"protein pea, feed, Swiss integrated production"
+P002605,"protein pea, feed, organic"
+P002606,"protein pea, organic"
+P002607,"protein, from grass"
+P002608,pulp factory
+P002609,"pulpwood, hardwood, measured as solid wood under bark"
+P002610,"pulpwood, softwood, measured as solid wood under bark"
+P002611,"pultrusion, thermoset resins"
+P002612,pulverised lignite
+P002613,pumice
+P002614,pump station
+P002615,"pump, 40W"
+P002616,purified terephthalic acid
+P002617,"purse seiner maintenance, steel"
+P002618,"purse seiner maintenance, wood"
+P002619,"purse seiner, steel"
+P002620,"purse seiner, wood"
+P002621,pyrazole
+P002622,pyrethroid-compound
+P002623,pyridazine-compound
+P002624,pyridine
+P002625,pyridine-compound
+P002626,pyrite ash
+P002627,pyrochlore concentrate
+P002628,pyrolysis fuel gas
+P002629,pyrolysis fuel oil
+P002630,"pyrolysis gas, containing benzene, toluene and xylene"
+P002631,"quicklime, in pieces, loose"
+P002632,"quicklime, milled, loose"
+P002633,"quicklime, milled, packed"
+P002634,radish
+P002635,raffinate
+P002636,railway track
+P002637,"railway track, for high-speed train"
+P002638,rainwater mineral oil storage
+P002639,rape meal
+P002640,"rape oil, crude"
+P002641,rape seed
+P002642,"rape seed, Swiss integrated production"
+P002643,"rape seed, for sowing"
+P002644,"rape seed, organic"
+P002645,"rape seed, organic, for sowing"
+P002646,rare earth carbonate concentrate
+P002647,"rare earth oxide concentrate, 50% REO"
+P002648,"rare earth oxide concentrate, 70% REO"
+P002649,raw sewage sludge
+P002650,recarburizer
+P002651,"receiver system, solar tower power plant, 20 MW"
+P002652,"recultivation, bauxite mine"
+P002653,"recultivation, bentonite mine"
+P002654,"recultivation, dolomite mine"
+P002655,"recultivation, ilmenite mine"
+P002656,"recultivation, iron mine"
+P002657,"recultivation, limestone mine"
+P002658,"recultivation, potash salt mine"
+P002659,"recultivation, shale quarry"
+P002660,recycled polyethylene terephthalate unsaturated polyester resin
+P002661,red cabbage
+P002662,red kidney bean
+P002663,"red kidney bean seed, for sowing"
+P002664,"red meat, live weight"
+P002665,redmud from bauxite digestion
+P002666,"reefer, intermodal shipping container, 40-foot, high-cube, R134a as refrigerant"
+P002667,"reefer, intermodal shipping container, 40-foot, high-cube, carbon dioxide, liquid as refrigerant"
+P002668,reeled raw silk hank
+P002669,refinery gas
+P002670,refinery sludge
+P002671,reformate
+P002672,"refractory material, acid"
+P002673,refractory spent pot liner from Al electrolysis
+P002674,"refractory, basic, packed"
+P002675,"refractory, fireclay, packed"
+P002676,"refractory, high aluminium oxide, packed"
+P002677,"refrigeration machine, R134a as refrigerant"
+P002678,"refrigeration machine, carbon dioxide, liquid as refrigerant"
+P002679,refrigerator
+P002680,refuse-derived fuel
+P002681,reinforcing steel
+P002682,"residential sewer grid, 0.087 km"
+P002683,residual fuels
+P002684,"residual hardwood, wet"
+P002685,residual material landfill
+P002686,"residual softwood, wet"
+P002687,"residual wood, dry"
+P002688,residue from Na-dichromate production
+P002689,"residue from TiO2 production, chloride process"
+P002690,"residue from TiO2 production, sulfate process"
+P002691,residue from cooling tower
+P002692,"residue from mechanical treatment, IT accessory"
+P002693,"residue from mechanical treatment, cathode ray tube display"
+P002694,"residue from mechanical treatment, desktop computer"
+P002695,"residue from mechanical treatment, industrial device"
+P002696,"residue from mechanical treatment, laptop computer"
+P002697,"residue from mechanical treatment, laser printer"
+P002698,"residue from mechanical treatment, liquid crystal display"
+P002699,"residue from rutile production, synthetic, 56% water"
+P002700,residue from shredder fraction from manual dismantling
+P002701,residues from sorting of waste plastic
+P002702,"residues, MSWI, LDPE in waste fresh milk carton (chilled), post-industrial"
+P002703,"residues, MSWI, LDPE/Alu in waste UHT milk carton (ambient), post-industrial"
+P002704,"residues, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial"
+P002705,"residues, MSWI, aluminium in car shredder residue"
+P002706,"residues, MSWI, biowaste"
+P002707,"residues, MSWI, cake from recycling of waste plastic, WEEE"
+P002708,"residues, MSWI, cake from sorting of waste plastic"
+P002709,"residues, MSWI, copper in car shredder residue"
+P002710,"residues, MSWI, digester sludge"
+P002711,"residues, MSWI, lead in car shredder residue"
+P002712,"residues, MSWI, municipal solid waste"
+P002713,"residues, MSWI, raw sewage sludge"
+P002714,"residues, MSWI, residue from mechanical treatment, CRT display"
+P002715,"residues, MSWI, residue from mechanical treatment, IT accessory"
+P002716,"residues, MSWI, residue from mechanical treatment, LCD"
+P002717,"residues, MSWI, residue from mechanical treatment, desktop computer"
+P002718,"residues, MSWI, residue from mechanical treatment, industrial device"
+P002719,"residues, MSWI, residue from mechanical treatment, laptop computer"
+P002720,"residues, MSWI, residue from mechanical treatment, laser printer"
+P002721,"residues, MSWI, residue from shredder fraction from manual dismantling"
+P002722,"residues, MSWI, residues from sorting of waste plastic"
+P002723,"residues, MSWI, sieving machine sludge from recycling of HDPE"
+P002724,"residues, MSWI, spent anion exchange resin from potable water production"
+P002725,"residues, MSWI, spent cation exchange resin from potable water production"
+P002726,"residues, MSWI, steel in car shredder residue"
+P002727,"residues, MSWI, used LCD module"
+P002728,"residues, MSWI, waste bitumen sheet"
+P002729,"residues, MSWI, waste building wood, chrome preserved"
+P002730,"residues, MSWI, waste cement-fibre slab, dismantled"
+P002731,"residues, MSWI, waste emulsion paint"
+P002732,"residues, MSWI, waste expanded polystyrene"
+P002733,"residues, MSWI, waste graphical paper"
+P002734,"residues, MSWI, waste newspaper"
+P002735,"residues, MSWI, waste packaging paper"
+P002736,"residues, MSWI, waste paint"
+P002737,"residues, MSWI, waste paperboard"
+P002738,"residues, MSWI, waste plastic, WEEE, dust"
+P002739,"residues, MSWI, waste plastic, consumer electronics"
+P002740,"residues, MSWI, waste plastic, industrial electronics"
+P002741,"residues, MSWI, waste plastic, mixture"
+P002742,"residues, MSWI, waste polyethylene"
+P002743,"residues, MSWI, waste polyethylene terephthalate"
+P002744,"residues, MSWI, waste polyethylene terephthalate, dust"
+P002745,"residues, MSWI, waste polypropylene"
+P002746,"residues, MSWI, waste polystyrene"
+P002747,"residues, MSWI, waste polyurethane"
+P002748,"residues, MSWI, waste polyvinylchloride"
+P002749,"residues, MSWI, waste polyvinylfluoride"
+P002750,"residues, MSWI, waste rubber, unspecified"
+P002751,"residues, MSWI, waste sealing sheet, polyethylene"
+P002752,"residues, MSWI, waste sealing sheet, polyvinylchloride"
+P002753,"residues, MSWI, waste sink from recycling of HDPE"
+P002754,"residues, MSWI, waste textile, soiled"
+P002755,"residues, MSWI, waste tin sheet"
+P002756,"residues, MSWI, waste vapour barrier, flame-retarded"
+P002757,"residues, MSWI, waste wire plastic"
+P002758,"residues, MSWI, waste wood pole, chrome preserved"
+P002759,"residues, MSWI, waste wood, untreated"
+P002760,"residues, MSWI, zinc in car shredder residue"
+P002761,"residues, MSWI-WWT, WW from CRT production"
+P002762,"residues, MSWI-WWT, WW from GGBFS production"
+P002763,"residues, MSWI-WWT, WW from LCD backlight production"
+P002764,"residues, MSWI-WWT, WW from LCD production"
+P002765,"residues, MSWI-WWT, WW from PET pelletising"
+P002766,"residues, MSWI-WWT, WW from PV cell production"
+P002767,"residues, MSWI-WWT, WW from ammonium paratungstate production"
+P002768,"residues, MSWI-WWT, WW from black chrome coating"
+P002769,"residues, MSWI-WWT, WW from ceramic production"
+P002770,"residues, MSWI-WWT, WW from concrete production"
+P002771,"residues, MSWI-WWT, WW from glass production"
+P002772,"residues, MSWI-WWT, WW from grass refinery"
+P002773,"residues, MSWI-WWT, WW from hard fibreboard production"
+P002774,"residues, MSWI-WWT, WW from liquid crystal production"
+P002775,"residues, MSWI-WWT, WW from maize starch production"
+P002776,"residues, MSWI-WWT, WW from medium density board production"
+P002777,"residues, MSWI-WWT, WW from particle board production"
+P002778,"residues, MSWI-WWT, WW from pig iron production"
+P002779,"residues, MSWI-WWT, WW from plywood production"
+P002780,"residues, MSWI-WWT, WW from polyester recycling"
+P002781,"residues, MSWI-WWT, WW from potato starch production"
+P002782,"residues, MSWI-WWT, WW from recycling of waste PET"
+P002783,"residues, MSWI-WWT, WW from recycling of waste PP"
+P002784,"residues, MSWI-WWT, WW from soft fibreboard production"
+P002785,"residues, MSWI-WWT, WW from textile production"
+P002786,"residues, MSWI-WWT, WW from tube collector production"
+P002787,"residues, MSWI-WWT, WW from vegetable oil refinery"
+P002788,"residues, MSWI-WWT, WW from wafer fabrication"
+P002789,"residues, MSWI-WWT, WW, average"
+P002790,"residues, MSWI-WWT, condensate from light oil boiler"
+P002791,"residues, MSWI-WWT, heat carrier liquid, 40% C3H8O2"
+P002792,"residues, MSWI-WWT, rainwater mineral oil storage"
+P002793,"residues, MSWI-WWT-SLF, cake from recycling of waste plastic, WEEE"
+P002794,"residues, MSWI-WWT-SLF, cake from sorting of waste plastic"
+P002795,"residues, MSWI-WWT-SLF, hard coal ash"
+P002796,"residues, MSWI-WWT-SLF, inert waste"
+P002797,"residues, MSWI-WWT-SLF, lignite ash"
+P002798,"residues, MSWI-WWT-SLF, municipal solid waste"
+P002799,"residues, MSWI-WWT-SLF, refinery sludge"
+P002800,"residues, MSWI-WWT-SLF, residue from cooling tower"
+P002801,"residues, MSWI-WWT-SLF, sludge from pulp and paper production"
+P002802,"residues, MSWI-WWT-SLF, waste aluminium"
+P002803,"residues, MSWI-WWT-SLF, waste asphalt"
+P002804,"residues, MSWI-WWT-SLF, waste bitumen"
+P002805,"residues, MSWI-WWT-SLF, waste emulsion paint"
+P002806,"residues, MSWI-WWT-SLF, waste glass"
+P002807,"residues, MSWI-WWT-SLF, waste graphical paper"
+P002808,"residues, MSWI-WWT-SLF, waste gypsum"
+P002809,"residues, MSWI-WWT-SLF, waste packaging paper"
+P002810,"residues, MSWI-WWT-SLF, waste paint"
+P002811,"residues, MSWI-WWT-SLF, waste paperboard"
+P002812,"residues, MSWI-WWT-SLF, waste plastic plaster"
+P002813,"residues, MSWI-WWT-SLF, waste plastic, mixture"
+P002814,"residues, MSWI-WWT-SLF, waste polyethylene"
+P002815,"residues, MSWI-WWT-SLF, waste polyethylene terephthalate"
+P002816,"residues, MSWI-WWT-SLF, waste polypropylene"
+P002817,"residues, MSWI-WWT-SLF, waste polystyrene"
+P002818,"residues, MSWI-WWT-SLF, waste polyurethane"
+P002819,"residues, MSWI-WWT-SLF, waste polyvinylchloride"
+P002820,"residues, MSWI-WWT-SLF, waste tin sheet"
+P002821,"residues, MSWI-WWT-SLF, waste wood, untreated"
+P002822,"residues, MSWI-WWT-SLF, wood ash mixture, pure"
+P002823,"residues, MSWI-WWT-SLF[W], waste plastic, consumer electronics"
+P002824,"residues, MSWI-WWT[R], WW from anaerobic digestion of whey"
+P002825,"residues, MSWI-WWT[U], WW from lorry production"
+P002826,"residues, MSWI[F], aluminium in car shredder residue"
+P002827,"residues, MSWI[F], biowaste"
+P002828,"residues, MSWI[F], copper in car shredder residue"
+P002829,"residues, MSWI[F], digester sludge"
+P002830,"residues, MSWI[F], lead in car shredder residue"
+P002831,"residues, MSWI[F], municipal solid waste"
+P002832,"residues, MSWI[F], raw sewage sludge"
+P002833,"residues, MSWI[F], residue from mechanical treatment, CRT display"
+P002834,"residues, MSWI[F], residue from mechanical treatment, IT accessory"
+P002835,"residues, MSWI[F], residue from mechanical treatment, LCD"
+P002836,"residues, MSWI[F], residue from mechanical treatment, desktop computer"
+P002837,"residues, MSWI[F], residue from mechanical treatment, industrial device"
+P002838,"residues, MSWI[F], residue from mechanical treatment, laptop computer"
+P002839,"residues, MSWI[F], residue from mechanical treatment, laser printer"
+P002840,"residues, MSWI[F], residue from shredder fraction from manual dismantling"
+P002841,"residues, MSWI[F], spent anion exchange resin from potable water production"
+P002842,"residues, MSWI[F], spent cation exchange resin from potable water production"
+P002843,"residues, MSWI[F], steel in car shredder residue"
+P002844,"residues, MSWI[F], used LCD module"
+P002845,"residues, MSWI[F], waste bitumen sheet"
+P002846,"residues, MSWI[F], waste building wood, chrome preserved"
+P002847,"residues, MSWI[F], waste cement-fibre slab, dismantled"
+P002848,"residues, MSWI[F], waste emulsion paint"
+P002849,"residues, MSWI[F], waste expanded polystyrene"
+P002850,"residues, MSWI[F], waste graphical paper"
+P002851,"residues, MSWI[F], waste newspaper"
+P002852,"residues, MSWI[F], waste packaging paper"
+P002853,"residues, MSWI[F], waste paint"
+P002854,"residues, MSWI[F], waste paperboard"
+P002855,"residues, MSWI[F], waste plastic, consumer electronics"
+P002856,"residues, MSWI[F], waste plastic, industrial electronics"
+P002857,"residues, MSWI[F], waste plastic, mixture"
+P002858,"residues, MSWI[F], waste polyethylene"
+P002859,"residues, MSWI[F], waste polyethylene terephthalate"
+P002860,"residues, MSWI[F], waste polypropylene"
+P002861,"residues, MSWI[F], waste polystyrene"
+P002862,"residues, MSWI[F], waste polyurethane"
+P002863,"residues, MSWI[F], waste polyvinylchloride"
+P002864,"residues, MSWI[F], waste polyvinylfluoride"
+P002865,"residues, MSWI[F], waste rubber, unspecified"
+P002866,"residues, MSWI[F], waste sealing sheet, polyethylene"
+P002867,"residues, MSWI[F], waste sealing sheet, polyvinylchloride"
+P002868,"residues, MSWI[F], waste textile, soiled"
+P002869,"residues, MSWI[F], waste tin sheet"
+P002870,"residues, MSWI[F], waste vapour barrier, flame-retarded"
+P002871,"residues, MSWI[F], waste wire plastic"
+P002872,"residues, MSWI[F], waste wood pole, chrome preserved"
+P002873,"residues, MSWI[F], waste wood, untreated"
+P002874,"residues, MSWI[F], zinc in car shredder residue"
+P002875,"residues, MSWI[F]-WWT, WW from CRT production"
+P002876,"residues, MSWI[F]-WWT, WW from LCD backlight production"
+P002877,"residues, MSWI[F]-WWT, WW from LCD production"
+P002878,"residues, MSWI[F]-WWT, WW from PV cell production"
+P002879,"residues, MSWI[F]-WWT, WW from black chrome coating"
+P002880,"residues, MSWI[F]-WWT, WW from ceramic production"
+P002881,"residues, MSWI[F]-WWT, WW from concrete production"
+P002882,"residues, MSWI[F]-WWT, WW from glass production"
+P002883,"residues, MSWI[F]-WWT, WW from grass refinery"
+P002884,"residues, MSWI[F]-WWT, WW from liquid crystal production"
+P002885,"residues, MSWI[F]-WWT, WW from maize starch production"
+P002886,"residues, MSWI[F]-WWT, WW from pig iron production"
+P002887,"residues, MSWI[F]-WWT, WW from plywood production"
+P002888,"residues, MSWI[F]-WWT, WW from potato starch production"
+P002889,"residues, MSWI[F]-WWT, WW from soft fibreboard production"
+P002890,"residues, MSWI[F]-WWT, WW from tube collector production"
+P002891,"residues, MSWI[F]-WWT, WW from wafer fabrication"
+P002892,"residues, MSWI[F]-WWT, WW, average"
+P002893,"residues, MSWI[F]-WWT, condensate from light oil boiler"
+P002894,"residues, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2"
+P002895,"residues, MSWI[F]-WWT, rainwater mineral oil storage"
+P002896,"residues, MSWI[F]-WWT-SLF, refinery sludge"
+P002897,"residues, MSWI[F]-WWT-SLF, residue from cooling tower"
+P002898,"residues, MSWI[F]-WWT-SLF, sludge from pulp and paper production"
+P002899,"residues, MSWI[F]-WWT-SLF, waste aluminium"
+P002900,"residues, MSWI[F]-WWT-SLF, waste asphalt"
+P002901,"residues, MSWI[F]-WWT-SLF, waste bitumen"
+P002902,"residues, MSWI[F]-WWT-SLF, waste emulsion paint"
+P002903,"residues, MSWI[F]-WWT-SLF, waste graphical paper"
+P002904,"residues, MSWI[F]-WWT-SLF, waste gypsum"
+P002905,"residues, MSWI[F]-WWT-SLF, waste newspaper"
+P002906,"residues, MSWI[F]-WWT-SLF, waste paint"
+P002907,"residues, MSWI[F]-WWT-SLF, waste paperboard"
+P002908,"residues, MSWI[F]-WWT-SLF, waste plastic plaster"
+P002909,"residues, MSWI[F]-WWT-SLF, waste plastic, mixture"
+P002910,"residues, MSWI[F]-WWT-SLF, waste polyethylene"
+P002911,"residues, MSWI[F]-WWT-SLF, waste polyethylene terephthalate"
+P002912,"residues, MSWI[F]-WWT-SLF, waste polypropylene"
+P002913,"residues, MSWI[F]-WWT-SLF, waste polystyrene"
+P002914,"residues, MSWI[F]-WWT-SLF, waste polyurethane"
+P002915,"residues, MSWI[F]-WWT-SLF, waste polyvinylchloride"
+P002916,"residues, MSWI[F]-WWT-SLF, waste wood, untreated"
+P002917,"residues, MSWI[F]-WWT-SLF, wood ash mixture, pure"
+P002918,"residues, MSWI[F]-WWT[R], WW from anaerobic digestion of whey"
+P002919,"residues, MSWI[F]-WWT[U], WW from lorry production"
+P002920,"resin transfer moulding, light"
+P002921,"resistor, auxilliaries and energy use"
+P002922,"resistor, metal film type, through-hole mounting"
+P002923,"resistor, surface-mounted"
+P002924,"resistor, wirewound, through-hole mounting"
+P002925,resorcinol
+P002926,"retention aid, for paper production"
+P002927,rhodium
+P002928,"rice seed, for sowing"
+P002929,"rice, basmati"
+P002930,"rice, non-basmati"
+P002931,road
+P002932,road maintenance
+P002933,road vehicle factory
+P002934,"road wear emissions, lorry"
+P002935,"road wear emissions, passenger car"
+P002936,"road, company, internal"
+P002937,rock crushing
+P002938,rolling mill
+P002939,"room-connecting overflow element, steel, approx. 40 m3/h"
+P002940,"rosin size, for paper production"
+P002941,"router, internet"
+P002942,"rutile, 95% titanium dioxide"
+P002943,rye grain
+P002944,"rye grain, Swiss integrated production"
+P002945,"rye grain, feed, Swiss integrated production"
+P002946,"rye grain, feed, organic"
+P002947,"rye grain, organic"
+P002948,"rye seed, Swiss integrated production, for sowing"
+P002949,"rye seed, for sowing"
+P002950,"rye seed, organic, for sowing"
+P002951,ryegrass silage
+P002952,ryegrass-Egyptian&Persian clover-mixture silage
+P002953,ryegrass-red&Egyptian clover-mixture silage
+P002954,salicylic acid
+P002955,salt
+P002956,salt tailing from potash mine
+P002957,samarium oxide
+P002958,samarium-europium-gadolinium oxide
+P002959,sand
+P002960,sand-lime brick
+P002961,"sanforizing, textile"
+P002962,sanitary ceramics
+P002963,sanitary landfill facility
+P002964,"sawdust, loose, wet, measured as dry mass"
+P002965,"sawdust, wet, measured as dry mass"
+P002966,"sawlog and veneer log, azobe, debarked, measured as solid wood"
+P002967,"sawlog and veneer log, azobe, measured as solid wood under bark"
+P002968,"sawlog and veneer log, eucalyptus ssp., measured as solid wood under bark"
+P002969,"sawlog and veneer log, hardwood, measured as solid wood under bark"
+P002970,"sawlog and veneer log, meranti, debarked, measured as solid wood"
+P002971,"sawlog and veneer log, meranti, measured as solid wood under bark"
+P002972,"sawlog and veneer log, paraná pine, measured as solid wood under bark"
+P002973,"sawlog and veneer log, softwood, debarked, measured as solid wood"
+P002974,"sawlog and veneer log, softwood, measured as solid wood under bark"
+P002975,sawmill
+P002976,"sawnwood, azobe, dried (u=15%), planed"
+P002977,"sawnwood, beam, hardwood, dried (u=10%), planed"
+P002978,"sawnwood, beam, hardwood, dried (u=20%), planed"
+P002979,"sawnwood, beam, hardwood, raw, dried (u=10%)"
+P002980,"sawnwood, beam, hardwood, raw, dried (u=20%)"
+P002981,"sawnwood, beam, softwood, dried (u=10%), planed"
+P002982,"sawnwood, beam, softwood, dried (u=20%), planed"
+P002983,"sawnwood, beam, softwood, raw, dried (u=10%)"
+P002984,"sawnwood, beam, softwood, raw, dried (u=20%)"
+P002985,"sawnwood, board, hardwood, dried (u=10%), planed"
+P002986,"sawnwood, board, hardwood, dried (u=20%), planed"
+P002987,"sawnwood, board, hardwood, raw, dried (u=10%)"
+P002988,"sawnwood, board, hardwood, raw, dried (u=20%)"
+P002989,"sawnwood, board, softwood, dried (u=10%), planed"
+P002990,"sawnwood, board, softwood, dried (u=20%), planed"
+P002991,"sawnwood, board, softwood, raw, dried (u=10%)"
+P002992,"sawnwood, board, softwood, raw, dried (u=20%)"
+P002993,"sawnwood, hardwood, dried (u=10%), planed"
+P002994,"sawnwood, hardwood, dried (u=20%), planed"
+P002995,"sawnwood, hardwood, raw"
+P002996,"sawnwood, hardwood, raw, dried (u=10%)"
+P002997,"sawnwood, hardwood, raw, dried (u=20%)"
+P002998,"sawnwood, lath, hardwood, dried (u=10%), planed"
+P002999,"sawnwood, lath, hardwood, dried (u=20%), planed"
+P003000,"sawnwood, lath, hardwood, raw, dried (u=10%)"
+P003001,"sawnwood, lath, hardwood, raw, dried (u=20%)"
+P003002,"sawnwood, lath, softwood, dried (u=10%), planed"
+P003003,"sawnwood, lath, softwood, dried (u=20%), planed"
+P003004,"sawnwood, lath, softwood, raw, dried (u=10%)"
+P003005,"sawnwood, lath, softwood, raw, dried (u=20%)"
+P003006,"sawnwood, paraná pine, dried (u=10%)"
+P003007,"sawnwood, softwood, dried (u=10%), planed"
+P003008,"sawnwood, softwood, dried (u=20%), planed"
+P003009,"sawnwood, softwood, raw"
+P003010,"sawnwood, softwood, raw, dried (u=10%)"
+P003011,"sawnwood, softwood, raw, dried (u=20%)"
+P003012,scandium oxide
+P003013,scrap preparation facility
+P003014,"seal, natural rubber based"
+P003015,"sealing tape, aluminium/PE, 50 mm wide"
+P003016,seawater reverse osmosis module
+P003017,"section bar extrusion, aluminium"
+P003018,"section bar rolling, steel"
+P003019,seed-cotton
+P003020,"seed-cotton, organic"
+P003021,"selective coat, aluminium sheet, nickel pigmented aluminium oxide"
+P003022,"selective coat, copper sheet, black chrome"
+P003023,"selective coat, copper sheet, black majic"
+P003024,"selective coat, copper sheet, physical vapour deposition"
+P003025,"selective coat, copper sheet, sputter deposition"
+P003026,"selective coat, stainless steel sheet, black chrome"
+P003027,selenium
+P003028,sesame seed
+P003029,sewage sludge
+P003030,"sewage sludge, 70% water, WWT, WW from CRT production"
+P003031,"sewage sludge, 70% water, WWT, WW from GGBFS production"
+P003032,"sewage sludge, 70% water, WWT, WW from LCD backlight production"
+P003033,"sewage sludge, 70% water, WWT, WW from LCD production"
+P003034,"sewage sludge, 70% water, WWT, WW from PET pelletising"
+P003035,"sewage sludge, 70% water, WWT, WW from PV cell production"
+P003036,"sewage sludge, 70% water, WWT, WW from ammonium paratungstate production"
+P003037,"sewage sludge, 70% water, WWT, WW from black chrome coating"
+P003038,"sewage sludge, 70% water, WWT, WW from ceramic production"
+P003039,"sewage sludge, 70% water, WWT, WW from concrete production"
+P003040,"sewage sludge, 70% water, WWT, WW from glass production"
+P003041,"sewage sludge, 70% water, WWT, WW from grass refinery"
+P003042,"sewage sludge, 70% water, WWT, WW from hard fibreboard production"
+P003043,"sewage sludge, 70% water, WWT, WW from liquid crystal production"
+P003044,"sewage sludge, 70% water, WWT, WW from maize starch production"
+P003045,"sewage sludge, 70% water, WWT, WW from medium density board production"
+P003046,"sewage sludge, 70% water, WWT, WW from particle board production"
+P003047,"sewage sludge, 70% water, WWT, WW from pig iron production"
+P003048,"sewage sludge, 70% water, WWT, WW from plywood production"
+P003049,"sewage sludge, 70% water, WWT, WW from polyester recycling"
+P003050,"sewage sludge, 70% water, WWT, WW from potato starch production"
+P003051,"sewage sludge, 70% water, WWT, WW from recycling of waste PET"
+P003052,"sewage sludge, 70% water, WWT, WW from recycling of waste PP"
+P003053,"sewage sludge, 70% water, WWT, WW from soft fibreboard production"
+P003054,"sewage sludge, 70% water, WWT, WW from textile production"
+P003055,"sewage sludge, 70% water, WWT, WW from tube collector production"
+P003056,"sewage sludge, 70% water, WWT, WW from vegetable oil refinery"
+P003057,"sewage sludge, 70% water, WWT, WW from wafer fabrication"
+P003058,"sewage sludge, 70% water, WWT, WW, average"
+P003059,"sewage sludge, 70% water, WWT, condensate from light oil boiler"
+P003060,"sewage sludge, 70% water, WWT, heat carrier liquid, 40% C3H8O2"
+P003061,"sewage sludge, 70% water, WWT, rainwater mineral oil storage"
+P003062,"sewage sludge, 70% water, WWT-SLF, cake from recycling of waste plastic, WEEE"
+P003063,"sewage sludge, 70% water, WWT-SLF, cake from sorting of waste plastic"
+P003064,"sewage sludge, 70% water, WWT-SLF, hard coal ash"
+P003065,"sewage sludge, 70% water, WWT-SLF, inert waste"
+P003066,"sewage sludge, 70% water, WWT-SLF, lignite ash"
+P003067,"sewage sludge, 70% water, WWT-SLF, municipal solid waste"
+P003068,"sewage sludge, 70% water, WWT-SLF, refinery sludge"
+P003069,"sewage sludge, 70% water, WWT-SLF, residue from cooling tower"
+P003070,"sewage sludge, 70% water, WWT-SLF, sludge from pulp and paper production"
+P003071,"sewage sludge, 70% water, WWT-SLF, waste aluminium"
+P003072,"sewage sludge, 70% water, WWT-SLF, waste asphalt"
+P003073,"sewage sludge, 70% water, WWT-SLF, waste bitumen"
+P003074,"sewage sludge, 70% water, WWT-SLF, waste emulsion paint"
+P003075,"sewage sludge, 70% water, WWT-SLF, waste glass"
+P003076,"sewage sludge, 70% water, WWT-SLF, waste graphical paper"
+P003077,"sewage sludge, 70% water, WWT-SLF, waste gypsum"
+P003078,"sewage sludge, 70% water, WWT-SLF, waste newspaper"
+P003079,"sewage sludge, 70% water, WWT-SLF, waste packaging paper"
+P003080,"sewage sludge, 70% water, WWT-SLF, waste paint"
+P003081,"sewage sludge, 70% water, WWT-SLF, waste paperboard"
+P003082,"sewage sludge, 70% water, WWT-SLF, waste plastic plaster"
+P003083,"sewage sludge, 70% water, WWT-SLF, waste plastic, mixture"
+P003084,"sewage sludge, 70% water, WWT-SLF, waste polyethylene"
+P003085,"sewage sludge, 70% water, WWT-SLF, waste polyethylene terephthalate"
+P003086,"sewage sludge, 70% water, WWT-SLF, waste polypropylene"
+P003087,"sewage sludge, 70% water, WWT-SLF, waste polystyrene"
+P003088,"sewage sludge, 70% water, WWT-SLF, waste polyurethane"
+P003089,"sewage sludge, 70% water, WWT-SLF, waste polyvinylchloride"
+P003090,"sewage sludge, 70% water, WWT-SLF, waste tin sheet"
+P003091,"sewage sludge, 70% water, WWT-SLF, waste wood, untreated"
+P003092,"sewage sludge, 70% water, WWT-SLF, wood ash mixture, pure"
+P003093,"sewage sludge, 70% water, WWT-SLF[W], waste plastic, consumer electronics"
+P003094,"sewage sludge, 70% water, WWT[R], WW from anaerobic digestion of whey"
+P003095,"sewage sludge, 70% water, WWT[U], WW from lorry production"
+P003096,"sewage sludge, 75% water, WWT, WW from CRT production"
+P003097,"sewage sludge, 75% water, WWT, WW from GGBFS production"
+P003098,"sewage sludge, 75% water, WWT, WW from LCD backlight production"
+P003099,"sewage sludge, 75% water, WWT, WW from LCD production"
+P003100,"sewage sludge, 75% water, WWT, WW from PET pelletising"
+P003101,"sewage sludge, 75% water, WWT, WW from PV cell production"
+P003102,"sewage sludge, 75% water, WWT, WW from ammonium paratungstate production"
+P003103,"sewage sludge, 75% water, WWT, WW from black chrome coating"
+P003104,"sewage sludge, 75% water, WWT, WW from ceramic production"
+P003105,"sewage sludge, 75% water, WWT, WW from concrete production"
+P003106,"sewage sludge, 75% water, WWT, WW from glass production"
+P003107,"sewage sludge, 75% water, WWT, WW from grass refinery"
+P003108,"sewage sludge, 75% water, WWT, WW from hard fibreboard production"
+P003109,"sewage sludge, 75% water, WWT, WW from liquid crystal production"
+P003110,"sewage sludge, 75% water, WWT, WW from maize starch production"
+P003111,"sewage sludge, 75% water, WWT, WW from medium density board production"
+P003112,"sewage sludge, 75% water, WWT, WW from particle board production"
+P003113,"sewage sludge, 75% water, WWT, WW from pig iron production"
+P003114,"sewage sludge, 75% water, WWT, WW from plywood production"
+P003115,"sewage sludge, 75% water, WWT, WW from potato starch production"
+P003116,"sewage sludge, 75% water, WWT, WW from recycling of waste PET"
+P003117,"sewage sludge, 75% water, WWT, WW from recycling of waste PP"
+P003118,"sewage sludge, 75% water, WWT, WW from soft fibreboard production"
+P003119,"sewage sludge, 75% water, WWT, WW from textile production"
+P003120,"sewage sludge, 75% water, WWT, WW from tube collector production"
+P003121,"sewage sludge, 75% water, WWT, WW from vegetable oil refinery"
+P003122,"sewage sludge, 75% water, WWT, WW from wafer fabrication"
+P003123,"sewage sludge, 75% water, WWT, WW, average"
+P003124,"sewage sludge, 75% water, WWT, condensate from light oil boiler"
+P003125,"sewage sludge, 75% water, WWT, heat carrier liquid, 40% C3H8O2"
+P003126,"sewage sludge, 75% water, WWT, rainwater mineral oil storage"
+P003127,"sewage sludge, 75% water, WWT[R], WW from anaerobic digestion of whey"
+P003128,"sewage sludge, 75% water, WWT[U], WW from lorry production"
+P003129,"sewage sludge, 97% water, WWT, WW from CRT production"
+P003130,"sewage sludge, 97% water, WWT, WW from GGBFS production"
+P003131,"sewage sludge, 97% water, WWT, WW from LCD backlight production"
+P003132,"sewage sludge, 97% water, WWT, WW from LCD production"
+P003133,"sewage sludge, 97% water, WWT, WW from PET pelletising"
+P003134,"sewage sludge, 97% water, WWT, WW from PV cell production"
+P003135,"sewage sludge, 97% water, WWT, WW from ammonium paratungstate production"
+P003136,"sewage sludge, 97% water, WWT, WW from black chrome coating"
+P003137,"sewage sludge, 97% water, WWT, WW from ceramic production"
+P003138,"sewage sludge, 97% water, WWT, WW from concrete production"
+P003139,"sewage sludge, 97% water, WWT, WW from glass production"
+P003140,"sewage sludge, 97% water, WWT, WW from grass refinery"
+P003141,"sewage sludge, 97% water, WWT, WW from hard fibreboard production"
+P003142,"sewage sludge, 97% water, WWT, WW from liquid crystal production"
+P003143,"sewage sludge, 97% water, WWT, WW from maize starch production"
+P003144,"sewage sludge, 97% water, WWT, WW from medium density board production"
+P003145,"sewage sludge, 97% water, WWT, WW from particle board production"
+P003146,"sewage sludge, 97% water, WWT, WW from pig iron production"
+P003147,"sewage sludge, 97% water, WWT, WW from plywood production"
+P003148,"sewage sludge, 97% water, WWT, WW from potato starch production"
+P003149,"sewage sludge, 97% water, WWT, WW from recycling of waste PET"
+P003150,"sewage sludge, 97% water, WWT, WW from recycling of waste PP"
+P003151,"sewage sludge, 97% water, WWT, WW from soft fibreboard production"
+P003152,"sewage sludge, 97% water, WWT, WW from textile production"
+P003153,"sewage sludge, 97% water, WWT, WW from tube collector production"
+P003154,"sewage sludge, 97% water, WWT, WW from vegetable oil refinery"
+P003155,"sewage sludge, 97% water, WWT, WW from wafer fabrication"
+P003156,"sewage sludge, 97% water, WWT, WW, average"
+P003157,"sewage sludge, 97% water, WWT, condensate from light oil boiler"
+P003158,"sewage sludge, 97% water, WWT, heat carrier liquid, 40% C3H8O2"
+P003159,"sewage sludge, 97% water, WWT, rainwater mineral oil storage"
+P003160,"sewage sludge, 97% water, WWT-SLF, cake from recycling of waste plastic, WEEE"
+P003161,"sewage sludge, 97% water, WWT-SLF, cake from sorting of waste plastic"
+P003162,"sewage sludge, 97% water, WWT-SLF, hard coal ash"
+P003163,"sewage sludge, 97% water, WWT-SLF, inert waste"
+P003164,"sewage sludge, 97% water, WWT-SLF, lignite ash"
+P003165,"sewage sludge, 97% water, WWT-SLF, municipal solid waste"
+P003166,"sewage sludge, 97% water, WWT-SLF, refinery sludge"
+P003167,"sewage sludge, 97% water, WWT-SLF, residue from cooling tower"
+P003168,"sewage sludge, 97% water, WWT-SLF, sludge from pulp and paper production"
+P003169,"sewage sludge, 97% water, WWT-SLF, waste aluminium"
+P003170,"sewage sludge, 97% water, WWT-SLF, waste asphalt"
+P003171,"sewage sludge, 97% water, WWT-SLF, waste bitumen"
+P003172,"sewage sludge, 97% water, WWT-SLF, waste emulsion paint"
+P003173,"sewage sludge, 97% water, WWT-SLF, waste glass"
+P003174,"sewage sludge, 97% water, WWT-SLF, waste graphical paper"
+P003175,"sewage sludge, 97% water, WWT-SLF, waste gypsum"
+P003176,"sewage sludge, 97% water, WWT-SLF, waste newspaper"
+P003177,"sewage sludge, 97% water, WWT-SLF, waste packaging paper"
+P003178,"sewage sludge, 97% water, WWT-SLF, waste paint"
+P003179,"sewage sludge, 97% water, WWT-SLF, waste paperboard"
+P003180,"sewage sludge, 97% water, WWT-SLF, waste plastic plaster"
+P003181,"sewage sludge, 97% water, WWT-SLF, waste plastic, mixture"
+P003182,"sewage sludge, 97% water, WWT-SLF, waste polyethylene"
+P003183,"sewage sludge, 97% water, WWT-SLF, waste polyethylene terephthalate"
+P003184,"sewage sludge, 97% water, WWT-SLF, waste polypropylene"
+P003185,"sewage sludge, 97% water, WWT-SLF, waste polystyrene"
+P003186,"sewage sludge, 97% water, WWT-SLF, waste polyurethane"
+P003187,"sewage sludge, 97% water, WWT-SLF, waste polyvinylchloride"
+P003188,"sewage sludge, 97% water, WWT-SLF, waste tin sheet"
+P003189,"sewage sludge, 97% water, WWT-SLF, waste wood, untreated"
+P003190,"sewage sludge, 97% water, WWT-SLF, wood ash mixture, pure"
+P003191,"sewage sludge, 97% water, WWT-SLF[W], waste plastic, consumer electronics"
+P003192,"sewage sludge, 97% water, WWT[R], WW from anaerobic digestion of whey"
+P003193,"sewage sludge, 97% water, WWT[U], WW from lorry production"
+P003194,"sewage sludge, dried"
+P003195,"sewer grid, 1.1E10l/year, 242 km"
+P003196,"sewer grid, 1.6E8l/year, 6 km"
+P003197,"sewer grid, 1E9l/year, 30 km"
+P003198,"sewer grid, 4.7E10l/year, 583 km"
+P003199,"sewer grid, 5E9l/year, 110 km"
+P003200,"sewer grid, rural"
+P003201,"sewer grid, urban"
+P003202,shale
+P003203,shale brick
+P003204,"shavings, hardwood, loose, measured as dry mass"
+P003205,"shavings, hardwood, measured as dry mass"
+P003206,"shavings, softwood, loose, measured as dry mass"
+P003207,"shavings, softwood, measured as dry mass"
+P003208,shed
+P003209,"shed, large, wood, non-insulated, fire-unprotected"
+P003210,sheep fleece in the grease
+P003211,"sheep for slaughtering, live weight"
+P003212,"sheet rolling, aluminium"
+P003213,"sheet rolling, chromium steel"
+P003214,"sheet rolling, copper"
+P003215,"sheet rolling, steel"
+P003216,shredder fraction after manual dismantling of used electronic product
+P003217,sieving machine sludge from recycling of HDPE
+P003218,"silencer, steel, DN 125"
+P003219,"silencer, steel, DN 315, 50 mm"
+P003220,"silica fume, densified"
+P003221,silica sand
+P003222,silicon carbide
+P003223,silicon tetrachloride
+P003224,silicon tetrahydride
+P003225,"silicon, electronics grade"
+P003226,"silicon, metallurgical grade"
+P003227,"silicon, multi-Si, casted"
+P003228,"silicon, single crystal, Czochralski process, electronics"
+P003229,"silicon, single crystal, Czochralski process, photovoltaics"
+P003230,"silicon, solar grade"
+P003231,silicone factory
+P003232,silicone product
+P003233,silky fibre
+P003234,silver
+P003235,"silver, unrefined"
+P003236,single superphosphate
+P003237,"single use paper container, for food packaging, from partially recycled fibre"
+P003238,"single use paper cup, lid or container, for food packaging, from virgin fibre"
+P003239,"single use paper wrap, for food packaging, from virgin fibre"
+P003240,"single-Si wafer, for electronics"
+P003241,"single-Si wafer, photovoltaic"
+P003242,skidder
+P003243,"skidding, skidder"
+P003244,"skimmed milk, from cow milk"
+P003245,"slab and siding, hardwood, wet, measured as dry mass"
+P003246,"slab and siding, softwood, wet, measured as dry mass"
+P003247,slag from metallurgical grade silicon production
+P003248,slag landfill
+P003249,slaughterhouse waste
+P003250,sludge from FeCl3 production
+P003251,sludge from pulp and paper production
+P003252,sludge from steel rolling
+P003253,"sludge, NaCl electrolysis"
+P003254,"sludge, NaCl electrolysis Hg"
+P003255,"small pelagic fish, fresh"
+P003256,soap
+P003257,"soda ash, dense"
+P003258,"soda ash, light"
+P003259,sodium
+P003260,"sodium aluminate, powder"
+P003261,sodium amide
+P003262,sodium arsenide
+P003263,sodium bicarbonate
+P003264,sodium borates
+P003265,"sodium chlorate, powder"
+P003266,"sodium chloride, brine solution"
+P003267,"sodium chloride, powder"
+P003268,sodium chloroacetate
+P003269,sodium cumenesulfonate
+P003270,sodium cyanide
+P003271,sodium dichromate
+P003272,sodium dihydrogen phosphate
+P003273,"sodium dithionite, anhydrous"
+P003274,sodium ethoxide
+P003275,sodium ethyl xanthate
+P003276,sodium ferrocyanide
+P003277,sodium fluoride
+P003278,sodium formate
+P003279,sodium hexafluorophosphate
+P003280,sodium hydrogen sulfate
+P003281,sodium hydrogen sulfite
+P003282,sodium hydrosulfide
+P003283,"sodium hydroxide, without water, in 50% solution state"
+P003284,"sodium hypochlorite, without water, in 15% solution state"
+P003285,"sodium metasilicate pentahydrate, 58% active substance, powder"
+P003286,sodium methoxide
+P003287,sodium nitrate
+P003288,"sodium nitrate, technical grade"
+P003289,"sodium nitrate, unrefined"
+P003290,sodium nitrite
+P003291,sodium oxide
+P003292,"sodium perborate, monohydrate, powder"
+P003293,"sodium perborate, tetrahydrate, powder"
+P003294,"sodium percarbonate, powder"
+P003295,sodium perchlorate
+P003296,sodium persulfate
+P003297,sodium phenolate
+P003298,sodium phosphate
+P003299,sodium pyrophosphate
+P003300,"sodium silicate, solid"
+P003301,"sodium silicate, spray powder, 80%"
+P003302,"sodium silicate, without water, in 37% solution state"
+P003303,"sodium silicate, without water, in 48% solution state"
+P003304,sodium silver thiosulfate
+P003305,"sodium sulfate, anhydrite"
+P003306,sodium sulfide
+P003307,sodium sulfite
+P003308,sodium tetrafluoroborate
+P003309,sodium tetrahydridoborate
+P003310,sodium tripolyphosphate
+P003311,"soft solder, Sn97Cu3"
+P003312,"soil pH raising agent, as CaCO3"
+P003313,"soil, contaminated"
+P003314,solar collector factory
+P003315,"solar collector glass tube, with silver mirror"
+P003316,"solar collector system, Cu flat plate collector, multiple dwelling, hot water"
+P003317,"solar collector system, Cu flat plate collector, one-family house, combined system"
+P003318,"solar collector system, Cu flat plate collector, one-family house, hot water"
+P003319,"solar collector system, with evacuated tube collector, one-family house, combined system"
+P003320,"solar glass, low-iron"
+P003321,solder factory
+P003322,"solder, bar, Sn63Pb37, for electronics industry"
+P003323,"solder, bar, Sn95.5Ag3.9Cu0.6, for electronics industry"
+P003324,"solder, paste, Sn63Pb37, for electronics industry"
+P003325,"solder, paste, Sn95.5Ag3.9Cu0.6, for electronics industry"
+P003326,solid bleached and unbleached board carton
+P003327,"solid manure loading and spreading, by hydraulic loader and spreader"
+P003328,solvent for chromatography analysis
+P003329,solvent for paint
+P003330,"solvent, organic"
+P003331,"sorting facility, for construction waste"
+P003332,"sound insulation, heat and power co-generation unit, 160kW electrical"
+P003333,"sour gas, burned in gas turbine"
+P003334,sowing
+P003335,soybean
+P003336,soybean beverage
+P003337,soybean meal
+P003338,"soybean oil, crude"
+P003339,"soybean oil, refined"
+P003340,"soybean seed, for sowing"
+P003341,"soybean seed, organic, for sowing"
+P003342,"soybean, Swiss integrated production"
+P003343,"soybean, feed"
+P003344,"soybean, organic"
+P003345,spelt grain
+P003346,"spelt grain, organic"
+P003347,spent Formox catalyst base from formaldehyde production
+P003348,spent activated carbon with mercury
+P003349,"spent activated carbon, granular"
+P003350,spent anion exchange resin from potable water production
+P003351,spent antifreezer liquid
+P003352,spent catalyst base from ethyleneoxide production
+P003353,spent catalytic converter NOx reduction
+P003354,spent catalytic converter for cars
+P003355,spent cation exchange resin from potable water production
+P003356,spent nuclear fuel
+P003357,spent oxychlor catalyst
+P003358,"spent pot liner from Al electrolysis, carbon fraction"
+P003359,spent sawing slurry from Si-wafer cutting
+P003360,spent solvent mixture
+P003361,spinach
+P003362,"spinach, organic"
+P003363,"spiral-seam duct, steel, DN 125"
+P003364,"spiral-seam duct, steel, DN 400"
+P003365,spodumene
+P003366,spoil from hard coal mining
+P003367,spoil from lignite mining
+P003368,sponge iron
+P003369,spray-drying of milk
+P003370,"spray-up for composite production, spray-up of resin and fibres"
+P003371,"sputtering target, sintered, indium tin oxide"
+P003372,"sputtering, indium tin oxide, for liquid crystal display"
+P003373,stalk
+P003374,stalk shredding
+P003375,stamping for thermoplastic composite product
+P003376,"stamping, electricity use, 300 – 500 t press, 150 - 200 °C"
+P003377,"stamping, electricity use, 300 – 500 t press, 60 - 150 °C"
+P003378,"stamping, electricity use, 300 – 500 t press, > 200 °C"
+P003379,"stamping, electricity use, 50 – 150 t press, 150 - 200 °C"
+P003380,"stamping, electricity use, 50 – 150 t press, 60 - 150 °C"
+P003381,"stamping, electricity use, 50 – 150 t press, > 200 °C"
+P003382,"start-up, heat and power co-generation unit, 160kW electrical"
+P003383,"steam generation system, solar tower power plant, 20 MW"
+P003384,"steam, in chemical industry"
+P003385,stearic acid
+P003386,steatite
+P003387,steel in car shredder residue
+P003388,"steel removed by drilling, computer numerical controlled"
+P003389,"steel removed by drilling, conventional"
+P003390,"steel removed by milling, average"
+P003391,"steel removed by milling, dressing"
+P003392,"steel removed by milling, large parts"
+P003393,"steel removed by milling, small parts"
+P003394,"steel removed by turning, average, computer numerical controlled"
+P003395,"steel removed by turning, average, conventional"
+P003396,"steel removed by turning, primarily dressing, computer numerical controlled"
+P003397,"steel removed by turning, primarily dressing, conventional"
+P003398,"steel removed by turning, primarily roughing, computer numerical controlled"
+P003399,"steel removed by turning, primarily roughing, conventional"
+P003400,"steel, 3.2% silicon alloy, for grain oriented electrical steel"
+P003401,"steel, chromium steel 18/8"
+P003402,"steel, chromium steel 18/8, hot rolled"
+P003403,"steel, low-alloyed"
+P003404,"steel, low-alloyed, hot rolled"
+P003405,"steel, unalloyed"
+P003406,stibnite concentrate
+P003407,"stimulation, deep well"
+P003408,"stirling heat and power co-generation unit, 3kW electrical, wood pellet, future"
+P003409,"stockpiling of anode slime from electrorefining of copper, anode"
+P003410,stone groundwood pulp
+P003411,stone meal
+P003412,stone wool
+P003413,stone wool factory
+P003414,"stone wool, packed"
+P003415,"storage building, chemicals, solid"
+P003416,"storage, 10'000 l"
+P003417,"storage, 650 l mini CHP plant"
+P003418,straw
+P003419,"straw, organic"
+P003420,"straw, stand-alone production"
+P003421,strawberry
+P003422,"strawberry seedling, for planting"
+P003423,stretch blow moulding
+P003424,strontium carbonate
+P003425,"strontium sulfate, 90% SrSO4"
+P003426,structural timber
+P003427,stucco
+P003428,styrene
+P003429,styrene-acrylonitrile copolymer
+P003430,succinic acid
+P003431,sugar beet
+P003432,sugar beet pulp
+P003433,"sugar beet seed, for sowing"
+P003434,"sugar beet, organic"
+P003435,sugar refinery
+P003436,"sugar, from sugar beet"
+P003437,"sugar, from sugarcane"
+P003438,sugarcane
+P003439,"sugarcane loading, by loader"
+P003440,"sugarcane transfer, by dump cart"
+P003441,"sugarcane vinasse application, by wheel reel irrigation"
+P003442,sulfamic acid
+P003443,"sulfate pulp, bleached"
+P003444,"sulfate pulp, unbleached"
+P003445,"sulfidic tailings, from cinnabar mine operation"
+P003446,"sulfidic tailings, from copper mine operation"
+P003447,"sulfidic tailings, from gold mine operation"
+P003448,"sulfidic tailings, from nickel mine operation"
+P003449,"sulfidic tailings, from silver mine operation"
+P003450,"sulfidic tailings, from zinc-lead mine operation"
+P003451,"sulfidic tailings, generic"
+P003452,sulfite
+P003453,"sulfite pulp, bleached"
+P003454,sulfur
+P003455,sulfur dichloride
+P003456,"sulfur dioxide, liquid"
+P003457,"sulfur hexafluoride, liquid"
+P003458,sulfur stockpiling
+P003459,sulfur trioxide
+P003460,sulfuric acid
+P003461,sulfuryl chloride
+P003462,sunflower
+P003463,sunflower seed
+P003464,"sunflower seed, Swiss integrated production"
+P003465,"sunflower seed, for sowing"
+P003466,sunflower silage
+P003467,"sunflower, organic"
+P003468,"sunn hemp plant, harvested"
+P003469,supplementary cementitious materials
+P003470,"supply air inlet, steel/SS, DN 75"
+P003471,"swath, by rotary windrower"
+P003472,sweet corn
+P003473,"sweet gas, burned in gas turbine"
+P003474,sweet sorghum grain
+P003475,sweet sorghum stem
+P003476,"sweetening, natural gas"
+P003477,"swine for slaughtering, live weight"
+P003478,"switch, toggle type"
+P003479,"synthesis gas, 1 to 1"
+P003480,"synthesis gas, 2 to 1"
+P003481,"synthesis gas, 3 to 1"
+P003482,synthetic gas
+P003483,synthetic gas factory
+P003484,"synthetic graphite, battery grade"
+P003485,synthetic rubber
+P003486,t-butyl amine
+P003487,"tailing, from uranium milling"
+P003488,"tall oil, crude"
+P003489,"tallow, unrefined"
+P003490,"tanker, for liquefied natural gas"
+P003491,"tanker, for liquid goods other than petroleum and liquefied natural gas"
+P003492,"tanker, for petroleum"
+P003493,"tantalum concentrate, 30% Ta2O5"
+P003494,"tantalum powder, capacitor-grade"
+P003495,tap water
+P003496,"tea, dried"
+P003497,tebuconazole
+P003498,technical wood drying facility
+P003499,television
+P003500,"tellurium, semiconductor-grade"
+P003501,"tempering, flat glass"
+P003502,terbium oxide
+P003503,terbium-dysprosium oxide
+P003504,terrain chipper on forwarder
+P003505,tetrachloroethylene
+P003506,tetraethyl orthosilicate
+P003507,"tetrafluoroethane, R134a"
+P003508,tetrafluoroethylene
+P003509,"tetrafluoroethylene film, on glass"
+P003510,tetrahydrofuran
+P003511,"textile, jute"
+P003512,"textile, kenaf"
+P003513,"textile, knit cotton"
+P003514,"textile, nonwoven polyester"
+P003515,"textile, nonwoven polypropylene"
+P003516,"textile, silk"
+P003517,"textile, woven cotton"
+P003518,"thermal energy storage, for adiabatic compressed air energy storage"
+P003519,"thermal plaster, outdoor"
+P003520,"thermal spraying, atmospheric plasma spray, tungsten carbide-cobalt, on carbon steel substrate"
+P003521,"thermal spraying, cold spray, tungsten carbide-cobalt, on carbon steel substrate"
+P003522,"thermal spraying, high velocity oxyfuel, tungsten carbide-cobalt, on carbon steel substrate"
+P003523,"thermal storage system, solar thermal parabolic trough, 50 MW"
+P003524,"thermal storage system, solar tower power plant, 20 MW"
+P003525,thermo-mechanical pulp
+P003526,thermocompression for wet thermoset composite product
+P003527,"thermocompression, electricity use, 200 – 500 t press, 120 °C, 20 minutes cycle"
+P003528,"thermocompression, electricity use, 200 – 500 t press, 120 °C, 60 minutes cycle"
+P003529,"thermocompression, electricity use, 200 – 500 t press, 180 °C, 20 minutes cycle"
+P003530,"thermocompression, electricity use, 200 – 500 t press, 180 °C, 60 minutes cycle"
+P003531,"thermocompression, electricity use, 50 – 150 t press, 120 °C, 20 minutes cycle"
+P003532,"thermocompression, electricity use, 50 – 150 t press, 120 °C, 60 minutes cycle"
+P003533,"thermocompression, electricity use, 50 – 150 t press, 180 °C, 20 minutes cycle"
+P003534,"thermocompression, electricity use, 50 – 150 t press, 180 °C, 60 minutes cycle"
+P003535,thermoforming of plastic sheets
+P003536,"thermoforming, with calendering"
+P003537,thionyl chloride
+P003538,three and five layered board
+P003539,thulium oxide
+P003540,tilapia
+P003541,"tilapia feed, 24-28% protein"
+P003542,"tillage, cultivating, by strip tiller"
+P003543,"tillage, cultivating, chiselling"
+P003544,"tillage, currying, by weeder"
+P003545,"tillage, disking"
+P003546,"tillage, disking, with amendment"
+P003547,"tillage, field cultivator"
+P003548,"tillage, field cultivator with amendment"
+P003549,"tillage, harrowing, by moldboard plow"
+P003550,"tillage, harrowing, by offset disc harrow"
+P003551,"tillage, harrowing, by offset leveling disc harrow"
+P003552,"tillage, harrowing, by rotary harrow"
+P003553,"tillage, harrowing, by spring tine harrow"
+P003554,"tillage, harrowing, by tandem disk"
+P003555,"tillage, hoeing and earthing-up, potatoes"
+P003556,"tillage, ploughing"
+P003557,"tillage, ridge cultivator"
+P003558,"tillage, rolling"
+P003559,"tillage, rotary cultivator"
+P003560,"tillage, subsoiling, by subsoiler or v-ripper"
+P003561,"tillage, subsoiling, by subsoiler plow"
+P003562,tin
+P003563,tin concentrate
+P003564,tin dioxide
+P003565,"tin plated chromium steel sheet, 2 mm"
+P003566,"tin plating, pieces"
+P003567,tin slag
+P003568,"tinplate scrap, sorted"
+P003569,"tinplate, in mixed metal scrap"
+P003570,tissue paper
+P003571,"titania slag, 85% titanium dioxide"
+P003572,"titania slag, 94% titanium dioxide"
+P003573,titanium
+P003574,titanium dioxide
+P003575,titanium sponge
+P003576,titanium tetrachloride
+P003577,"titanium zinc plate, without pre-weathering"
+P003578,"titanium, triple-melt"
+P003579,tofu
+P003580,toluene diisocyanate
+P003581,"toluene diisocyanate, ISOPA"
+P003582,"toluene, liquid"
+P003583,"tomato seedling, for planting"
+P003584,"tomato, fresh grade"
+P003585,"tomato, processing grade"
+P003586,"toner module, laser printer, black/white"
+P003587,"toner module, laser printer, colour"
+P003588,"toner, black, powder"
+P003589,"toner, colour, powder"
+P003590,"tower silo, plastic"
+P003591,"tractor, 4-wheel, agricultural"
+P003592,"train, passenger, high speed"
+P003593,"train, passenger, long-distance"
+P003594,"train, passenger, regional"
+P003595,tram
+P003596,tram track
+P003597,"transformer, high voltage use"
+P003598,"transformer, low voltage use"
+P003599,"transistor, auxilliaries and energy use"
+P003600,"transistor, surface-mounted"
+P003601,"transistor, wired, big size, through-hole mounting"
+P003602,"transistor, wired, small size, through-hole mounting"
+P003603,"transmission network, electricity, high voltage"
+P003604,"transmission network, electricity, high voltage direct current aerial line"
+P003605,"transmission network, electricity, high voltage direct current land cable"
+P003606,"transmission network, electricity, high voltage direct current subsea cable"
+P003607,"transmission network, electricity, medium voltage"
+P003608,"transport, freight, aircraft with reefer, cooling"
+P003609,"transport, freight, aircraft with reefer, freezing"
+P003610,"transport, freight, aircraft, long haul"
+P003611,"transport, freight, aircraft, medium haul"
+P003612,"transport, freight, aircraft, short haul"
+P003613,"transport, freight, aircraft, unspecified"
+P003614,"transport, freight, aircraft, very short haul"
+P003615,"transport, freight, conveyor belt"
+P003616,"transport, freight, inland waterways, barge tanker, diesel"
+P003617,"transport, freight, inland waterways, barge with reefer, diesel, cooling"
+P003618,"transport, freight, inland waterways, barge with reefer, diesel, freezing"
+P003619,"transport, freight, inland waterways, barge, diesel"
+P003620,"transport, freight, light commercial vehicle, EURO 1, fleet average"
+P003621,"transport, freight, light commercial vehicle, EURO 2, fleet average"
+P003622,"transport, freight, light commercial vehicle, diesel, unregulated"
+P003623,"transport, freight, light commercial vehicle, fleet average"
+P003624,"transport, freight, lorry 28 metric ton, fatty acid methyl ester 100%"
+P003625,"transport, freight, lorry with reefer, diesel, cooling, fleet average"
+P003626,"transport, freight, lorry with reefer, diesel, freezing, fleet average"
+P003627,"transport, freight, lorry with ref. machine, 3.5-7.5 ton, diesel, EURO 3, R134a refrigerant, freezing"
+P003628,"transport, freight, lorry with ref. machine, 3.5-7.5 ton, diesel, EURO 4, R134a refrigerant, freezing"
+P003629,"transport, freight, lorry with ref. machine, 3.5-7.5 ton, diesel, EURO 5, R134a refrigerant, freezing"
+P003630,"transport, freight, lorry with ref. machine, 3.5-7.5 ton, diesel, EURO 6, R134a refrigerant, freezing"
+P003631,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 3, CO2, liq. ref., cooling"
+P003632,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 3, CO2, liq. ref., freezing"
+P003633,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 3, R134a refrigerant, cooling"
+P003634,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 4, CO2, liq. ref., cooling"
+P003635,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 4, CO2, liq. ref., freezing"
+P003636,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 4, R134a refrigerant, cooling"
+P003637,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 5, CO2, liq. ref., cooling"
+P003638,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 5, CO2, liq. ref., freezing"
+P003639,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 5, R134a refrigerant, cooling"
+P003640,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 6, CO2, liq. ref., cooling"
+P003641,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 6, CO2, liq. ref., freezing"
+P003642,"transport, freight, lorry with refrigeration machine, 3.5-7.5 ton, diesel, EURO 6, R134a refrigerant, cooling"
+P003643,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., cooling"
+P003644,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., freezing"
+P003645,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, cooling"
+P003646,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, freezing"
+P003647,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., cooling"
+P003648,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., freezing"
+P003649,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, R134a refrigerant, cooling"
+P003650,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, R134a refrigerant, freezing"
+P003651,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 5, CO2, liq. ref., cooling"
+P003652,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 5, CO2, liq. ref., freezing"
+P003653,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 5, R134a refrigerant, cooling"
+P003654,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 5, R134a refrigerant, freezing"
+P003655,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 6, CO2, liq. ref., cooling"
+P003656,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 6, CO2, liq. ref., freezing"
+P003657,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 6, R134a refrigerant, cooling"
+P003658,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 6, R134a refrigerant, freezing"
+P003659,"transport, freight, lorry with refrigeration machine, diesel, cooling, fleet average"
+P003660,"transport, freight, lorry with refrigeration machine, diesel, freezing, fleet average"
+P003661,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 1"
+P003662,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 2"
+P003663,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 3"
+P003664,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 4"
+P003665,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 5"
+P003666,"transport, freight, lorry, 16-32 metric ton, diesel, EURO 6"
+P003667,"transport, freight, lorry, 16-32 metric ton, diesel, unregulated"
+P003668,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 1"
+P003669,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 2"
+P003670,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 3"
+P003671,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 4"
+P003672,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 5"
+P003673,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, EURO 6"
+P003674,"transport, freight, lorry, 3.5-7.5 metric ton, diesel, unregulated"
+P003675,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 1"
+P003676,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 2"
+P003677,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 3"
+P003678,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 4"
+P003679,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 5"
+P003680,"transport, freight, lorry, 7.5-16 metric ton, diesel, EURO 6"
+P003681,"transport, freight, lorry, 7.5-16 metric ton, diesel, unregulated"
+P003682,"transport, freight, lorry, >32 metric ton, diesel, EURO 1"
+P003683,"transport, freight, lorry, >32 metric ton, diesel, EURO 2"
+P003684,"transport, freight, lorry, >32 metric ton, diesel, EURO 3"
+P003685,"transport, freight, lorry, >32 metric ton, diesel, EURO 4"
+P003686,"transport, freight, lorry, >32 metric ton, diesel, EURO 5"
+P003687,"transport, freight, lorry, >32 metric ton, diesel, EURO 6"
+P003688,"transport, freight, lorry, >32 metric ton, diesel, unregulated"
+P003689,"transport, freight, lorry, diesel, unspecified"
+P003690,"transport, freight, sea, bulk carrier for dry goods, heavy fuel oil"
+P003691,"transport, freight, sea, container ship with reefer, heavy fuel oil, cooling"
+P003692,"transport, freight, sea, container ship with reefer, heavy fuel oil, freezing"
+P003693,"transport, freight, sea, container ship, heavy fuel oil"
+P003694,"transport, freight, sea, ferry, heavy fuel oil"
+P003695,"transport, freight, sea, tanker for liquefied natural gas, heavy fuel oil"
+P003696,"transport, freight, sea, tanker for liquid goods other than petroleum and liquefied natural gas, heavy fuel oil"
+P003697,"transport, freight, sea, tanker for petroleum, heavy fuel oil"
+P003698,"transport, freight, tractor and trailer, diesel, agricultural"
+P003699,"transport, freight, train with reefer, cooling, fleet average"
+P003700,"transport, freight, train with reefer, freezing, fleet average"
+P003701,"transport, freight, train, fleet average"
+P003702,"transport, helicopter, kerosene"
+P003703,"transport, helicopter, kerosene, LTO cycle"
+P003704,"transport, passenger, aircraft, long haul"
+P003705,"transport, passenger, aircraft, medium haul"
+P003706,"transport, passenger, aircraft, short haul"
+P003707,"transport, passenger, aircraft, unspecified"
+P003708,"transport, passenger, aircraft, very short haul"
+P003709,"transport, passenger, bicycle"
+P003710,"transport, passenger, bicycle, electric"
+P003711,"transport, passenger, bicycle, electric, electricity from renewable energy products"
+P003712,"transport, passenger, bus, diesel, regular"
+P003713,"transport, passenger, car with internal combustion engine, fleet average"
+P003714,"transport, passenger, car, EURO 3, fleet average"
+P003715,"transport, passenger, car, EURO 4, fleet average"
+P003716,"transport, passenger, car, EURO 5, fleet average"
+P003717,"transport, passenger, car, diesel, large size, EURO 3"
+P003718,"transport, passenger, car, diesel, large size, EURO 4"
+P003719,"transport, passenger, car, diesel, large size, EURO 5"
+P003720,"transport, passenger, car, diesel, medium size, EURO 3"
+P003721,"transport, passenger, car, diesel, medium size, EURO 4"
+P003722,"transport, passenger, car, diesel, medium size, EURO 5"
+P003723,"transport, passenger, car, diesel, small size, EURO 3"
+P003724,"transport, passenger, car, diesel, small size, EURO 4"
+P003725,"transport, passenger, car, diesel, small size, EURO 5"
+P003726,"transport, passenger, car, electric"
+P003727,"transport, passenger, car, fleet average"
+P003728,"transport, passenger, car, liquefied petroleum gas, medium size, EURO 5"
+P003729,"transport, passenger, car, natural gas, large size, EURO 3"
+P003730,"transport, passenger, car, natural gas, large size, EURO 4"
+P003731,"transport, passenger, car, natural gas, large size, EURO 5"
+P003732,"transport, passenger, car, natural gas, medium size, EURO 3"
+P003733,"transport, passenger, car, natural gas, medium size, EURO 4"
+P003734,"transport, passenger, car, natural gas, medium size, EURO 5"
+P003735,"transport, passenger, car, natural gas, small size, EURO 3"
+P003736,"transport, passenger, car, natural gas, small size, EURO 4"
+P003737,"transport, passenger, car, natural gas, small size, EURO 5"
+P003738,"transport, passenger, car, petrol, large size, EURO 3"
+P003739,"transport, passenger, car, petrol, large size, EURO 4"
+P003740,"transport, passenger, car, petrol, large size, EURO 5"
+P003741,"transport, passenger, car, petrol, medium size, EURO 3"
+P003742,"transport, passenger, car, petrol, medium size, EURO 4"
+P003743,"transport, passenger, car, petrol, medium size, EURO 5"
+P003744,"transport, passenger, car, petrol, small size, EURO 3"
+P003745,"transport, passenger, car, petrol, small size, EURO 4"
+P003746,"transport, passenger, car, petrol, small size, EURO 5"
+P003747,"transport, passenger, coach, diesel"
+P003748,"transport, passenger, motor scooter, fleet average"
+P003749,"transport, passenger, scooter, electric"
+P003750,"transport, passenger, train, fleet average"
+P003751,"transport, passenger, tram, electric"
+P003752,"transport, passenger, trolleybus, electric"
+P003753,"transport, pipeline, long distance, natural gas"
+P003754,"transport, pipeline, offshore, long distance, natural gas"
+P003755,"transport, pipeline, offshore, petroleum"
+P003756,"transport, pipeline, onshore, long distance, natural gas"
+P003757,"transport, pipeline, onshore, petroleum"
+P003758,"trawler maintenance, steel"
+P003759,"trawler, steel"
+P003760,"tree seedling, for planting"
+P003761,"trellis system, wooden poles, soft wood, tar impregnated"
+P003762,triazine-compound
+P003763,trichloroacetic acid
+P003764,trichloroborane
+P003765,trichloroethylene
+P003766,trichloropropane
+P003767,triclopyr
+P003768,triethanolamine
+P003769,triethyl amine
+P003770,triethylene glycol
+P003771,trifluoroacetic acid
+P003772,trifluoromethane
+P003773,trimesoyl chloride
+P003774,trimethyl borate
+P003775,trimethylamine
+P003776,trinexapac-ethyl
+P003777,triphenyl phosphate
+P003778,triple superphosphate
+P003779,"tris(2,4-ditert-butylphenyl) phosphite"
+P003780,trisodium phosphate
+P003781,triticale grain
+P003782,"triticale grain, organic"
+P003783,trout
+P003784,"trout feed, 42% protein"
+P003785,tube insulation factory
+P003786,"tube insulation, elastomere"
+P003787,tubular particleboard
+P003788,tungsten carbide powder
+P003789,tungsten concentrate
+P003790,turpentine
+P003791,"tyre wear emissions, lorry"
+P003792,"tyre wear emissions, passenger car"
+P003793,ultrafiltration module
+P003794,ultraviolet lamp
+P003795,"unreinforced concrete, 15MPa"
+P003796,uranium conversion facility
+P003797,uranium enrichment centrifuge facility
+P003798,uranium enrichment diffusion facility
+P003799,uranium hexafluoride
+P003800,uranium mill
+P003801,"uranium ore, as U"
+P003802,"uranium tailing, non-radioactive emission"
+P003803,"uranium, enriched 3.0%, in fuel element for light water reactor"
+P003804,"uranium, enriched 3.0%, per separative work unit"
+P003805,"uranium, enriched 3.8%, in fuel element for light water reactor"
+P003806,"uranium, enriched 3.8%, per separative work unit"
+P003807,"uranium, enriched 3.9%, in fuel element for light water reactor"
+P003808,"uranium, enriched 3.9%, per separative work unit"
+P003809,"uranium, enriched 4%, in fuel element for light water reactor"
+P003810,"uranium, enriched 4.0%, per separative work unit"
+P003811,"uranium, enriched 4.2%, in fuel element for light water reactor"
+P003812,"uranium, enriched 4.2%, per separative work unit"
+P003813,"uranium, in yellowcake"
+P003814,urea
+P003815,urea ammonium nitrate mix
+P003816,"urea formaldehyde foam slab, hard"
+P003817,"urea formaldehyde foam, in situ foaming"
+P003818,urea formaldehyde resin
+P003819,used IT accessory
+P003820,used Li-ion battery
+P003821,used Ni-metal hydride battery
+P003822,"used air distribution terminal panel steel, 120 m3/h"
+P003823,"used air filter central unit, 600 m3/h"
+P003824,"used air filter decentralized unit, 180-250 m3/h"
+P003825,"used air filter decentralized unit, 250 m3/h"
+P003826,used air filter in exhaust air valve
+P003827,used beverage cans
+P003828,used bicycle
+P003829,used blower and heat exchange unit Avent E 97
+P003830,used blower and heat exchange unit GE 250 RH
+P003831,used blower and heat exchange unit KWL 250
+P003832,used blower and heat exchange unit KWLC 1200
+P003833,used blower and heat exchange unit Storkair G 90
+P003834,used blower and heat exchange unit Twl-700
+P003835,"used blower and heat exchange unit central, 600-1200 m3/h"
+P003836,"used blower and heat exchange unit decentralized, 180-250 m3/h"
+P003837,used bus
+P003838,used cable
+P003839,used capacitor
+P003840,used cathode ray tube display
+P003841,used desktop computer
+P003842,"used diesel-electric generating set, 18.5kW"
+P003843,used domestic refrigerator
+P003844,"used door, inner, glass-wood"
+P003845,"used door, inner, wood"
+P003846,"used door, outer, wood-aluminium"
+P003847,"used door, outer, wood-glass"
+P003848,"used double glazing, U<1.1W/m2K"
+P003849,"used double glazing, U<1.1W/m2K, laminated safety glass"
+P003850,used electric bicycle
+P003851,"used exhaust air roof hood steel, DN 400"
+P003852,"used exhaust air valve in-wall housing, plastic/steel"
+P003853,"used flexible duct aluminium/PET, DN of 125"
+P003854,used fluorescent lamp
+P003855,"used glider, electric scooter"
+P003856,"used glider, passenger car"
+P003857,used graphite crucibles
+P003858,used industrial electronic device
+P003859,"used insulation spiral-seam duct rockwool, DN 400"
+P003860,"used intermodal shipping container, 20-foot"
+P003861,"used intermodal shipping container, 40-foot"
+P003862,"used intermodal shipping container, 40-foot, high-cube"
+P003863,"used intermodal shipping container, 45-foot, high-cube"
+P003864,"used internal combustion engine, passenger car"
+P003865,used laptop computer
+P003866,used light commercial vehicle
+P003867,used liquid crystal display
+P003868,used liquid crystal display module
+P003869,used locomotive
+P003870,"used long liner, steel"
+P003871,"used lorry with refrigeration machine, 16 metric ton"
+P003872,"used lorry, 16 metric ton"
+P003873,"used lorry, 28 metric ton"
+P003874,"used lorry, 40 metric ton"
+P003875,used metallurgical coke
+P003876,used motor scooter
+P003877,"used nitrate salts, for solar power application"
+P003878,"used outside air intake stainless steel, DN 370"
+P003879,used perfluoropentane
+P003880,"used powertrain from electric passenger car, manual dismantling"
+P003881,"used powertrain, electric scooter"
+P003882,used printed wiring boards
+P003883,"used printer, laser"
+P003884,"used purse seiner, steel"
+P003885,"used purse seiner, wood"
+P003886,used railway track
+P003887,"used reefer, intermodal shipping container, 40-foot, high-cube"
+P003888,used refrigerant R12
+P003889,used refrigerant R134a
+P003890,used refrigerant R600a
+P003891,"used refrigeration machine, R134a as refrigerant"
+P003892,"used refrigeration machine, carbon dioxide, liquid as refrigerant"
+P003893,"used room-connecting overflow element steel, approx. 40 m3/h"
+P003894,"used sealing tape aluminium/PE, 50 mm wide"
+P003895,"used silencer steel, DN 125"
+P003896,"used silencer steel, DN 315"
+P003897,used smartphone
+P003898,used tablet
+P003899,"used train, passenger, high-speed"
+P003900,"used train, passenger, long-distance"
+P003901,"used train, passenger, regional"
+P003902,used tram
+P003903,"used trawler, steel"
+P003904,"used triple glazing, U<0.5W/m2K"
+P003905,used tyre
+P003906,"used vegetable cooking oil, purified"
+P003907,used ventilation control and wiring central unit
+P003908,used ventilation control and wiring decentralized unit
+P003909,"used window frame, aluminium"
+P003910,"used window frame, plastic"
+P003911,"used window frame, wood"
+P003912,"used window frame, wood-metal"
+P003913,vacuum cleaner
+P003914,vacuum infusion moulding for composite product
+P003915,vanilla
+P003916,"vanilla seedling, for planting"
+P003917,vegetable oil esterification facility
+P003918,vegetable oil refinery
+P003919,"vegetable oil, refined"
+P003920,ventilation components factory
+P003921,"ventilation control and wiring, central unit"
+P003922,"ventilation control and wiring, decentralized unit"
+P003923,"ventilation duct, connection piece, steel, 100x50 mm"
+P003924,"ventilation duct, elbow 90°, steel, 100x50 mm"
+P003925,"ventilation duct, steel, 100x50 mm"
+P003926,"ventilation of dwellings, central, 1 x 720 m3/h"
+P003927,"ventilation of dwellings, decentralized, 6 x 120 m3/h"
+P003928,"ventilation system, central, 1 x 720 m3/h, polyethylene ducts, with earth tube heat exchanger"
+P003929,"ventilation system, central, 1 x 720 m3/h, steel ducts, with earth tube heat exchanger"
+P003930,"ventilation system, decentralized, 6 x 120 m3/h, polyethylene ducts"
+P003931,"ventilation system, decentralized, 6 x 120 m3/h, polyethylene ducts, with earth tube heat exchanger"
+P003932,"ventilation system, decentralized, 6 x 120 m3/h, steel ducts"
+P003933,"ventilation system, decentralized, 6 x 120 m3/h, steel ducts, with earth tube heat exchanger"
+P003934,"venting of argon, crude, liquid"
+P003935,"venting of nitrogen, liquid"
+P003936,vermiculite
+P003937,"vinasse, from fermentation of sugar beet"
+P003938,"vinasse, from fermentation of sugar beet molasses"
+P003939,"vinasse, from fermentation of sugarcane"
+P003940,"vinasse, from fermentation of sweet sorghum"
+P003941,vinyl acetate
+P003942,vinyl carbonate
+P003943,vinyl chloride
+P003944,vinyl fluoride
+P003945,wafer factory
+P003946,"wafer, fabricated, for integrated circuit"
+P003947,washing machine
+P003948,"washing, drying and finishing laundry"
+P003949,waste aluminium
+P003950,waste asphalt
+P003951,waste bamboo residues
+P003952,waste bitumen
+P003953,waste bitumen sheet
+P003954,waste brick
+P003955,"waste building wood, chrome preserved"
+P003956,"waste bulk iron, excluding reinforcement"
+P003957,waste cement in concrete and mortar
+P003958,"waste cement, hydrated"
+P003959,waste cement-fibre slab
+P003960,"waste cement-fibre slab, dismantled"
+P003961,"waste collection lorry, 21 metric ton"
+P003962,waste concrete
+P003963,waste concrete gravel
+P003964,"waste concrete, not reinforced"
+P003965,waste copper
+P003966,waste electric and electronic equipment
+P003967,waste electric wiring
+P003968,waste emulsion paint
+P003969,"waste emulsion paint, on wall"
+P003970,"waste emulsion paint, on wood"
+P003971,"waste emulsion paint, separated"
+P003972,waste expanded polystyrene
+P003973,waste fibreboard
+P003974,waste foundry sand
+P003975,waste frit from cathode ray tube production
+P003976,waste glass
+P003977,waste glass pane in burnable frame
+P003978,waste glass sheet
+P003979,waste graphical paper
+P003980,waste gypsum
+P003981,waste gypsum plasterboard
+P003982,waste mineral oil
+P003983,waste mineral plaster
+P003984,waste mineral wool
+P003985,"waste mineral wool, for final disposal"
+P003986,"waste mix of pitch and coke, from graphite block forming"
+P003987,"waste mixed aggregates, from demolition"
+P003988,"waste mixed polyolefins, unprocessed"
+P003989,"waste natural gas, sour"
+P003990,"waste natural gas, sweet"
+P003991,waste newspaper
+P003992,"waste packaging glass, unsorted"
+P003993,waste packaging paper
+P003994,waste paint
+P003995,waste paint on metal
+P003996,waste paint on wall
+P003997,waste paint on wood
+P003998,waste paper sorting facility
+P003999,"waste paper, sorted"
+P004000,"waste paper, unsorted"
+P004001,waste paperboard
+P004002,"waste paperboard, sorted"
+P004003,"waste paperboard, unsorted"
+P004004,waste plaster-cardboard sandwich
+P004005,waste plastic plaster
+P004006,"waste plastic plaster, for final disposal"
+P004007,"waste plastic, WEEE, dust"
+P004008,"waste plastic, WEEE, unsorted"
+P004009,"waste plastic, consumer electronics"
+P004010,"waste plastic, consumer electronics, for recycling, unsorted"
+P004011,"waste plastic, consumer electronics, sorted"
+P004012,"waste plastic, consumer electronics, unsorted"
+P004013,"waste plastic, industrial electronics"
+P004014,"waste plastic, mixed, for recycling, unsorted"
+P004015,"waste plastic, mixture"
+P004016,"waste plastic, refrigerator, for recycling, unsorted"
+P004017,"waste plastic, small domestic appliances, for recycling, unsorted"
+P004018,"waste plastic, television, for recycling, unsorted"
+P004019,"waste polyester, industrial, from textile production"
+P004020,waste polyethylene
+P004021,waste polyethylene terephthalate
+P004022,"waste polyethylene terephthalate, bottle, for recycling, unsorted"
+P004023,"waste polyethylene terephthalate, dust"
+P004024,"waste polyethylene terephthalate, for recycling, sorted"
+P004025,"waste polyethylene terephthalate, for recycling, unsorted"
+P004026,"waste polyethylene, for recycling, sorted"
+P004027,"waste polyethylene, for recycling, unsorted"
+P004028,"waste polyethylene, high density, for recycling, sorted"
+P004029,"waste polyethylene, high density, for recycling, unsorted"
+P004030,"waste polyethylene, high density, packaging, for recycling, unsorted"
+P004031,"waste polyethylene, low density, for recycling, unsorted"
+P004032,"waste polyethylene, low density, packaging, for recycling, unsorted"
+P004033,waste polyethylene/polypropylene product
+P004034,"waste polyethylene/polypropylene, for recycling, unsorted"
+P004035,waste polypropylene
+P004036,"waste polypropylene, for recycling, unsorted"
+P004037,"waste polypropylene, packaging, for recycling, unsorted"
+P004038,waste polystyrene
+P004039,"waste polystyrene isolation, flame-retardant"
+P004040,"waste polystyrene, for recycling, unsorted"
+P004041,waste polyurethane
+P004042,waste polyurethane foam
+P004043,waste polyurethane seal
+P004044,waste polyvinylchloride
+P004045,waste polyvinylchloride product
+P004046,"waste polyvinylchloride, for recycling, unsorted"
+P004047,waste polyvinylfluoride
+P004048,waste preparation facility
+P004049,waste refinery gas
+P004050,waste reinforced concrete
+P004051,waste reinforced plasterboard
+P004052,waste reinforcement steel
+P004053,"waste rubber, unspecified"
+P004054,"waste sealing sheet, polyethylene"
+P004055,"waste sealing sheet, polyvinylchloride"
+P004056,waste sink from recycling of HDPE
+P004057,waste steel
+P004058,"waste textile, soiled"
+P004059,waste tin sheet
+P004060,"waste vapour barrier, flame-retarded"
+P004061,waste wire plastic
+P004062,"waste wood pole, chrome preserved"
+P004063,"waste wood, post-consumer"
+P004064,"waste wood, untreated"
+P004065,waste x-ray film
+P004066,waste yarn and waste textile
+P004067,waste zeolite
+P004068,"waste, electrical and electronic cables"
+P004069,"waste, from silicon wafer production"
+P004070,"waste, from silicon wafer production, inorganic"
+P004071,"waste, pneumatic tyres"
+P004072,wastewater from PET pelletising
+P004073,wastewater from PV cell production
+P004074,wastewater from ammonium paratungstate production
+P004075,wastewater from anaerobic digestion of whey
+P004076,wastewater from black chrome coating
+P004077,wastewater from cathode ray tube production
+P004078,wastewater from ceramic production
+P004079,wastewater from concrete production
+P004080,wastewater from glass production
+P004081,wastewater from grass refinery
+P004082,wastewater from ground granulated blast furnace slag production
+P004083,wastewater from hard fibreboard production
+P004084,wastewater from liquid crystal display backlight production
+P004085,wastewater from liquid crystal display production
+P004086,wastewater from liquid crystal production
+P004087,wastewater from lorry production
+P004088,wastewater from maize starch production
+P004089,wastewater from medium density board production
+P004090,wastewater from particle board production
+P004091,wastewater from pig iron production
+P004092,wastewater from plywood production
+P004093,wastewater from potato starch production
+P004094,wastewater from recycling of waste PET
+P004095,wastewater from recycling of waste PP
+P004096,wastewater from soft fibreboard production
+P004097,wastewater from textile production
+P004098,wastewater from tube collector production
+P004099,wastewater from vegetable oil refinery
+P004100,wastewater from wafer fabrication
+P004101,"wastewater treatment facility, capacity 1.1E10l/year"
+P004102,"wastewater treatment facility, capacity 1.6E8l/year"
+P004103,"wastewater treatment facility, capacity 1E9l/year"
+P004104,"wastewater treatment facility, capacity 5E9l/year"
+P004105,"wastewater, average"
+P004106,"wastewater, unpolluted"
+P004107,"water discharge from petroleum extraction, offshore"
+P004108,"water discharge from petroleum/natural gas extraction, onshore"
+P004109,"water pump operation, diesel"
+P004110,"water pump operation, electric"
+P004111,"water pump, 22kW"
+P004112,water storage
+P004113,water supply network
+P004114,"water works, capacity 1.1E10l/year"
+P004115,"water works, capacity 6.23E10l/year"
+P004116,"water, completely softened"
+P004117,"water, decarbonised"
+P004118,"water, deionised"
+P004119,"water, harvested from rainwater"
+P004120,"water, ultrapure"
+P004121,"wax, lost-wax casting"
+P004122,"weaned calves, live weight"
+P004123,"weaned heifers, live weight"
+P004124,"weaving, synthetic fibre"
+P004125,"weed control, by brush cutter, pasture"
+P004126,"welding, arc, aluminium"
+P004127,"welding, arc, steel"
+P004128,"welding, gas, steel"
+P004129,wheat bran
+P004130,wheat flour
+P004131,wheat flour mix
+P004132,wheat grain
+P004133,"wheat grain, Swiss integrated production"
+P004134,"wheat grain, feed"
+P004135,"wheat grain, feed, Swiss integrated production"
+P004136,"wheat grain, feed, organic"
+P004137,"wheat grain, organic"
+P004138,"wheat seed, Swiss integrated production, for sowing"
+P004139,"wheat seed, for sowing"
+P004140,"wheat seed, organic, for sowing"
+P004141,whey
+P004142,white asparagus
+P004143,white cabbage
+P004144,"white cabbage, organic"
+P004145,white lined chipboard carton
+P004146,white spirit
+P004147,"willow stem cutting, for planting"
+P004148,"wind power plant, 2MW, offshore, fixed parts"
+P004149,"wind power plant, 2MW, offshore, moving parts"
+P004150,"wind power plant, 800kW, fixed parts"
+P004151,"wind power plant, 800kW, moving parts"
+P004152,"wind turbine network connection, 2MW, onshore"
+P004153,"wind turbine network connection, 4.5MW, onshore"
+P004154,"wind turbine network connection, 750kW, onshore"
+P004155,"wind turbine network connection, small-scale, 6kW, onshore"
+P004156,"wind turbine, 2.3MW, onshore"
+P004157,"wind turbine, 2MW, onshore"
+P004158,"wind turbine, 4.5MW, onshore"
+P004159,"wind turbine, 750kW, onshore"
+P004160,"wind turbine, small-scale, 6kW, onshore"
+P004161,"window frame, aluminium, U=1.6 W/m2K"
+P004162,"window frame, poly vinyl chloride, U=1.6 W/m2K"
+P004163,"window frame, wood, U=1.5 W/m2K"
+P004164,"window frame, wood-metal, U=1.6 W/m2K"
+P004165,"wire drawing, copper"
+P004166,"wire drawing, steel"
+P004167,"wood ash mixture, pure"
+P004168,"wood chipping, chipper, mobile, diesel, at forest road"
+P004169,"wood chipping, forwarder with terrain chipper, in forest"
+P004170,"wood chipping, industrial residual wood, stationary electric chipper"
+P004171,"wood chips and particles, willow"
+P004172,"wood chips, dry, measured as dry mass"
+P004173,"wood chips, from post-consumer wood, measured as dry mass"
+P004174,"wood chips, wet, measured as dry mass"
+P004175,"wood cladding, softwood"
+P004176,wood pellet factory
+P004177,"wood pellet, measured as dry mass"
+P004178,"wood preservation facility, dipping/immersion tank"
+P004179,"wood preservation facility, flow coating equipment"
+P004180,"wood preservation facility, hot/cold dipping tank"
+P004181,"wood preservation facility, oscillating pressure method"
+P004182,"wood preservation facility, vacuum pressure method"
+P004183,"wood preservation, dipping/immersion method, organic solvent-based, indoor use, dry"
+P004184,"wood preservation, dipping/immersion method, organic solvent-based, indoor use, occasionally wet"
+P004185,"wood preservation, dipping/immersion method, organic solvent-based, outdoor use, no ground contact"
+P004186,"wood preservation, dipping/immersion method, water-based, indoor use, dry"
+P004187,"wood preservation, dipping/immersion method, water-based, indoor use, occasionally wet"
+P004188,"wood preservation, dipping/immersion method, water-based, outdoor use, no ground contact"
+P004189,"wood preservation, hot/cold dipping, creosote, outdoor use, ground contact"
+P004190,"wood preservation, oscillating pressure method, inorganic salt, containing Cr, outdoor use, ground contact"
+P004191,"wood preservation, oscillating pressure method, organic salt, Cr-free, outdoor use, ground contact"
+P004192,"wood preservation, pressure vessel, creosote, outdoor use, ground contact"
+P004193,"wood preservation, spray tunnel/deluging, organic solvent-based, indoor use, dry"
+P004194,"wood preservation, spray tunnel/deluging, organic solvent-based, indoor use, occasionally wet"
+P004195,"wood preservation, spray tunnel/deluging, organic solvent-based, outdoor use, no ground contact"
+P004196,"wood preservation, spray tunnel/deluging, water-based, indoor use, dry"
+P004197,"wood preservation, spray tunnel/deluging, water-based, indoor use, occasionally wet"
+P004198,"wood preservation, spray tunnel/deluging, water-based, outdoor use, no ground contact"
+P004199,"wood preservation, vacuum pressure method, inorganic salt, containing Cr, outdoor use, ground contact"
+P004200,"wood preservation, vacuum pressure method, organic salts, Cr-free, outdoor use, ground contact"
+P004201,"wood preservative, creosote"
+P004202,"wood preservative, inorganic salt, containing Cr"
+P004203,"wood preservative, organic salt, Cr-free"
+P004204,"wood preservative, organic, indoor use, dry"
+P004205,"wood preservative, organic, indoor use, occasionally wet"
+P004206,"wood preservative, organic, outdoor use, no ground contact"
+P004207,"wood preservative, water-based, indoor use, dry"
+P004208,"wood preservative, water-based, indoor use, occasionally wet"
+P004209,"wood preservative, water-based, outdoor use, no ground contact"
+P004210,wood wool
+P004211,"wood wool boards, cement bonded"
+P004212,"wooden board factory, cement bonded boards"
+P004213,"wooden board factory, organic bonded boards"
+P004214,woven bamboo mat
+P004215,"xenon, gaseous"
+P004216,"xylene, mixed"
+P004217,"yarn, cotton"
+P004218,"yarn, jute"
+P004219,"yarn, kenaf"
+P004220,"yarn, silk"
+P004221,"yogurt, from cow milk"
+P004222,ytterbium oxide
+P004223,yttrium oxide
+P004224,"zeolite, powder"
+P004225,"zeolite, slurry, without water, in 50% solution state"
+P004226,zinc
+P004227,"zinc coat, coils"
+P004228,"zinc coat, pieces"
+P004229,"zinc coat, pieces, adjustment per micro-m"
+P004230,zinc concentrate
+P004231,zinc in car shredder residue
+P004232,zinc monosulfate
+P004233,zinc oxide
+P004234,"zinc scrap, post-consumer"
+P004235,zinc slag
+P004236,zinc sulfide
+P004237,zineb
+P004238,zircon
+P004239,zirconium oxide
+P004240,"zirconium sponge, nuclear-grade"
+P004241,zirconium tetrachloride
+P004242,zucchini
+P004243,"zucchini, organic"

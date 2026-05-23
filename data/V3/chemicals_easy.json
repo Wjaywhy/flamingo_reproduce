@@ -1,0 +1,533 @@
+[
+  {
+    "component_name": "chemical, organic",
+    "reference_product": "chemical, organic",
+    "geo": "GLO",
+    "activity_name": "market for chemical, organic",
+    "acceptable_activity_names": [
+      "market for chemical, organic"
+    ],
+    "preferred_activity_names": [
+      "market for chemical, organic"
+    ],
+    "activity_relevance": {
+      "market for chemical, organic": 3
+    }
+  },
+  {
+    "component_name": "Cast iron",
+    "reference_product": "cast iron",
+    "geo": "GLO",
+    "activity_name": "market for cast iron",
+    "acceptable_activity_names": [
+      "market for cast iron",
+      "cast iron production"
+    ],
+    "preferred_activity_names": [
+      "market for cast iron",
+      "cast iron production"
+    ],
+    "activity_relevance": {
+      "market for cast iron": 3,
+      "cast iron production": 3
+    }
+  },
+  {
+    "component_name": "Carbon black",
+    "reference_product": "carbon black",
+    "geo": "GLO ",
+    "activity_name": "market for carbon black",
+    "acceptable_activity_names": [
+      "market for carbon black",
+      "carbon black production"
+    ],
+    "preferred_activity_names": [
+      "market for carbon black",
+      "carbon black production"
+    ],
+    "activity_relevance": {
+      "market for carbon black": 3,
+      "carbon black production": 3
+    }
+  },
+  {
+    "component_name": "Calcium Nitrate",
+    "reference_product": "calcium nitrate",
+    "geo": "GLO",
+    "activity_name": "market for calcium nitrate",
+    "acceptable_activity_names": [
+      "market for calcium nitrate",
+      "calcium nitrate production"
+    ],
+    "preferred_activity_names": [
+      "market for calcium nitrate",
+      "calcium nitrate production"
+    ],
+    "activity_relevance": {
+      "market for calcium nitrate": 3,
+      "calcium nitrate production": 3
+    }
+  },
+
+  {
+    "component_name": "Nitrogen, liquid",
+    "reference_product": "nitrogen, liquid",
+    "geo": "RoW ",
+    "activity_name": "market for nitrogen, liquid",
+    "acceptable_activity_names": [
+      "market for nitrogen, liquid",
+      "industrial gases production, cryogenic air separation"
+    ],
+    "preferred_activity_names": [
+      "market for nitrogen, liquid"
+    ],
+    "activity_relevance": {
+      "market for nitrogen, liquid": 3,
+      "industrial gases production, cryogenic air separation": 2
+    }
+  },
+  
+  {
+    "component_name": "polypropylene",
+    "reference_product": "polypropylene, granulate",
+    "geo": "GLO",
+    "activity_name": "market for polypropylene, granulate",
+    "acceptable_activity_names": [
+      "market for polypropylene, granulate",
+      "polypropylene production, granulate"
+    ],
+    "preferred_activity_names": [
+      "market for polypropylene, granulate",
+      "polypropylene production, granulate"
+    ],
+    "activity_relevance": {
+      "market for polypropylene, granulate": 3,
+      "polypropylene production, granulate": 3
+    }
+  },
+  {
+    "component_name": "Aluminium oxide, metallurgical",
+    "reference_product": "aluminium oxide, metallurgical",
+    "geo": "IAI Area, EU27 & EFTA",
+    "activity_name": "aluminium oxide production",
+    "acceptable_activity_names": [
+      "aluminium oxide production",
+      "aluminium oxide, metallurgical, import from Northern America",
+      "market for aluminium oxide, metallurgical",
+      "aluminium oxide, metallurgical, import from Rest of Europe",
+      "aluminium oxide, metallurgical, import from South America"
+    ],
+    "preferred_activity_names": [
+      "aluminium oxide production",
+      "market for aluminium oxide, metallurgical"
+    ],
+    "activity_relevance": {
+      "aluminium oxide production": 3,
+      "market for aluminium oxide, metallurgical": 3,
+      "aluminium oxide, metallurgical, import from Rest of Europe": 1,
+      "aluminium oxide, metallurgical, import from South America": 1,
+      "aluminium oxide, metallurgical, import from Northern America": 1
+    }
+  },
+  {
+    "component_name": "polyethylene, high density, granulate",
+    "reference_product": "polyethylene, high density, granulate",
+    "geo": "GLO",
+    "activity_name": "market for polyethylene, high density, granulate",
+    "acceptable_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "preferred_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "activity_relevance": {
+      "market for polyethylene, high density, granulate": 3,
+      "polyethylene production, high density, granulate": 3
+    }
+  },
+  {
+    "component_name": "acrylonitrile-butadiene-styrene",
+    "reference_product": "acrylonitrile-butadiene-styrene copolymer",
+    "geo": "GLO ",
+    "activity_name": "market for acrylonitrile-butadiene-styrene copolymer",
+    "acceptable_activity_names": [
+      "market for acrylonitrile-butadiene-styrene copolymer"
+    ],
+    "preferred_activity_names": [
+      "market for acrylonitrile-butadiene-styrene copolymer"
+    ],
+    "activity_relevance": {
+      "market for acrylonitrile-butadiene-styrene copolymer": 3
+    }
+  },
+  {
+    "component_name": "Rubber",
+    "reference_product": "Synthetic rubber",
+    "geo": "RoW",
+    "activity_name": "synthetic rubber production",
+    "acceptable_activity_names": [
+      "synthetic rubber production",
+      "marrket for synthetic rubber"
+    ],
+    "preferred_activity_names": [
+      "synthetic rubber production",
+      "marrket for synthetic rubber"
+    ],
+    "activity_relevance": {
+      "synthetic rubber production": 3,
+      "marrket for synthetic rubber": 3
+    }
+  },
+  
+  {
+    "component_name": "acetonitrile",
+    "reference_product": "acetonitrile",
+    "geo": "GLO",
+    "activity_name": "market for acetonitrile",
+    "acceptable_activity_names": [
+      "market for acetonitrile",
+      "acrylonitrile production, Sohio process"
+    ],
+    "preferred_activity_names": [
+      "market for acetonitrile",
+      "acrylonitrile production, Sohio process"
+    ],
+    "activity_relevance": {
+      "market for acetonitrile": 3,
+      "acrylonitrile production, Sohio process": 3
+    }
+  },
+  {
+    "component_name": "sulfuric acid",
+    "reference_product": "sulfuric acid",
+    "geo": "GLO",
+    "activity_name": "market for sulfuric acid",
+    "acceptable_activity_names": [
+      "market for sulfuric acid",
+      "sulfuric acid production"
+    ],
+    "preferred_activity_names": [
+      "market for sulfuric acid",
+      "sulfuric acid production"
+    ],
+    "activity_relevance": {
+      "market for sulfuric acid": 3,
+      "sulfuric acid production": 3
+    }
+  },
+  {
+    "component_name": "methanol",
+    "reference_product": "methanol",
+    "geo": "GLO",
+    "activity_name": "market for methanol",
+    "acceptable_activity_names": [
+      "market for methanol",
+      "methanol production, from coal gasification",
+      "methanol production, from natural gas reforming"
+    ],
+    "preferred_activity_names": [
+      "market for methanol",
+      "methanol production, from coal gasification",
+      "methanol production, from natural gas reforming"
+    ],
+    "activity_relevance": {
+      "market for methanol": 3,
+      "methanol production, from coal gasification": 3,
+      "methanol production, from natural gas reforming": 3
+    }
+  },
+  {
+    "component_name": "monoethanolamine",
+    "reference_product": "monoethanolamine",
+    "geo": "GLO",
+    "activity_name": "market for monoethanolamine",
+    "acceptable_activity_names": [
+      "market for monoethanolamine",
+      "ethanolamine production"
+    ],
+    "preferred_activity_names": [
+      "market for monoethanolamine",
+      "ethanolamine production"
+    ],
+    "activity_relevance": {
+      "market for monoethanolamine": 3,
+      "ethanolamine production": 3
+    }
+  },
+  {
+    "component_name": "steam, in chemical industry",
+    "reference_product": "steam, in chemical industry",
+    "geo": "GLO",
+    "activity_name": "market for steam, in chemical industry",
+    "acceptable_activity_names": [
+      "market for steam, in chemical industry",
+      "steam production, in chemical industry"
+    ],
+    "preferred_activity_names": [
+      "market for steam, in chemical industry",
+      "steam production, in chemical industry"
+    ],
+    "activity_relevance": {
+      "market for steam, in chemical industry": 3,
+      "steam production, in chemical industry": 3
+    }
+  },
+  {
+    "component_name": "Ammonium Sulfate",
+    "reference_product": "Ammonium sulfate",
+    "geo": "GLO",
+    "activity_name": "market for ammonium sulfate",
+    "acceptable_activity_names": [
+      "market for ammonium sulfate",
+      "ammonium sulfate production"
+    ],
+    "preferred_activity_names": [
+      "market for ammonium sulfate",
+      "ammonium sulfate production"
+    ],
+    "activity_relevance": {
+      "market for ammonium sulfate": 3,
+      "ammonium sulfate production": 3
+    }
+  },
+  {
+    "component_name": "Monoammonium",
+    "reference_product": "Monoammonium phosphate",
+    "geo": "GLO",
+    "activity_name": "market for monoammonium phosphate",
+    "acceptable_activity_names": [
+      "market for monoammonium phosphate",
+      "monoammonium phosphate production"
+    ],
+    "preferred_activity_names": [
+      "market for monoammonium phosphate",
+      "monoammonium phosphate production"
+    ],
+    "activity_relevance": {
+      "market for monoammonium phosphate": 3,
+      "monoammonium phosphate production": 3
+    }
+  },
+  {
+    "component_name": "Urea",
+    "reference_product": "urea",
+    "geo": "GLO",
+    "activity_name": "market for urea",
+    "acceptable_activity_names": [
+      "market for urea",
+      "urea production"
+    ],
+    "preferred_activity_names": [
+      "market for urea",
+      "urea production"
+    ],
+    "activity_relevance": {
+      "market for urea": 3,
+      "urea production": 3
+    }
+  },
+  {
+    "component_name": "citric acid",
+    "reference_product": "citric acid",
+    "geo": "GLO",
+    "activity_name": "market for citric acid",
+    "acceptable_activity_names": [
+      "market for citric acid",
+      "citric acid production"
+    ],
+    "preferred_activity_names": [
+      "market for citric acid",
+      "citric acid production"
+    ],
+    "activity_relevance": {
+      "market for citric acid": 3,
+      "citric acid production": 3
+    }
+  },
+  {
+    "component_name": "Sodium nitrate",
+    "reference_product": "sodium nitrate",
+    "geo": "GLO",
+    "activity_name": "market for sodium nitrate",
+    "acceptable_activity_names": [
+      "market for sodium nitrate",
+      "sodium nitrate production"
+    ],
+    "preferred_activity_names": [
+      "market for sodium nitrate",
+      "sodium nitrate production"
+    ],
+    "activity_relevance": {
+      "market for sodium nitrate": 3,
+      "sodium nitrate production": 3
+    }
+  },
+  {
+    "component_name": "Titanium",
+    "reference_product": "titanium",
+    "geo": "GLO",
+    "activity_name": "titanium production",
+    "acceptable_activity_names": [
+      "titanium production",
+      "market for titanium"
+    ],
+    "preferred_activity_names": [
+      "titanium production",
+      "market for titanium"
+    ],
+    "activity_relevance": {
+      "titanium production": 3,
+      "market for titanium": 3
+    }
+  },
+  
+  {
+    "component_name": "Diesel (for assembly)",
+    "reference_product": "diesel",
+    "geo": "RoW",
+    "activity_name": "market for diesel",
+    "acceptable_activity_names": [
+      "market for diesel",
+      "market group for diesel"
+    ],
+    "preferred_activity_names": [
+      "market for diesel",
+      "market group for diesel"
+    ],
+    "activity_relevance": {
+      "market for diesel": 3,
+      "market group for diesel": 3
+    }
+  },
+  {
+    "component_name": "Kerosene",
+    "reference_product": "kerosene",
+    "geo": "RoW",
+    "activity_name": "market for kerosene",
+    "acceptable_activity_names": [
+      "market for kerosene"
+    ],
+    "preferred_activity_names": [
+      "market for kerosene"
+    ],
+    "activity_relevance": {
+      "market for kerosene": 3
+    }
+  },
+  {
+    "component_name": "Lactic acid",
+    "reference_product": "lactic acid",
+    "geo": "RER",
+    "activity_name": "market for lactic acid",
+    "acceptable_activity_names": [
+      "market for lactic acid",
+      "lactic acid production"
+    ],
+    "preferred_activity_names": [
+      "market for lactic acid",
+      "lactic acid production"
+    ],
+    "activity_relevance": {
+      "market for lactic acid": 3,
+      "lactic acid production": 3
+    }
+  },
+  {
+    "component_name": "Carbon dioxide, liquid",
+    "reference_product": "carbon dioxide, liquid",
+    "geo": "RER",
+    "activity_name": "carbon dioxide production, liquid",
+    "acceptable_activity_names": [
+      "carbon dioxide production, liquid",
+      "market for carbon dioxide, liquid"
+    ],
+    "preferred_activity_names": [
+      "carbon dioxide production, liquid",
+      "market for carbon dioxide, liquid"
+    ],
+    "activity_relevance": {
+      "carbon dioxide production, liquid": 3,
+      "market for carbon dioxide, liquid": 3
+    }
+  },
+  {
+    "component_name": "Hydrogen, gaseous, medium pressure, merchant",
+    "reference_product": "hydrogen, gaseous, medium pressure, merchant",
+    "geo": "RoW",
+    "activity_name": "market for hydrogen, gaseous, medium pressure, merchant",
+    "acceptable_activity_names": [
+      "market for hydrogen, gaseous, medium pressure, merchant"
+    ],
+    "preferred_activity_names": [
+      "market for hydrogen, gaseous, medium pressure, merchant"
+    ],
+    "activity_relevance": {
+      "market for hydrogen, gaseous, medium pressure, merchant": 3
+    }
+  },
+  {
+    "component_name": "Natural gas, liquefied",
+    "reference_product": "natural gas, liquefied",
+    "geo": "AU",
+    "activity_name": "natural gas production, liquefied",
+    "acceptable_activity_names": [
+      "natural gas production, liquefied",
+      "market for natural gas, liquefied"
+    ],
+    "preferred_activity_names": [
+      "natural gas production, liquefied",
+      "market for natural gas, liquefied"
+    ],
+    "activity_relevance": {
+      "natural gas production, liquefied": 3,
+      "market for natural gas, liquefied": 3
+    }
+  },
+  {
+    "component_name": "Nitrogen, liquid",
+    "reference_product": "nitrogen, liquid",
+    "geo": "RoW",
+    "activity_name": "market for nitrogen, liquid",
+    "acceptable_activity_names": [
+      "market for nitrogen, liquid"
+    ],
+    "preferred_activity_names": [
+      "market for nitrogen, liquid"
+    ],
+    "activity_relevance": {
+      "market for nitrogen, liquid": 3
+    }
+  },
+  {
+    "component_name": "Sodium hydroxide, without water, in 50% solution state",
+    "reference_product": "sodium hydroxide, without water, in 50% solution state",
+    "geo": "RoW",
+    "activity_name": "market for sodium hydroxide, without water, in 50% solution state",
+    "acceptable_activity_names": [
+      "market for sodium hydroxide, without water, in 50% solution state"
+    ],
+    "preferred_activity_names": [
+      "market for sodium hydroxide, without water, in 50% solution state"
+    ],
+    "activity_relevance": {
+      "market for sodium hydroxide, without water, in 50% solution state": 3
+    }
+  },
+  {
+    "component_name": "Hydrochloric acid, as 30% solution",
+    "reference_product": "hydrochloric acid, without water, in 30% solution state",
+    "geo": "RoW",
+    "activity_name": "market for hydrochloric acid, without water, in 30% solution state",
+    "acceptable_activity_names": [
+      "market for hydrochloric acid, without water, in 30% solution state"
+    ],
+    "preferred_activity_names": [
+      "market for hydrochloric acid, without water, in 30% solution state"
+    ],
+    "activity_relevance": {
+      "market for hydrochloric acid, without water, in 30% solution state": 3
+    }
+  }
+]

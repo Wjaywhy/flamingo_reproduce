@@ -1,0 +1,137 @@
+[
+  {
+    "component_name": "Plastics",
+    "reference_product": "Polyethylene, high density, granulate",
+    "geo": "GLO",
+    "activity_name": "market for polyethylene, high density, granulate",
+    "acceptable_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "preferred_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "activity_relevance": {
+      "market for polyethylene, high density, granulate": 3,
+      "polyethylene production, high density, granulate": 3
+    }
+  },
+  {
+    "component_name": "3D printed plastics",
+    "reference_product": "Polyethylene, high density, granulate",
+    "geo": "GLO",
+    "activity_name": "market for polyethylene, high density, granulate",
+    "acceptable_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "preferred_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "activity_relevance": {
+      "market for polyethylene, high density, granulate": 3,
+      "polyethylene production, high density, granulate": 3
+    }
+  },
+  {
+    "component_name": "HDPE",
+    "reference_product": "Polyethylene, high density, granulate",
+    "geo": "GLO",
+    "activity_name": "market for polyethylene, high density, granulate",
+    "acceptable_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "preferred_activity_names": [
+      "market for polyethylene, high density, granulate",
+      "polyethylene production, high density, granulate"
+    ],
+    "activity_relevance": {
+      "market for polyethylene, high density, granulate": 3,
+      "polyethylene production, high density, granulate": 3
+    }
+  },
+  {
+    "component_name": "PVC",
+    "reference_product": "polyvinyl chloride, suspension polymerised",
+    "geo": "GLO",
+    "activity_name": "market for polyvinyl chloride, suspension polymerised",
+    "acceptable_activity_names": [
+      "market for polyvinyl chloride, suspension polymerised"
+    ],
+    "preferred_activity_names": [
+      "market for polyvinyl chloride, suspension polymerised"
+    ],
+    "activity_relevance": {
+      "market for polyvinyl chloride, suspension polymerised": 3
+    }
+  },
+  {
+    "component_name": "Caustic soda",
+    "reference_product": "sodium hydroxide, without water, in 50% solution state",
+    "geo": "GLO",
+    "activity_name": "market for sodium hydroxide, without water, in 50% solution state",
+    "acceptable_activity_names": [
+      "market for sodium hydroxide, without water, in 50% solution state"
+    ],
+    "preferred_activity_names": [
+      "market for sodium hydroxide, without water, in 50% solution state"
+    ],
+    "activity_relevance": {
+      "market for sodium hydroxide, without water, in 50% solution state": 3
+    }
+  },
+  {
+    "component_name": "Antifoam",
+    "reference_product": "ethylene glycol",
+    "geo": "GLO",
+    "activity_name": "market for ethylene glycol",
+    "acceptable_activity_names": [
+      "market for ethylene glycol"
+    ],
+    "preferred_activity_names": [
+      "market for ethylene glycol"
+    ],
+    "activity_relevance": {
+      "market for ethylene glycol": 3
+    }
+  },
+  {
+    "component_name": "Fluorobenzene",
+    "reference_product": "monochlorobenzene",
+    "geo": "RoW",
+    "activity_name": "market for monochlorobenzene",
+    "acceptable_activity_names": [
+      "market for monochlorobenzene",
+      "chlorobenzenes production, benzene chlorination"
+    ],
+    "preferred_activity_names": [
+      "market for monochlorobenzene",
+      "chlorobenzenes production, benzene chlorination"
+    ],
+    "activity_relevance": {
+      "market for monochlorobenzene": 3,
+      "chlorobenzenes production, benzene chlorination": 3
+    }
+  },
+  {
+    "component_name": "methyl ethyl ketone",
+    "reference_product": "monochlorobenzene",
+    "geo": "RoW",
+    "activity_name": "market for monochlorobenzene",
+    "acceptable_activity_names": [
+      "market for monochlorobenzene",
+      "chlorobenzenes production, benzene chlorination"
+    ],
+    "preferred_activity_names": [
+      "market for monochlorobenzene",
+      "chlorobenzenes production, benzene chlorination"
+    ],
+    "activity_relevance": {
+      "market for monochlorobenzene": 3,
+      "chlorobenzenes production, benzene chlorination": 3
+    }
+  }
+]

@@ -1,0 +1,268 @@
+[
+  
+  {
+    "component_name": "E-Motor",
+    "reference_product": "electric motor, electric passenger car",
+    "geo": "GLO",
+    "activity_name": "electric motor production, vehicle (electric powertrain)",
+    "acceptable_activity_names": [
+      "electric motor production, vehicle (electric powertrain)",
+      "market for electric motor, electric passenger car",
+      "electric motor production, vehicle (electric powertrain)",
+      "market for electric motor, electric passenger car"
+    ],
+    "preferred_activity_names": [
+      "electric motor production, vehicle (electric powertrain)",
+      "electric motor production, vehicle (electric powertrain)"
+    ],
+    "activity_relevance": {
+      "electric motor production, vehicle (electric powertrain)": 3,
+      "market for electric motor, electric passenger car": 2
+    }
+  },
+  {
+    "component_name": "Capacitor",
+    "reference_product": "capacitor, electrolyte type, < 2cm height",
+    "geo": "GLO",
+    "activity_name": "market for capacitor, electrolyte type, < 2cm height",
+    "acceptable_activity_names": [
+      "market for capacitor, electrolyte type, < 2cm height"
+    ],
+    "preferred_activity_names": [
+      "market for capacitor, electrolyte type, < 2cm height"
+    ],
+    "activity_relevance": {
+      "market for capacitor, electrolyte type, < 2cm height": 3
+    }
+  },
+  {
+    "component_name": "Cable harness",
+    "reference_product": "Cable, unspecified",
+    "geo": "GLO",
+    "activity_name": "cable production, unspecified",
+    "acceptable_activity_names": [
+      "cable production, unspecified",
+      "market for cable, unspecified"
+    ],
+    "preferred_activity_names": [
+      "cable production, unspecified",
+      "market for cable, unspecified"
+    ],
+    "activity_relevance": {
+      "cable production, unspecified": 3,
+      "market for cable, unspecified": 3
+    }
+  },
+  {
+    "component_name": "UV lamp",
+    "reference_product": "ultraviolet lamp",
+    "geo": "GLO",
+    "activity_name": "market for ultraviolet lamp",
+    "acceptable_activity_names": [
+      "market for ultraviolet lamp"
+    ],
+    "preferred_activity_names": [
+      "market for ultraviolet lamp"
+    ],
+    "activity_relevance": {
+      "market for ultraviolet lamp": 3
+    }
+  },
+  {
+    "component_name": "IC",
+    "reference_product": "integrated circuit, logic type",
+    "geo": "GLO",
+    "activity_name": "market for integrated circuit, logic type",
+    "acceptable_activity_names": [
+      "integrated circuit production, logic type",
+      "market for integrated circuit, logic type"
+    ],
+    "preferred_activity_names": [
+      "market for integrated circuit, logic type",
+      "integrated circuit production, logic type"
+    ],
+    "activity_relevance": {
+      "market for integrated circuit, logic type": 3,
+      "integrated circuit production, logic type": 3
+    }
+  },
+
+  {
+    "component_name": "LED",
+    "reference_product": "light emitting diode",
+    "geo": "GLO",
+    "activity_name": "market for light emitting diode",
+    "acceptable_activity_names": [
+      "market for light emitting diode",
+      "light emitting diode production"
+    ],
+    "preferred_activity_names": [
+      "market for light emitting diode",
+      "light emitting diode production"
+    ],
+    "activity_relevance": {
+      "market for light emitting diode": 3,
+      "light emitting diode production": 3
+    }
+  },
+  {
+    "component_name": "Diode SMD",
+    "reference_product": "diode, glass-, for surface-mounting",
+    "geo": "GLO",
+    "activity_name": "market for diode, glass-, for surface-mounting",
+    "acceptable_activity_names": [
+      "diode production, glass-, for surface-mounting",
+      "market for diode, glass-, for surface-mounting"
+    ],
+    "preferred_activity_names": [
+      "diode production, glass-, for surface-mounting",
+      "market for diode, glass-, for surface-mounting"
+    ],
+    "activity_relevance": {
+      "diode production, glass-, for surface-mounting": 3,
+      "market for diode, glass-, for surface-mounting": 3
+    }
+  },
+  {
+    "component_name": "Microswitch",
+    "reference_product": "switch, toggle type",
+    "geo": "GLO",
+    "activity_name": "market for switch, toggle type",
+    "acceptable_activity_names": [
+      "switch production, toggle type",
+      "market for switch, toggle type"
+    ],
+    "preferred_activity_names": [
+      "switch production, toggle type",
+      "market for switch, toggle type"
+    ],
+    "activity_relevance": {
+      "switch production, toggle type": 3,
+      "market for switch, toggle type": 3
+    }
+  },
+  {
+    "component_name": "USB connector",
+    "reference_product": "electric connector, peripheral type buss",
+    "geo": "GLO",
+    "activity_name": "market for electric connector, peripheral type buss",
+    "acceptable_activity_names": [
+      "electric connector production, peripheral type buss",
+      "market for electric connector, peripheral type buss"
+    ],
+    "preferred_activity_names": [
+      "electric connector production, peripheral type buss",
+      "market for electric connector, peripheral type buss"
+    ],
+    "activity_relevance": {
+      "electric connector production, peripheral type buss": 3,
+      "market for electric connector, peripheral type buss": 3
+    } 
+  },
+  {
+    "component_name": "Logic Circuit Containing Diodes",
+    "reference_product": "integrated circuit, logic type",
+    "geo": "GLO",
+    "activity_name": "market for integrated circuit, logic type",
+    "acceptable_activity_names": [
+      "integrated circuit production, logic type",
+      "market for integrated circuit, logic type"
+    ],
+    "preferred_activity_names": [
+      "integrated circuit production, logic type",
+      "market for integrated circuit, logic type"
+    ],
+    "activity_relevance": {
+      "integrated circuit production, logic type": 3,
+      "market for integrated circuit, logic type": 3
+    }
+  },
+  
+  {
+    "component_name": "Center Position sensor ",
+    "reference_product": "diode, glass-, for surface-mounting",
+    "geo": "GLO",
+    "activity_name": "market for diode, glass-, for surface-mounting",
+    "acceptable_activity_names": [
+      "diode production, glass-, for surface-mounting",
+      "market for diode, glass-, for surface-mounting"
+    ],
+    "preferred_activity_names": [
+      "diode production, glass-, for surface-mounting",
+      "market for diode, glass-, for surface-mounting"
+    ],
+    "activity_relevance": {
+      "diode production, glass-, for surface-mounting": 3,
+      "market for diode, glass-, for surface-mounting": 3
+    }
+  },
+  {
+    "component_name": "Regulator",
+    "reference_product": "transformer, low voltage use",
+    "geo": "GLO",
+    "activity_name": "market for transformer, low voltage use",
+    "acceptable_activity_names": [
+      "transformer production, low voltage use",
+      "market for transformer, low voltage use"
+    ],
+    "preferred_activity_names": [
+      "transformer production, low voltage use",
+      "market for transformer, low voltage use"
+    ],
+    "activity_relevance": {
+      "transformer production, low voltage use": 3,
+      "market for transformer, low voltage use": 3
+    }
+  },
+  {
+    "component_name": "SMT assembly, Pb-free",
+    "reference_product": "mounting, surface mount technology, Pb-free solder",
+    "geo": "GLO",
+    "activity_name": "market for mounting, surface mount technology, Pb-free solder",
+    "acceptable_activity_names": [
+      "market for mounting, surface mount technology, Pb-free solder"
+    ],
+    "preferred_activity_names": [
+      "market for mounting, surface mount technology, Pb-free solder"
+    ],
+    "activity_relevance": {
+      "market for mounting, surface mount technology, Pb-free solder": 3
+    }
+  },
+  {
+    "component_name": "Mobile LCD",
+    "reference_product": "liquid crystal display, unmounted, mobile device",
+    "geo": "GLO",
+    "activity_name": "market for liquid crystal display, unmounted, mobile device",
+    "acceptable_activity_names": [
+      "market for liquid crystal display, unmounted, mobile device",
+      "liquid crystal display production, unmounted, mobile device"
+    ],
+    "preferred_activity_names": [
+      "market for liquid crystal display, unmounted, mobile device",
+      "liquid crystal display production, unmounted, mobile device"
+    ],
+    "activity_relevance": {
+      "market for liquid crystal display, unmounted, mobile device": 3,
+      "liquid crystal display production, unmounted, mobile device": 3
+    }
+  },
+  {
+    "component_name": "Loudspeaker",
+    "reference_product": "electronic component, passive, mobile, earpiece and speaker",
+    "geo": "GLO",
+    "activity_name": "market for electronic component, passive, mobile, earpiece and speaker",
+    "acceptable_activity_names": [
+      "market for electronic component, passive, mobile, earpiece and speaker",
+      "electronic component production, passive, mobile, earpiece and speaker"
+    ],
+    "preferred_activity_names": [
+      "market for electronic component, passive, mobile, earpiece and speaker",
+      "electronic component production, passive, mobile, earpiece and speaker"
+    ],
+    "activity_relevance": {
+      "market for electronic component, passive, mobile, earpiece and speaker": 3,
+      "electronic component production, passive, mobile, earpiece and speaker": 3
+    }
+  }
+]

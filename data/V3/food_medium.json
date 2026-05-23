@@ -1,0 +1,198 @@
+[
+  {
+    "component_name": "strong coffee",
+    "activity_name": "market for coffee, green bean",
+    "reference_product": "coffee, green bean",
+    "acceptable_activity_names": [
+      "market for coffee, green bean"
+    ],
+    "preferred_activity_names": [
+      "market for coffee, green bean"
+    ],
+    "activity_relevance": {
+      "market for coffee, green bean": 3
+    }
+  },
+  {
+    "component_name": "dry whole grain breadcrumb",
+    "activity_name": "market for breadcrumbs",
+    "reference_product": "breadcrumbs",
+    "acceptable_activity_names": [
+      "market for breadcrumbs"
+    ],
+    "preferred_activity_names": [
+      "market for breadcrumbs"
+    ],
+    "activity_relevance": {
+      "market for breadcrumbs": 3
+    }
+  },
+  {
+    "component_name": "green chili powder",
+    "activity_name": "market for chilli",
+    "reference_product": "chilli",
+    "acceptable_activity_names": [
+      "market for chilli"
+    ],
+    "preferred_activity_names": [
+      "market for chilli"
+    ],
+    "activity_relevance": {
+      "market for chilli": 3
+    }
+  },
+  {
+    "component_name": "whole wheat flmy",
+    "activity_name": "market for wheat flour",
+    "reference_product": "wheat flour",
+    "acceptable_activity_names": [
+      "market for wheat flour"
+    ],
+    "preferred_activity_names": [
+      "market for wheat flour"
+    ],
+    "activity_relevance": {
+      "market for wheat flour": 3
+    }
+  },
+  {
+    "component_name": "golden caster sugar",
+    "activity_name": "market for sugar, from sugarcane",
+    "reference_product": "sugar, from sugarcane",
+    "acceptable_activity_names": [
+      "market for sugar, from sugarcane"
+    ],
+    "preferred_activity_names": [
+      "market for sugar, from sugarcane"
+    ],
+    "activity_relevance": {
+      "market for sugar, from sugarcane": 3
+    }
+  },
+  {
+    "component_name": "black tea leaf",
+    "activity_name": "market for tea, dried",
+    "reference_product": "tea, dried",
+    "acceptable_activity_names": [
+      "market for tea, dried"
+    ],
+    "preferred_activity_names": [
+      "market for tea, dried"
+    ],
+    "activity_relevance": {
+      "market for tea, dried": 3
+    }
+  },
+  {
+    "component_name": "haricot bean",
+    "activity_name": "market for navy bean",
+    "reference_product": "navy bean",
+    "acceptable_activity_names": [
+      "market for navy bean"
+    ],
+    "preferred_activity_names": [
+      "market for navy bean"
+    ],
+    "activity_relevance": {
+      "market for navy bean": 3
+    }
+  },
+  {
+    "component_name": "heads of cabbage",
+    "activity_name": "market for cabbage white",
+    "reference_product": "cabbage white",
+    "acceptable_activity_names": [
+      "market for cabbage white"
+    ],
+    "preferred_activity_names": [
+      "market for cabbage white"
+    ],
+    "activity_relevance": {
+      "market for cabbage white": 3
+    }
+  },
+  {
+    "component_name": "steel cut oat",
+    "activity_name": "market for oat grain",
+    "reference_product": "oat grain",
+    "acceptable_activity_names": [
+      "market for oat grain"
+    ],
+    "preferred_activity_names": [
+      "market for oat grain"
+    ],
+    "activity_relevance": {
+      "market for oat grain": 3
+    }
+  },
+  {
+    "component_name": "strong hot tea",
+    "activity_name": "market for tea, dried",
+    "reference_product": "tea, dried",
+    "acceptable_activity_names": [
+      "market for tea, dried"
+    ],
+    "preferred_activity_names": [
+      "market for tea, dried"
+    ],
+    "activity_relevance": {
+      "market for tea, dried": 3
+    }
+  },
+  {
+    "component_name": "chicken breast tender",
+    "activity_name": "market for chicken for slaughtering, live weight",
+    "reference_product": "chicken for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for chicken for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for chicken for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for chicken for slaughtering, live weight": 3
+    }
+  },
+  {
+    "component_name": "long grain white rice",
+    "activity_name": "market for rice, non-basmati",
+    "reference_product": "rice, non-basmati",
+    "acceptable_activity_names": [
+      "market for rice, non-basmati"
+    ],
+    "preferred_activity_names": [
+      "market for rice, non-basmati"
+    ],
+    "activity_relevance": {
+      "market for rice, non-basmati": 3
+    }
+  },
+  {
+    "component_name": "whole chicken breast",
+    "activity_name": "market for chicken for slaughtering, live weight",
+    "reference_product": "chicken for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for chicken for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for chicken for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for chicken for slaughtering, live weight": 3
+    }
+  },
+  {
+    "component_name": "sugar crystal",
+    "activity_name": "market for sugar, from sugarcane",
+    "reference_product": "sugar, from sugarcane",
+    "acceptable_activity_names": [
+      "market for sugar, from sugarcane"
+    ],
+    "preferred_activity_names": [
+      "market for sugar, from sugarcane"
+    ],
+    "activity_relevance": {
+      "market for sugar, from sugarcane": 3
+    }
+  }
+]

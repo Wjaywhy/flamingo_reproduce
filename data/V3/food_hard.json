@@ -1,0 +1,132 @@
+[
+  {
+    "component_name": "lamb neck chop",
+    "activity_name": "market for sheep for slaughtering, live weight",
+    "reference_product": "sheep for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for sheep for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for sheep for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for sheep for slaughtering, live weight": 3
+    }
+  },
+
+  {
+    "component_name": "veal chop",
+    "activity_name": "market for red meat, live weight",
+    "reference_product": "red meat, live weight",
+    "acceptable_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "activity_relevance": {
+      "market for red meat, live weight": 3
+    }
+  },
+  {
+    "component_name": "center cut pork chop",
+    "activity_name": "market for red meat, live weight",
+    "reference_product": "red meat, live weight",
+    "acceptable_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "activity_relevance": {
+      "market for red meat, live weight": 3
+    }
+  },
+  {
+    "component_name": "boar",
+    "activity_name": "market for swine for slaughtering, live weight",
+    "reference_product": "swine for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for swine for slaughtering, live weight": 3
+    }
+  },
+  {
+    "component_name": "pork shoulder steak",
+    "activity_name": "market for swine for slaughtering, live weight",
+    "reference_product": "swine for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for swine for slaughtering, live weight": 3
+    }
+  },
+
+  
+  {
+    "component_name": "sirloin beef",
+    "activity_name": "market for red meat, live weight",
+    "reference_product": "red meat, live weight",
+    "acceptable_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for red meat, live weight"
+    ],
+    "activity_relevance": {
+      "market for red meat, live weight": 3
+    }
+  },
+  {
+    "component_name": "pork skin",
+    "activity_name": "market for swine for slaughtering, live weight",
+    "reference_product": "swine for slaughtering, live weight",
+    "acceptable_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "preferred_activity_names": [
+      "market for swine for slaughtering, live weight"
+    ],
+    "activity_relevance": {
+      "market for swine for slaughtering, live weight": 3
+    }
+  },
+  {
+    "component_name": "cantaloupe",
+    "activity_name": "market for melon",
+    "reference_product": "melon",
+    "acceptable_activity_names": [
+      "market for melon"
+    ],
+    "preferred_activity_names": [
+      "market for melon"
+    ],
+    "activity_relevance": {
+      "market for melon": 3
+    }
+  },
+  {
+    "component_name": "Glycerol",
+    "reference_product": "glycerine",
+    "geo": "RER",
+    "activity_name": "market for glycerine",
+    "acceptable_activity_names": [
+      "market for glycerine"
+    ],
+    "preferred_activity_names": [
+      "market for glycerine"
+    ],
+    "activity_relevance": {
+      "market for glycerine": 3
+    }
+  }
+]

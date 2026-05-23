@@ -1,0 +1,381 @@
+[
+  {
+    "component_name": "electricity, medium voltage",
+    "reference_product": "electricity, medium voltage",
+    "geo": "PT",
+    "activity_name": "market for electricity, medium voltage",
+    "acceptable_activity_names": [
+      "market for electricity, medium voltage"
+    ],
+    "preferred_activity_names": [
+      "market for electricity, medium voltage"
+    ],
+    "activity_relevance": {
+      "market for electricity, medium voltage": 3
+    }
+  },
+  {
+    "component_name": "Light-emitting diode",
+    "reference_product": "light emitting diode",
+    "geo": "GLO",
+    "activity_name": "market for light emitting diode",
+    "acceptable_activity_names": [
+      "market for light emitting diode",
+      "light emitting diode production"
+    ],
+    "preferred_activity_names": [
+      "market for light emitting diode",
+      "light emitting diode production"
+    ],
+    "activity_relevance": {
+      "market for light emitting diode": 3,
+      "light emitting diode production": 3
+    }
+  },
+  {
+    "component_name": "silicon, electronics grade",
+    "reference_product": "silicon, electronics grade",
+    "geo": "GLO",
+    "activity_name": "market for silicon, electronics grade",
+    "acceptable_activity_names": [
+      "market for silicon, electronics grade",
+      "silicon production, electronics grade"
+    ],
+    "preferred_activity_names": [
+      "market for silicon, electronics grade",
+      "silicon production, electronics grade"
+    ],
+    "activity_relevance": {
+      "market for silicon, electronics grade": 3,
+      "silicon production, electronics grade": 3
+    }
+  },
+  {
+    "component_name": "Transformer, low voltage use",
+    "reference_product": "transformer, low voltage use",
+    "geo": " GLO ",
+    "activity_name": "market for transformer, low voltage use",
+    "acceptable_activity_names": [
+      "market for transformer, low voltage use"
+    ],
+    "preferred_activity_names": [
+      "market for transformer, low voltage use"
+    ],
+    "activity_relevance": {
+      "market for transformer, low voltage use": 3
+    }
+  },
+
+  {
+    "component_name": "copper, cathode",
+    "reference_product": "copper, cathode",
+    "geo": "GLO",
+    "activity_name": "market for copper, cathode",
+    "acceptable_activity_names": [
+      "market for copper, cathode"
+    ],
+    "preferred_activity_names": [
+      "market for copper, cathode"
+    ],
+    "activity_relevance": {
+      "market for copper, cathode": 3
+    }
+  },
+  {
+    "component_name": "electricity, high voltage",
+    "reference_product": "electricity, high voltage",
+    "geo": "DE",
+    "activity_name": "market for electricity, high voltage",
+    "acceptable_activity_names": [
+      "market for electricity, high voltage"
+    ],
+    "preferred_activity_names": [
+      "market for electricity, high voltage"
+    ],
+    "activity_relevance": {
+      "market for electricity, high voltage": 3
+    }
+  },
+  {
+    "component_name": "copper, cathode",
+    "reference_product": "copper, cathode",
+    "geo": "GLO",
+    "activity_name": "market for copper, cathode",
+    "acceptable_activity_names": [
+      "market for copper, cathode"
+    ],
+    "preferred_activity_names": [
+      "market for copper, cathode"
+    ],
+    "activity_relevance": {
+      "market for copper, cathode": 3
+    }
+  },
+  {
+    "component_name": "Vacuum cleaner",
+    "reference_product": "Vacuum cleaner",
+    "geo": "GLO",
+    "activity_name": "market for vacuum cleaner",
+    "acceptable_activity_names": [
+      "market for vacuum cleaner"
+    ],
+    "preferred_activity_names": [
+      "market for vacuum cleaner"
+    ],
+    "activity_relevance": {
+      "market for vacuum cleaner": 3
+    }
+  },
+  {
+    "component_name": "Inverters, 2.5kW",
+    "reference_product": "inverter, 2.5kW",
+    "geo": "GLO",
+    "activity_name": "market for inverter, 2.5kW",
+    "acceptable_activity_names": [
+      "market for inverter, 2.5kW",
+      "inverter production, 2.5kW"
+    ],
+    "preferred_activity_names": [
+      "market for inverter, 2.5kW",
+      "inverter production, 2.5kW"
+    ],
+    "activity_relevance": {
+      "market for inverter, 2.5kW": 3,
+      "inverter production, 2.5kW": 3
+    }
+  },
+  {
+    "component_name": "Pumps, 40W",
+    "reference_product": "pump, 40W",
+    "geo": "RER",
+    "activity_name": "pump production, 40W",
+    "acceptable_activity_names": [
+      "pump production, 40W",
+      "market for pump, 40W"
+    ],
+    "preferred_activity_names": [
+      "pump production, 40W",
+      "market for pump, 40W"
+    ],
+    "activity_relevance": {
+      "pump production, 40W": 3,
+      "market for pump, 40W": 3
+    }
+  },
+  {
+    "component_name": "switch",
+    "reference_product": "switch, toggle type",
+    "geo": "RER",
+    "activity_name": "market for switch, toggle type",
+    "acceptable_activity_names": [
+      "market for switch, toggle type",
+      "switch production, toggle type"
+    ],
+    "preferred_activity_names": [
+      "market for switch, toggle type",
+      "switch production, toggle type"
+    ],
+    "activity_relevance": {
+      "market for switch, toggle type": 3,
+      "switch production, toggle type": 3
+    }
+  },
+  {
+    "component_name": "inductor 15 uH, 500 mA",
+    "reference_product": "inductor, low value multilayer chip",
+    "geo": "RER",
+    "activity_name": "market for inductor, low value multilayer chip",
+    "acceptable_activity_names": [
+      "inductor production, low value multilayer chip",
+      "market for inductor, low value multilayer chip"
+    ],
+    "preferred_activity_names": [
+      "market for inductor, low value multilayer chip",
+      "inductor production, low value multilayer chip"
+    ],
+    "activity_relevance": {
+      "market for inductor, low value multilayer chip": 3,
+      "inductor production, low value multilayer chip": 3
+    }
+  },
+  {
+    "component_name": "magnet",
+    "reference_product": "permanent magnet, for electric motor",
+    "geo": "RER",
+    "activity_name": "market for permanent magnet, for electric motor",
+    "acceptable_activity_names": [
+      "permanent magnet production, for electric motor",
+      "market for permanent magnet, for electric motor"
+    ],
+    "preferred_activity_names": [
+      "market for permanent magnet, for electric motor",
+      "permanent magnet production, for electric motor"
+    ],
+    "activity_relevance": {
+      "market for permanent magnet, for electric motor": 3,
+      "permanent magnet production, for electric motor": 3
+    }
+  },
+  {
+    "component_name": "adaptor, for smartphone",
+    "reference_product": "power adapter, for smartphone",
+    "geo": "GLO",
+    "activity_name": "market for power adapter, for smartphone",
+    "acceptable_activity_names": [
+      "market for power adapter, for smartphone",
+      "power adapter production, for smartphone"
+    ],
+    "preferred_activity_names": [
+      "market for power adapter, for smartphone",
+      "power adapter production, for smartphone"
+    ],
+    "activity_relevance": {
+      "market for power adapter, for smartphone": 3,
+      "power adapter production, for smartphone": 3
+    }
+  },
+  {
+    "component_name": "Power cable",
+    "reference_product": "cable, connector for computer, without plugs",
+    "geo": "GLO",
+    "activity_name": "market for cable, connector for computer, without plugs",
+    "acceptable_activity_names": [
+      "market for cable, connector for computer, without plugs",
+      "cable production, connector for computer, without plugs"
+    ],
+    "preferred_activity_names": [
+      "market for cable, connector for computer, without plugs",
+      "cable production, connector for computer, without plugs"
+    ],
+    "activity_relevance": {
+      "market for cable, connector for computer, without plugs": 3,
+      "cable production, connector for computer, without plugs": 3
+    }
+  },
+  {
+    "component_name": "Power cable plug",
+    "reference_product": "plug, inlet and outlet, for computer cable",
+    "geo": "GLO",
+    "activity_name": "market for plug, inlet and outlet, for computer cable",
+    "acceptable_activity_names": [
+      "market for plug, inlet and outlet, for computer cable",
+      "plug production, inlet and outlet, for computer cable"
+    ],
+    "preferred_activity_names": [
+      "market for plug, inlet and outlet, for computer cable",
+      "plug production, inlet and outlet, for computer cable"
+    ],
+    "activity_relevance": {
+      "market for plug, inlet and outlet, for computer cable": 3,
+      "plug production, inlet and outlet, for computer cable": 3
+    }
+  },
+  {
+    "component_name": "Potentiometer",
+    "reference_product": "potentiometer, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for potentiometer, unspecified",
+    "acceptable_activity_names": [
+      "market for potentiometer, unspecified",
+      "potentiometer production, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for potentiometer, unspecified",
+      "potentiometer production, unspecified"
+    ],
+    "activity_relevance": {
+      "market for potentiometer, unspecified": 3,
+      "potentiometer production, unspecified": 3
+    }
+  },
+  {
+    "component_name": "Metal film resistor",
+    "reference_product": "resistor, metal film type, through-hole mounting",
+    "geo": "GLO",
+    "activity_name": "market for resistor, metal film type, through-hole mounting",
+    "acceptable_activity_names": [
+      "market for resistor, metal film type, through-hole mounting",
+      "resistor production, metal film type, through-hole mounting"
+    ],
+    "preferred_activity_names": [
+      "market for resistor, metal film type, through-hole mounting",
+      "resistor production, metal film type, through-hole mounting"
+    ],
+    "activity_relevance": {
+      "market for resistor, metal film type, through-hole mounting": 3,
+      "resistor production, metal film type, through-hole mounting": 3
+    }
+  },
+  {
+    "component_name": "Three-conductor cable",
+    "reference_product": "cable, three-conductor cable",
+    "geo": "GLO",
+    "activity_name": "market for cable, three-conductor cable",
+    "acceptable_activity_names": [
+      "market for cable, three-conductor cable",
+      "cable production, three-conductor cable"
+    ],
+    "preferred_activity_names": [
+      "market for cable, three-conductor cable",
+      "cable production, three-conductor cable"
+    ],
+    "activity_relevance": {
+      "market for cable, three-conductor cable": 3,
+      "cable production, three-conductor cable": 3
+    }
+  },
+  {
+    "component_name": "High-voltage transformer",
+    "reference_product": "transformer, high voltage use",
+    "geo": "GLO",
+    "activity_name": "market for transformer, high voltage use",
+    "acceptable_activity_names": [
+      "market for transformer, high voltage use",
+      "transformer production, high voltage use"
+    ],
+    "preferred_activity_names": [
+      "market for transformer, high voltage use",
+      "transformer production, high voltage use"
+    ],
+    "activity_relevance": {
+      "market for transformer, high voltage use": 3,
+      "transformer production, high voltage use": 3
+    }
+  },
+  {
+    "component_name": "Electrolytic capacitor (< 2 cm)",
+    "reference_product": "capacitor, electrolyte type, < 2cm height",
+    "geo": "GLO",
+    "activity_name": "market for capacitor, electrolyte type, < 2cm height",
+    "acceptable_activity_names": [
+      "market for capacitor, electrolyte type, < 2cm height",
+      "capacitor production, electrolyte type, < 2cm height"
+    ],
+    "preferred_activity_names": [
+      "market for capacitor, electrolyte type, < 2cm height",
+      "capacitor production, electrolyte type, < 2cm height"
+    ],
+    "activity_relevance": {
+      "market for capacitor, electrolyte type, < 2cm height": 3,
+      "capacitor production, electrolyte type, < 2cm height": 3
+    }
+  },
+  {
+    "component_name": "Generic passive electronic component",
+    "reference_product": "electronic component, passive, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for electronic component, passive, unspecified",
+    "acceptable_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "activity_relevance": {
+      "market for electronic component, passive, unspecified": 3,
+      "electronic component production, passive, unspecified": 3
+    }
+  }
+]

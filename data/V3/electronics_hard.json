@@ -1,0 +1,183 @@
+[
+  {
+    "component_name": "Telematic unit with SOC",
+    "reference_product": "Internet access equipment",
+    "geo": "CH",
+    "activity_name": "internet access equipment production",
+    "acceptable_activity_names": [
+      "internet access equipment production",
+      "market for internet access equipment"
+    ],
+    "preferred_activity_names": [
+      "internet access equipment production",
+      "market for internet access equipment"
+    ],
+    "activity_relevance": {
+      "internet access equipment production": 3,
+      "market for internet access equipment": 3
+    }
+  },
+  
+  {
+    "component_name": "coil miniature",
+    "reference_product": "inductor, miniature radio frequency chip",
+    "geo": "CH",
+    "activity_name": "market for inductor, miniature radio frequency chip",
+    "acceptable_activity_names": [
+      "inductor production, miniature radio frequency chip",
+      "market for inductor, miniature radio frequency chip"
+    ],
+    "preferred_activity_names": [
+      "inductor production, miniature radio frequency chip",
+      "market for inductor, miniature radio frequency chip"
+    ],
+    "activity_relevance": {
+      "market for inductor, miniature radio frequency chip": 3,
+      "inductor production, miniature radio frequency chip": 3
+    }
+  },
+  {
+    "component_name": "RFID chip",
+    "reference_product": "electronic component, passive, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for electronic component, passive, unspecified",
+    "acceptable_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "activity_relevance": {
+      "market for electronic component, passive, unspecified": 3,
+      "electronic component production, passive, unspecified": 3
+    }
+  },
+  {
+    "component_name": "polysilicon",
+    "reference_product": "electronic component, passive, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for electronic component, passive, unspecified",
+    "acceptable_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for electronic component, passive, unspecified",
+      "electronic component production, passive, unspecified"
+    ],
+    "activity_relevance": {
+      "market for electronic component, passive, unspecified": 3,
+      "electronic component production, passive, unspecified": 3
+    }
+  },
+  {
+    "component_name": "Memory (Minne)",
+    "reference_product": "integrated circuit, memory type",
+    "geo": "GLO",
+    "activity_name": "market for integrated circuit, memory type",
+    "acceptable_activity_names": [
+      "market for integrated circuit, memory type",
+      "integrated circuit production, memory type"
+    ],
+    "preferred_activity_names": [
+      "market for integrated circuit, memory type",
+      "integrated circuit production, memory type"
+    ],
+    "activity_relevance": {
+      "market for integrated circuit, memory type": 3,
+      "integrated circuit production, memory type": 3
+    }
+  },
+  {
+    "component_name": "Camera chip",
+    "reference_product": "electronic component, active, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for electronic component, active, unspecified",
+    "acceptable_activity_names": [
+      "market for electronic component, active, unspecified",
+      "electronic component production, active, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for electronic component, active, unspecified",
+      "electronic component production, active, unspecified"
+    ],
+    "activity_relevance": {
+      "market for electronic component, active, unspecified": 3,
+      "electronic component production, active, unspecified": 3
+    }
+  },
+  {
+    "component_name": "Oscillator",
+    "reference_product": "transistor, surface-mounted",
+    "geo": "GLO",
+    "activity_name": "market for transistor, surface-mounted",
+    "acceptable_activity_names": [
+      "market for transistor, surface-mounted",
+      "transistor production, surface-mounted"
+    ],
+    "preferred_activity_names": [
+      "market for transistor, surface-mounted",
+      "transistor production, surface-mounted"
+    ],
+    "activity_relevance": {
+      "market for transistor, surface-mounted": 3,
+      "transistor production, surface-mounted": 3
+    }
+  },
+  {
+    "component_name": "Storage chip",
+    "reference_product": "integrated circuit, memory type",
+    "geo": "GLO",
+    "activity_name": "market for integrated circuit, memory type",
+    "acceptable_activity_names": [
+      "market for integrated circuit, memory type",
+      "integrated circuit production, memory type"
+    ],
+    "preferred_activity_names": [
+      "market for integrated circuit, memory type",
+      "integrated circuit production, memory type"
+    ],
+    "activity_relevance": {
+      "market for integrated circuit, memory type": 3,
+      "integrated circuit production, memory type": 3
+    }
+  },
+  {
+    "component_name": "Varistor 1206",
+    "reference_product": "resistor, surface-mounted",
+    "geo": "GLO",
+    "activity_name": "market for resistor, surface-mounted",
+    "acceptable_activity_names": [
+      "market for resistor, surface-mounted",
+      "resistor production, surface-mounted"
+    ],
+    "preferred_activity_names": [
+      "market for resistor, surface-mounted",
+      "resistor production, surface-mounted"
+    ],
+    "activity_relevance": {
+      "market for resistor, surface-mounted": 3,
+      "resistor production, surface-mounted": 3
+    }
+  },
+  {
+    "component_name": "PCB calibration trimmer",
+    "reference_product": "potentiometer, unspecified",
+    "geo": "GLO",
+    "activity_name": "market for potentiometer, unspecified",
+    "acceptable_activity_names": [
+      "market for potentiometer, unspecified",
+      "potentiometer production, unspecified"
+    ],
+    "preferred_activity_names": [
+      "market for potentiometer, unspecified",
+      "potentiometer production, unspecified"
+    ],
+    "activity_relevance": {
+      "market for potentiometer, unspecified": 3,
+      "potentiometer production, unspecified": 3
+    }
+  }
+]

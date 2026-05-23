@@ -1,0 +1,187 @@
+﻿candidate_id,product_name,area,activity_name,process_text,source
+V3C_000001,"chemical, organic",,"market for chemical, organic","chemical, organic [SEP] market for chemical, organic",v3_labels
+V3C_000002,cast iron,,cast iron production,cast iron [SEP] cast iron production,v3_labels
+V3C_000003,cast iron,,market for cast iron,cast iron [SEP] market for cast iron,v3_labels
+V3C_000004,carbon black,,carbon black production,carbon black [SEP] carbon black production,v3_labels
+V3C_000005,carbon black,,market for carbon black,carbon black [SEP] market for carbon black,v3_labels
+V3C_000006,calcium nitrate,,market for calcium nitrate,calcium nitrate [SEP] market for calcium nitrate,v3_labels
+V3C_000007,calcium nitrate,,calcium nitrate production,calcium nitrate [SEP] calcium nitrate production,v3_labels
+V3C_000008,"nitrogen, liquid",,"market for nitrogen, liquid","nitrogen, liquid [SEP] market for nitrogen, liquid",v3_labels
+V3C_000009,"nitrogen, liquid",,"industrial gases production, cryogenic air separation","nitrogen, liquid [SEP] industrial gases production, cryogenic air separation",v3_labels
+V3C_000010,"polypropylene, granulate",,"polypropylene production, granulate","polypropylene, granulate [SEP] polypropylene production, granulate",v3_labels
+V3C_000011,"polypropylene, granulate",,"market for polypropylene, granulate","polypropylene, granulate [SEP] market for polypropylene, granulate",v3_labels
+V3C_000012,"aluminium oxide, metallurgical",,"market for aluminium oxide, metallurgical","aluminium oxide, metallurgical [SEP] market for aluminium oxide, metallurgical",v3_labels
+V3C_000013,"aluminium oxide, metallurgical",,"aluminium oxide, metallurgical, import from Northern America","aluminium oxide, metallurgical [SEP] aluminium oxide, metallurgical, import from Northern America",v3_labels
+V3C_000014,"aluminium oxide, metallurgical",,"aluminium oxide, metallurgical, import from Rest of Europe","aluminium oxide, metallurgical [SEP] aluminium oxide, metallurgical, import from Rest of Europe",v3_labels
+V3C_000015,"aluminium oxide, metallurgical",,aluminium oxide production,"aluminium oxide, metallurgical [SEP] aluminium oxide production",v3_labels
+V3C_000016,"aluminium oxide, metallurgical",,"aluminium oxide, metallurgical, import from South America","aluminium oxide, metallurgical [SEP] aluminium oxide, metallurgical, import from South America",v3_labels
+V3C_000017,"polyethylene, high density, granulate",,"market for polyethylene, high density, granulate","polyethylene, high density, granulate [SEP] market for polyethylene, high density, granulate",v3_labels
+V3C_000018,"polyethylene, high density, granulate",,"polyethylene production, high density, granulate","polyethylene, high density, granulate [SEP] polyethylene production, high density, granulate",v3_labels
+V3C_000019,acrylonitrile-butadiene-styrene copolymer,,market for acrylonitrile-butadiene-styrene copolymer,acrylonitrile-butadiene-styrene copolymer [SEP] market for acrylonitrile-butadiene-styrene copolymer,v3_labels
+V3C_000020,Synthetic rubber,,marrket for synthetic rubber,Synthetic rubber [SEP] marrket for synthetic rubber,v3_labels
+V3C_000021,Synthetic rubber,,synthetic rubber production,Synthetic rubber [SEP] synthetic rubber production,v3_labels
+V3C_000022,acetonitrile,,"acrylonitrile production, Sohio process","acetonitrile [SEP] acrylonitrile production, Sohio process",v3_labels
+V3C_000023,acetonitrile,,market for acetonitrile,acetonitrile [SEP] market for acetonitrile,v3_labels
+V3C_000024,sulfuric acid,,sulfuric acid production,sulfuric acid [SEP] sulfuric acid production,v3_labels
+V3C_000025,sulfuric acid,,market for sulfuric acid,sulfuric acid [SEP] market for sulfuric acid,v3_labels
+V3C_000026,methanol,,"methanol production, from coal gasification","methanol [SEP] methanol production, from coal gasification",v3_labels
+V3C_000027,methanol,,market for methanol,methanol [SEP] market for methanol,v3_labels
+V3C_000028,methanol,,"methanol production, from natural gas reforming","methanol [SEP] methanol production, from natural gas reforming",v3_labels
+V3C_000029,monoethanolamine,,market for monoethanolamine,monoethanolamine [SEP] market for monoethanolamine,v3_labels
+V3C_000030,monoethanolamine,,ethanolamine production,monoethanolamine [SEP] ethanolamine production,v3_labels
+V3C_000031,"steam, in chemical industry",,"market for steam, in chemical industry","steam, in chemical industry [SEP] market for steam, in chemical industry",v3_labels
+V3C_000032,"steam, in chemical industry",,"steam production, in chemical industry","steam, in chemical industry [SEP] steam production, in chemical industry",v3_labels
+V3C_000033,Ammonium sulfate,,market for ammonium sulfate,Ammonium sulfate [SEP] market for ammonium sulfate,v3_labels
+V3C_000034,Ammonium sulfate,,ammonium sulfate production,Ammonium sulfate [SEP] ammonium sulfate production,v3_labels
+V3C_000035,Monoammonium phosphate,,market for monoammonium phosphate,Monoammonium phosphate [SEP] market for monoammonium phosphate,v3_labels
+V3C_000036,Monoammonium phosphate,,monoammonium phosphate production,Monoammonium phosphate [SEP] monoammonium phosphate production,v3_labels
+V3C_000037,urea,,market for urea,urea [SEP] market for urea,v3_labels
+V3C_000038,urea,,urea production,urea [SEP] urea production,v3_labels
+V3C_000039,citric acid,,market for citric acid,citric acid [SEP] market for citric acid,v3_labels
+V3C_000040,citric acid,,citric acid production,citric acid [SEP] citric acid production,v3_labels
+V3C_000041,sodium nitrate,,market for sodium nitrate,sodium nitrate [SEP] market for sodium nitrate,v3_labels
+V3C_000042,sodium nitrate,,sodium nitrate production,sodium nitrate [SEP] sodium nitrate production,v3_labels
+V3C_000043,titanium,,market for titanium,titanium [SEP] market for titanium,v3_labels
+V3C_000044,titanium,,titanium production,titanium [SEP] titanium production,v3_labels
+V3C_000045,diesel,,market for diesel,diesel [SEP] market for diesel,v3_labels
+V3C_000046,diesel,,market group for diesel,diesel [SEP] market group for diesel,v3_labels
+V3C_000047,kerosene,,market for kerosene,kerosene [SEP] market for kerosene,v3_labels
+V3C_000048,lactic acid,,lactic acid production,lactic acid [SEP] lactic acid production,v3_labels
+V3C_000049,lactic acid,,market for lactic acid,lactic acid [SEP] market for lactic acid,v3_labels
+V3C_000050,"carbon dioxide, liquid",,"carbon dioxide production, liquid","carbon dioxide, liquid [SEP] carbon dioxide production, liquid",v3_labels
+V3C_000051,"carbon dioxide, liquid",,"market for carbon dioxide, liquid","carbon dioxide, liquid [SEP] market for carbon dioxide, liquid",v3_labels
+V3C_000052,"hydrogen, gaseous, medium pressure, merchant",,"market for hydrogen, gaseous, medium pressure, merchant","hydrogen, gaseous, medium pressure, merchant [SEP] market for hydrogen, gaseous, medium pressure, merchant",v3_labels
+V3C_000053,"natural gas, liquefied",,"natural gas production, liquefied","natural gas, liquefied [SEP] natural gas production, liquefied",v3_labels
+V3C_000054,"natural gas, liquefied",,"market for natural gas, liquefied","natural gas, liquefied [SEP] market for natural gas, liquefied",v3_labels
+V3C_000055,"sodium hydroxide, without water, in 50% solution state",,"market for sodium hydroxide, without water, in 50% solution state","sodium hydroxide, without water, in 50% solution state [SEP] market for sodium hydroxide, without water, in 50% solution state",v3_labels
+V3C_000056,"hydrochloric acid, without water, in 30% solution state",,"market for hydrochloric acid, without water, in 30% solution state","hydrochloric acid, without water, in 30% solution state [SEP] market for hydrochloric acid, without water, in 30% solution state",v3_labels
+V3C_000057,"polyvinyl chloride, suspension polymerised",,"market for polyvinyl chloride, suspension polymerised","polyvinyl chloride, suspension polymerised [SEP] market for polyvinyl chloride, suspension polymerised",v3_labels
+V3C_000058,ethylene glycol,,market for ethylene glycol,ethylene glycol [SEP] market for ethylene glycol,v3_labels
+V3C_000059,monochlorobenzene,,"chlorobenzenes production, benzene chlorination","monochlorobenzene [SEP] chlorobenzenes production, benzene chlorination",v3_labels
+V3C_000060,monochlorobenzene,,market for monochlorobenzene,monochlorobenzene [SEP] market for monochlorobenzene,v3_labels
+V3C_000061,Synthetic rubber,,market for synthetic rubber,Synthetic rubber [SEP] market for synthetic rubber,v3_labels
+V3C_000062,"aluminium alloy, metal matrix composite",,"market for aluminium alloy, metal matrix composite","aluminium alloy, metal matrix composite [SEP] market for aluminium alloy, metal matrix composite",v3_labels
+V3C_000063,"aluminium alloy, metal matrix composite",,"aluminium alloy production, Metallic Matrix Composite","aluminium alloy, metal matrix composite [SEP] aluminium alloy production, Metallic Matrix Composite",v3_labels
+V3C_000064,"Polyurethane, flexible foam",,"market for polyurethane, flexible foam, flame retardant","Polyurethane, flexible foam [SEP] market for polyurethane, flexible foam, flame retardant",v3_labels
+V3C_000065,"Polyurethane, flexible foam",,"polyurethane production, flexible foam, TDI-based, high density","Polyurethane, flexible foam [SEP] polyurethane production, flexible foam, TDI-based, high density",v3_labels
+V3C_000066,"Polyurethane, flexible foam",,"market for polyurethane, flexible foam","Polyurethane, flexible foam [SEP] market for polyurethane, flexible foam",v3_labels
+V3C_000067,"Polyurethane, flexible foam",,"polyurethane production, flexible foam, TDI-based, low density","Polyurethane, flexible foam [SEP] polyurethane production, flexible foam, TDI-based, low density",v3_labels
+V3C_000068,"Polyurethane, flexible foam",,"polyurethane production, flexible foam, MDI-based","Polyurethane, flexible foam [SEP] polyurethane production, flexible foam, MDI-based",v3_labels
+V3C_000069,"steam, in chemical industry",,"steam production, as energy carrier, in chemical industry","steam, in chemical industry [SEP] steam production, as energy carrier, in chemical industry",v3_labels
+V3C_000070,phenolic resin,,phenolic resin production,phenolic resin [SEP] phenolic resin production,v3_labels
+V3C_000071,phenolic resin,,market for phenolic resin,phenolic resin [SEP] market for phenolic resin,v3_labels
+V3C_000072,tetrahydrofuran,,tetrahydrofuran production,tetrahydrofuran [SEP] tetrahydrofuran production,v3_labels
+V3C_000073,tetrahydrofuran,,market for tetrahydrofuran,tetrahydrofuran [SEP] market for tetrahydrofuran,v3_labels
+V3C_000074,dimethyl sulfoxide,,market for dimethyl sulfoxide,dimethyl sulfoxide [SEP] market for dimethyl sulfoxide,v3_labels
+V3C_000075,dimethyl sulfoxide,,dimethyl sulfoxide production,dimethyl sulfoxide [SEP] dimethyl sulfoxide production,v3_labels
+V3C_000076,"electricity, medium voltage",,"market for electricity, medium voltage","electricity, medium voltage [SEP] market for electricity, medium voltage",v3_labels
+V3C_000077,light emitting diode,,market for light emitting diode,light emitting diode [SEP] market for light emitting diode,v3_labels
+V3C_000078,light emitting diode,,light emitting diode production,light emitting diode [SEP] light emitting diode production,v3_labels
+V3C_000079,"silicon, electronics grade",,"market for silicon, electronics grade","silicon, electronics grade [SEP] market for silicon, electronics grade",v3_labels
+V3C_000080,"silicon, electronics grade",,"silicon production, electronics grade","silicon, electronics grade [SEP] silicon production, electronics grade",v3_labels
+V3C_000081,"transformer, low voltage use",,"market for transformer, low voltage use","transformer, low voltage use [SEP] market for transformer, low voltage use",v3_labels
+V3C_000082,"copper, cathode",,"market for copper, cathode","copper, cathode [SEP] market for copper, cathode",v3_labels
+V3C_000083,"electricity, high voltage",,"market for electricity, high voltage","electricity, high voltage [SEP] market for electricity, high voltage",v3_labels
+V3C_000084,Vacuum cleaner,,market for vacuum cleaner,Vacuum cleaner [SEP] market for vacuum cleaner,v3_labels
+V3C_000085,"inverter, 2.5kW",,"inverter production, 2.5kW","inverter, 2.5kW [SEP] inverter production, 2.5kW",v3_labels
+V3C_000086,"inverter, 2.5kW",,"market for inverter, 2.5kW","inverter, 2.5kW [SEP] market for inverter, 2.5kW",v3_labels
+V3C_000087,"pump, 40W",,"market for pump, 40W","pump, 40W [SEP] market for pump, 40W",v3_labels
+V3C_000088,"pump, 40W",,"pump production, 40W","pump, 40W [SEP] pump production, 40W",v3_labels
+V3C_000089,"switch, toggle type",,"market for switch, toggle type","switch, toggle type [SEP] market for switch, toggle type",v3_labels
+V3C_000090,"switch, toggle type",,"switch production, toggle type","switch, toggle type [SEP] switch production, toggle type",v3_labels
+V3C_000091,"inductor, low value multilayer chip",,"market for inductor, low value multilayer chip","inductor, low value multilayer chip [SEP] market for inductor, low value multilayer chip",v3_labels
+V3C_000092,"inductor, low value multilayer chip",,"inductor production, low value multilayer chip","inductor, low value multilayer chip [SEP] inductor production, low value multilayer chip",v3_labels
+V3C_000093,"permanent magnet, for electric motor",,"market for permanent magnet, for electric motor","permanent magnet, for electric motor [SEP] market for permanent magnet, for electric motor",v3_labels
+V3C_000094,"permanent magnet, for electric motor",,"permanent magnet production, for electric motor","permanent magnet, for electric motor [SEP] permanent magnet production, for electric motor",v3_labels
+V3C_000095,"power adapter, for smartphone",,"power adapter production, for smartphone","power adapter, for smartphone [SEP] power adapter production, for smartphone",v3_labels
+V3C_000096,"power adapter, for smartphone",,"market for power adapter, for smartphone","power adapter, for smartphone [SEP] market for power adapter, for smartphone",v3_labels
+V3C_000097,"cable, connector for computer, without plugs",,"cable production, connector for computer, without plugs","cable, connector for computer, without plugs [SEP] cable production, connector for computer, without plugs",v3_labels
+V3C_000098,"cable, connector for computer, without plugs",,"market for cable, connector for computer, without plugs","cable, connector for computer, without plugs [SEP] market for cable, connector for computer, without plugs",v3_labels
+V3C_000099,"plug, inlet and outlet, for computer cable",,"market for plug, inlet and outlet, for computer cable","plug, inlet and outlet, for computer cable [SEP] market for plug, inlet and outlet, for computer cable",v3_labels
+V3C_000100,"plug, inlet and outlet, for computer cable",,"plug production, inlet and outlet, for computer cable","plug, inlet and outlet, for computer cable [SEP] plug production, inlet and outlet, for computer cable",v3_labels
+V3C_000101,"potentiometer, unspecified",,"potentiometer production, unspecified","potentiometer, unspecified [SEP] potentiometer production, unspecified",v3_labels
+V3C_000102,"potentiometer, unspecified",,"market for potentiometer, unspecified","potentiometer, unspecified [SEP] market for potentiometer, unspecified",v3_labels
+V3C_000103,"resistor, metal film type, through-hole mounting",,"resistor production, metal film type, through-hole mounting","resistor, metal film type, through-hole mounting [SEP] resistor production, metal film type, through-hole mounting",v3_labels
+V3C_000104,"resistor, metal film type, through-hole mounting",,"market for resistor, metal film type, through-hole mounting","resistor, metal film type, through-hole mounting [SEP] market for resistor, metal film type, through-hole mounting",v3_labels
+V3C_000105,"cable, three-conductor cable",,"market for cable, three-conductor cable","cable, three-conductor cable [SEP] market for cable, three-conductor cable",v3_labels
+V3C_000106,"cable, three-conductor cable",,"cable production, three-conductor cable","cable, three-conductor cable [SEP] cable production, three-conductor cable",v3_labels
+V3C_000107,"transformer, high voltage use",,"transformer production, high voltage use","transformer, high voltage use [SEP] transformer production, high voltage use",v3_labels
+V3C_000108,"transformer, high voltage use",,"market for transformer, high voltage use","transformer, high voltage use [SEP] market for transformer, high voltage use",v3_labels
+V3C_000109,"capacitor, electrolyte type, < 2cm height",,"market for capacitor, electrolyte type, < 2cm height","capacitor, electrolyte type, < 2cm height [SEP] market for capacitor, electrolyte type, < 2cm height",v3_labels
+V3C_000110,"capacitor, electrolyte type, < 2cm height",,"capacitor production, electrolyte type, < 2cm height","capacitor, electrolyte type, < 2cm height [SEP] capacitor production, electrolyte type, < 2cm height",v3_labels
+V3C_000111,"electronic component, passive, unspecified",,"market for electronic component, passive, unspecified","electronic component, passive, unspecified [SEP] market for electronic component, passive, unspecified",v3_labels
+V3C_000112,"electronic component, passive, unspecified",,"electronic component production, passive, unspecified","electronic component, passive, unspecified [SEP] electronic component production, passive, unspecified",v3_labels
+V3C_000113,Internet access equipment,,internet access equipment production,Internet access equipment [SEP] internet access equipment production,v3_labels
+V3C_000114,Internet access equipment,,market for internet access equipment,Internet access equipment [SEP] market for internet access equipment,v3_labels
+V3C_000115,"inductor, miniature radio frequency chip",,"market for inductor, miniature radio frequency chip","inductor, miniature radio frequency chip [SEP] market for inductor, miniature radio frequency chip",v3_labels
+V3C_000116,"inductor, miniature radio frequency chip",,"inductor production, miniature radio frequency chip","inductor, miniature radio frequency chip [SEP] inductor production, miniature radio frequency chip",v3_labels
+V3C_000117,"integrated circuit, memory type",,"integrated circuit production, memory type","integrated circuit, memory type [SEP] integrated circuit production, memory type",v3_labels
+V3C_000118,"integrated circuit, memory type",,"market for integrated circuit, memory type","integrated circuit, memory type [SEP] market for integrated circuit, memory type",v3_labels
+V3C_000119,"electronic component, active, unspecified",,"electronic component production, active, unspecified","electronic component, active, unspecified [SEP] electronic component production, active, unspecified",v3_labels
+V3C_000120,"electronic component, active, unspecified",,"market for electronic component, active, unspecified","electronic component, active, unspecified [SEP] market for electronic component, active, unspecified",v3_labels
+V3C_000121,"transistor, surface-mounted",,"transistor production, surface-mounted","transistor, surface-mounted [SEP] transistor production, surface-mounted",v3_labels
+V3C_000122,"transistor, surface-mounted",,"market for transistor, surface-mounted","transistor, surface-mounted [SEP] market for transistor, surface-mounted",v3_labels
+V3C_000123,"resistor, surface-mounted",,"market for resistor, surface-mounted","resistor, surface-mounted [SEP] market for resistor, surface-mounted",v3_labels
+V3C_000124,"resistor, surface-mounted",,"resistor production, surface-mounted","resistor, surface-mounted [SEP] resistor production, surface-mounted",v3_labels
+V3C_000125,"electric motor, electric passenger car",,"market for electric motor, electric passenger car","electric motor, electric passenger car [SEP] market for electric motor, electric passenger car",v3_labels
+V3C_000126,"electric motor, electric passenger car",,"electric motor production, vehicle (electric powertrain)","electric motor, electric passenger car [SEP] electric motor production, vehicle (electric powertrain)",v3_labels
+V3C_000127,"Cable, unspecified",,"market for cable, unspecified","Cable, unspecified [SEP] market for cable, unspecified",v3_labels
+V3C_000128,"Cable, unspecified",,"cable production, unspecified","Cable, unspecified [SEP] cable production, unspecified",v3_labels
+V3C_000129,ultraviolet lamp,,market for ultraviolet lamp,ultraviolet lamp [SEP] market for ultraviolet lamp,v3_labels
+V3C_000130,"integrated circuit, logic type",,"market for integrated circuit, logic type","integrated circuit, logic type [SEP] market for integrated circuit, logic type",v3_labels
+V3C_000131,"integrated circuit, logic type",,"integrated circuit production, logic type","integrated circuit, logic type [SEP] integrated circuit production, logic type",v3_labels
+V3C_000132,"diode, glass-, for surface-mounting",,"market for diode, glass-, for surface-mounting","diode, glass-, for surface-mounting [SEP] market for diode, glass-, for surface-mounting",v3_labels
+V3C_000133,"diode, glass-, for surface-mounting",,"diode production, glass-, for surface-mounting","diode, glass-, for surface-mounting [SEP] diode production, glass-, for surface-mounting",v3_labels
+V3C_000134,"electric connector, peripheral type buss",,"market for electric connector, peripheral type buss","electric connector, peripheral type buss [SEP] market for electric connector, peripheral type buss",v3_labels
+V3C_000135,"electric connector, peripheral type buss",,"electric connector production, peripheral type buss","electric connector, peripheral type buss [SEP] electric connector production, peripheral type buss",v3_labels
+V3C_000136,"transformer, low voltage use",,"transformer production, low voltage use","transformer, low voltage use [SEP] transformer production, low voltage use",v3_labels
+V3C_000137,"mounting, surface mount technology, Pb-free solder",,"market for mounting, surface mount technology, Pb-free solder","mounting, surface mount technology, Pb-free solder [SEP] market for mounting, surface mount technology, Pb-free solder",v3_labels
+V3C_000138,"liquid crystal display, unmounted, mobile device",,"market for liquid crystal display, unmounted, mobile device","liquid crystal display, unmounted, mobile device [SEP] market for liquid crystal display, unmounted, mobile device",v3_labels
+V3C_000139,"liquid crystal display, unmounted, mobile device",,"liquid crystal display production, unmounted, mobile device","liquid crystal display, unmounted, mobile device [SEP] liquid crystal display production, unmounted, mobile device",v3_labels
+V3C_000140,"electronic component, passive, mobile, earpiece and speaker",,"electronic component production, passive, mobile, earpiece and speaker","electronic component, passive, mobile, earpiece and speaker [SEP] electronic component production, passive, mobile, earpiece and speaker",v3_labels
+V3C_000141,"electronic component, passive, mobile, earpiece and speaker",,"market for electronic component, passive, mobile, earpiece and speaker","electronic component, passive, mobile, earpiece and speaker [SEP] market for electronic component, passive, mobile, earpiece and speaker",v3_labels
+V3C_000142,apple,,market for apple,apple [SEP] market for apple,v3_labels
+V3C_000143,sweet corn,,market for sweet corn,sweet corn [SEP] market for sweet corn,v3_labels
+V3C_000144,chilli,,market for chilli,chilli [SEP] market for chilli,v3_labels
+V3C_000145,chilli,,chilli production,chilli [SEP] chilli production,v3_labels
+V3C_000146,onion,,onion production,onion [SEP] onion production,v3_labels
+V3C_000147,onion,,market for onion,onion [SEP] market for onion,v3_labels
+V3C_000148,carrot,,carrot production,carrot [SEP] carrot production,v3_labels
+V3C_000149,carrot,,market for carrot,carrot [SEP] market for carrot,v3_labels
+V3C_000150,wheat grain,,wheat grain production,wheat grain [SEP] wheat grain production,v3_labels
+V3C_000151,wheat grain,,market for wheat grain,wheat grain [SEP] market for wheat grain,v3_labels
+V3C_000152,apple,,apple production,apple [SEP] apple production,v3_labels
+V3C_000153,lentil,,lentil production,lentil [SEP] lentil production,v3_labels
+V3C_000154,lentil,,market for lentil,lentil [SEP] market for lentil,v3_labels
+V3C_000155,barley grain,,market for barley grain,barley grain [SEP] market for barley grain,v3_labels
+V3C_000156,coriander,,market for coriander,coriander [SEP] market for coriander,v3_labels
+V3C_000157,tap water,,market for tap water,tap water [SEP] market for tap water,v3_labels
+V3C_000158,papaya,,market for papaya,papaya [SEP] market for papaya,v3_labels
+V3C_000159,zucchini,,market for zucchini,zucchini [SEP] market for zucchini,v3_labels
+V3C_000160,"palm oil, crude",,"market for palm oil, crude","palm oil, crude [SEP] market for palm oil, crude",v3_labels
+V3C_000161,avocado,,market for avocado,avocado [SEP] market for avocado,v3_labels
+V3C_000162,millet,,market for millet,millet [SEP] market for millet,v3_labels
+V3C_000163,potato,,market for potato,potato [SEP] market for potato,v3_labels
+V3C_000164,red kidney bean,,market for red kidney bean,red kidney bean [SEP] market for red kidney bean,v3_labels
+V3C_000165,lemon,,market for lemon,lemon [SEP] market for lemon,v3_labels
+V3C_000166,"water, deionised, from tap water, at user",,"water production, deionised, from tap water, at user","water, deionised, from tap water, at user [SEP] water production, deionised, from tap water, at user",v3_labels
+V3C_000167,potato,,potato production,potato [SEP] potato production,v3_labels
+V3C_000168,salt,,market for salt,salt [SEP] market for salt,v3_labels
+V3C_000169,ascorbic acid,,market for ascorbic acid,ascorbic acid [SEP] market for ascorbic acid,v3_labels
+V3C_000170,"tomato, fresh grade",,"tomato production, fresh grade, in heated greenhouse","tomato, fresh grade [SEP] tomato production, fresh grade, in heated greenhouse",v3_labels
+V3C_000171,papaya,,papaya production,papaya [SEP] papaya production,v3_labels
+V3C_000172,"sheep for slaughtering, live weight",,"market for sheep for slaughtering, live weight","sheep for slaughtering, live weight [SEP] market for sheep for slaughtering, live weight",v3_labels
+V3C_000173,"red meat, live weight",,"market for red meat, live weight","red meat, live weight [SEP] market for red meat, live weight",v3_labels
+V3C_000174,"swine for slaughtering, live weight",,"market for swine for slaughtering, live weight","swine for slaughtering, live weight [SEP] market for swine for slaughtering, live weight",v3_labels
+V3C_000175,melon,,market for melon,melon [SEP] market for melon,v3_labels
+V3C_000176,glycerine,,market for glycerine,glycerine [SEP] market for glycerine,v3_labels
+V3C_000177,"coffee, green bean",,"market for coffee, green bean","coffee, green bean [SEP] market for coffee, green bean",v3_labels
+V3C_000178,breadcrumbs,,market for breadcrumbs,breadcrumbs [SEP] market for breadcrumbs,v3_labels
+V3C_000179,wheat flour,,market for wheat flour,wheat flour [SEP] market for wheat flour,v3_labels
+V3C_000180,"sugar, from sugarcane",,"market for sugar, from sugarcane","sugar, from sugarcane [SEP] market for sugar, from sugarcane",v3_labels
+V3C_000181,"tea, dried",,"market for tea, dried","tea, dried [SEP] market for tea, dried",v3_labels
+V3C_000182,navy bean,,market for navy bean,navy bean [SEP] market for navy bean,v3_labels
+V3C_000183,cabbage white,,market for cabbage white,cabbage white [SEP] market for cabbage white,v3_labels
+V3C_000184,oat grain,,market for oat grain,oat grain [SEP] market for oat grain,v3_labels
+V3C_000185,"chicken for slaughtering, live weight",,"market for chicken for slaughtering, live weight","chicken for slaughtering, live weight [SEP] market for chicken for slaughtering, live weight",v3_labels
+V3C_000186,"rice, non-basmati",,"market for rice, non-basmati","rice, non-basmati [SEP] market for rice, non-basmati",v3_labels

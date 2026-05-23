@@ -1,0 +1,417 @@
+[
+  {
+    "component_name": "apple",
+    "reference_product": "apple",
+    "geo": "RoW",
+    "activity_name": "market for apple",
+    "acceptable_activity_names": [
+      "market for apple"
+    ],
+    "preferred_activity_names": [
+      "market for apple"
+    ],
+    "activity_relevance": {
+      "market for apple": 3
+    }
+  },
+  {
+    "component_name": "sweetcorn",
+    "activity_name": "market for sweet corn",
+    "reference_product": "sweet corn",
+    "acceptable_activity_names": [
+      "market for sweet corn"
+    ],
+    "preferred_activity_names": [
+      "market for sweet corn"
+    ],
+    "activity_relevance": {
+      "market for sweet corn": 3
+    }
+  },
+  {
+    "component_name": "red chili pepper",
+    "reference_product": "chilli",
+    "geo": "RoW",
+    "activity_name": "market for chilli",
+    "acceptable_activity_names": [
+      "market for chilli",
+      "chilli production"
+    ],
+    "preferred_activity_names": [
+      "market for chilli",
+      "chilli production"
+    ],
+    "activity_relevance": {
+      "market for chilli": 3,
+      "chilli production": 3
+    }
+  },
+  {
+    "component_name": "small onion",
+    "reference_product": "onion",
+    "geo": "RoW",
+    "activity_name": "market for onion",
+    "acceptable_activity_names": [
+      "market for onion",
+      "onion production"
+    ],
+    "preferred_activity_names": [
+      "market for onion",
+      "onion production"
+    ],
+    "activity_relevance": {
+      "market for onion": 3,
+      "onion production": 3
+    }
+  },
+  {
+    "component_name": "carrot",
+    "reference_product": "carrot",
+    "geo": "RoW",
+    "activity_name": "market for carrot",
+    "acceptable_activity_names": [
+      "market for carrot",
+      "carrot production"
+    ],
+    "preferred_activity_names": [
+      "market for carrot",
+      "carrot production"
+    ],
+    "activity_relevance": {
+      "market for carrot": 3,
+      "carrot production": 3
+    }
+  },
+  {
+    "component_name": "wheat grain",
+    "reference_product": "wheat grain",
+    "geo": "RoW",
+    "activity_name": "market for wheat grain",
+    "acceptable_activity_names": [
+      "market for wheat grain",
+      "wheat grain production"
+    ],
+    "preferred_activity_names": [
+      "market for wheat grain",
+      "wheat grain production"
+    ],
+    "activity_relevance": {
+      "market for wheat grain": 3,
+      "wheat grain production": 3
+    }
+  },
+  {
+    "component_name": "rome apple",
+    "reference_product": "apple",
+    "geo": "RoW",
+    "activity_name": "market for apple",
+    "acceptable_activity_names": [
+      "market for apple",
+      "apple production"
+    ],
+    "preferred_activity_names": [
+      "market for apple",
+      "apple production"
+    ],
+    "activity_relevance": {
+      "market for apple": 3,
+      "apple production": 3
+    }
+  },
+  {
+    "component_name": "red lentil",
+    "reference_product": "lentil",
+    "geo": "RoW",
+    "activity_name": "market for lentil",
+    "acceptable_activity_names": [
+      "market for lentil",
+      "lentil production"
+    ],
+    "preferred_activity_names": [
+      "market for lentil",
+      "lentil production"
+    ],
+    "activity_relevance": {
+      "market for lentil": 3,
+      "lentil production": 3
+    }
+  },
+  {
+    "component_name": "barley",
+    "activity_name": "market for barley grain",
+    "reference_product": "barley grain",
+    "acceptable_activity_names": [
+      "market for barley grain"
+    ],
+    "preferred_activity_names": [
+      "market for barley grain"
+    ],
+    "activity_relevance": {
+      "market for barley grain": 3
+    }
+  },
+  {
+    "component_name": "coriander root",
+    "activity_name": "market for coriander",
+    "reference_product": "coriander",
+    "acceptable_activity_names": [
+      "market for coriander"
+    ],
+    "preferred_activity_names": [
+      "market for coriander"
+    ],
+    "activity_relevance": {
+      "market for coriander": 3
+    }
+  },
+  {
+    "component_name": "tap water",
+    "activity_name": "market for tap water",
+    "reference_product": "tap water",
+    "acceptable_activity_names": [
+      "market for tap water"
+    ],
+    "preferred_activity_names": [
+      "market for tap water"
+    ],
+    "activity_relevance": {
+      "market for tap water": 3
+    }
+  },
+  {
+    "component_name": "papaya",
+    "activity_name": "market for papaya",
+    "reference_product": "papaya",
+    "acceptable_activity_names": [
+      "market for papaya"
+    ],
+    "preferred_activity_names": [
+      "market for papaya"
+    ],
+    "activity_relevance": {
+      "market for papaya": 3
+    }
+  },
+  {
+    "component_name": "zucchini",
+    "activity_name": "market for zucchini",
+    "reference_product": "zucchini",
+    "acceptable_activity_names": [
+      "market for zucchini"
+    ],
+    "preferred_activity_names": [
+      "market for zucchini"
+    ],
+    "activity_relevance": {
+      "market for zucchini": 3
+    }
+  },
+  {
+    "component_name": "palm oil",
+    "activity_name": "market for palm oil, crude",
+    "reference_product": "palm oil, crude",
+    "acceptable_activity_names": [
+      "market for palm oil, crude"
+    ],
+    "preferred_activity_names": [
+      "market for palm oil, crude"
+    ],
+    "activity_relevance": {
+      "market for palm oil, crude": 3
+    }
+  },
+  {
+    "component_name": "avocado",
+    "activity_name": "market for avocado",
+    "reference_product": "avocado",
+    "acceptable_activity_names": [
+      "market for avocado"
+    ],
+    "preferred_activity_names": [
+      "market for avocado"
+    ],
+    "activity_relevance": {
+      "market for avocado": 3
+    }
+  },
+  {
+    "component_name": "millet",
+    "activity_name": "market for millet",
+    "reference_product": "millet",
+    "acceptable_activity_names": [
+      "market for millet"
+    ],
+    "preferred_activity_names": [
+      "market for millet"
+    ],
+    "activity_relevance": {
+      "market for millet": 3
+    }
+  },
+  {
+    "component_name": "red baking apple",
+    "activity_name": "market for apple",
+    "reference_product": "apple",
+    "acceptable_activity_names": [
+      "market for apple"
+    ],
+    "preferred_activity_names": [
+      "market for apple"
+    ],
+    "activity_relevance": {
+      "market for apple": 3
+    }
+  },
+  {
+    "component_name": "braeburn apple",
+    "activity_name": "market for apple",
+    "reference_product": "apple",
+    "acceptable_activity_names": [
+      "market for apple"
+    ],
+    "preferred_activity_names": [
+      "market for apple"
+    ],
+    "activity_relevance": {
+      "market for apple": 3
+    }
+  },
+  {
+    "component_name": "kipfler potato",
+    "activity_name": "market for potato",
+    "reference_product": "potato",
+    "acceptable_activity_names": [
+      "market for potato"
+    ],
+    "preferred_activity_names": [
+      "market for potato"
+    ],
+    "activity_relevance": {
+      "market for potato": 3
+    }
+  },
+  {
+    "component_name": "kidney bean",
+    "activity_name": "market for red kidney bean",
+    "reference_product": "red kidney bean",
+    "acceptable_activity_names": [
+      "market for red kidney bean"
+    ],
+    "preferred_activity_names": [
+      "market for red kidney bean"
+    ],
+    "activity_relevance": {
+      "market for red kidney bean": 3
+    }
+  },
+  {
+    "component_name": "meyer lemon",
+    "activity_name": "market for lemon",
+    "reference_product": "lemon",
+    "acceptable_activity_names": [
+      "market for lemon"
+    ],
+    "preferred_activity_names": [
+      "market for lemon"
+    ],
+    "activity_relevance": {
+      "market for lemon": 3
+    }
+  },
+  {
+    "component_name": "Water",
+    "reference_product": "water, deionised, from tap water, at user",
+    "geo": "CH",
+    "activity_name": "water production, deionised, from tap water, at user",
+    "acceptable_activity_names": [
+      "water production, deionised, from tap water, at user"
+    ],
+    "preferred_activity_names": [
+      "water production, deionised, from tap water, at user"
+    ],
+    "activity_relevance": {
+      "water production, deionised, from tap water, at user": 3
+    }
+  },
+  {
+    "component_name": "Potato tubers",
+    "reference_product": "potato",
+    "geo": "RoW",
+    "activity_name": "potato production",
+    "acceptable_activity_names": [
+      "potato production",
+      "market for potato"
+    ],
+    "preferred_activity_names": [
+      "potato production",
+      "market for potato"
+    ],
+    "activity_relevance": {
+      "potato production": 3,
+      "market for potato": 3
+    }
+  },
+  {
+    "component_name": "Salt",
+    "reference_product": "salt",
+    "geo": "RER",
+    "activity_name": "market for salt",
+    "acceptable_activity_names": [
+      "market for salt"
+    ],
+    "preferred_activity_names": [
+      "market for salt"
+    ],
+    "activity_relevance": {
+      "market for salt": 3
+    }
+  },
+  {
+    "component_name": "Ascorbic acid",
+    "reference_product": "ascorbic acid",
+    "geo": "GLO",
+    "activity_name": "market for ascorbic acid",
+    "acceptable_activity_names": [
+      "market for ascorbic acid"
+    ],
+    "preferred_activity_names": [
+      "market for ascorbic acid"
+    ],
+    "activity_relevance": {
+      "market for ascorbic acid": 3
+    }
+  },
+  {
+    "component_name": "Tomato production",
+    "reference_product": "tomato, fresh grade",
+    "geo": "NL",
+    "activity_name": "tomato production, fresh grade, in heated greenhouse",
+    "acceptable_activity_names": [
+      "tomato production, fresh grade, in heated greenhouse"
+    ],
+    "preferred_activity_names": [
+      "tomato production, fresh grade, in heated greenhouse"
+    ],
+    "activity_relevance": {
+      "tomato production, fresh grade, in heated greenhouse": 3
+    }
+  },
+    {
+    "component_name": "papaya",
+    "reference_product": "papaya",
+    "geo": "RoW",
+    "activity_name": "market for papaya",
+    "acceptable_activity_names": [
+      "market for papaya",
+      "papaya production"
+    ],
+    "preferred_activity_names": [
+      "market for papaya",
+      "papaya production"
+    ],
+    "activity_relevance": {
+      "market for papaya": 3,
+      "papaya production": 3
+    }
+  }
+]
