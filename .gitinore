@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Large experiment outputs
+outputs/
+runs/
+wandb/
+checkpoints/
+
+# Cache / embeddings
+*.pkl
+*.npy
+*.npz
+*.faiss
+*.bin
+
+# Models
+*.pt
+*.pth
+*.onnx
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# System
+.DS_Store
+Thumbs.db
